@@ -1,0 +1,448 @@
+Refund_ID,Exception_Type,Source,Description
+RF-1018,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1040,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1042,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1043,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1064,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1067,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1075,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1081,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1085,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1118,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1134,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1144,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1183,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1190,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1199,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1201,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1234,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1241,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1260,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1266,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1273,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1285,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1336,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1385,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1411,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1413,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1418,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1434,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1444,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1451,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1458,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1477,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1479,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1490,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1499,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1507,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1508,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1516,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1517,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1533,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1558,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1560,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1564,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1566,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1570,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1577,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1585,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1597,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1627,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1638,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1645,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1654,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1668,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1673,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1696,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1704,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1716,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1727,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1733,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1764,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1770,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1794,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1800,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1809,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1810,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1816,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1854,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1858,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1860,Missing Finance Record,Support Tracker,No exact or validated revised Finance reference was identified.
+RF-1110,Missing Support Record,Finance Tracker,Finance reference was not found in Support.
+RF-1216,Missing Support Record,Finance Tracker,Finance reference was not found in Support.
+RF-1219,Missing Support Record,Finance Tracker,Finance reference was not found in Support.
+RF-1388,Missing Support Record,Finance Tracker,Finance reference was not found in Support.
+RF-1455,Missing Support Record,Finance Tracker,Finance reference was not found in Support.
+RF-1510,Missing Support Record,Finance Tracker,Finance reference was not found in Support.
+RF-1552,Missing Support Record,Finance Tracker,Finance reference was not found in Support.
+RF-1556,Missing Support Record,Finance Tracker,Finance reference was not found in Support.
+RF-1573,Missing Support Record,Finance Tracker,Finance reference was not found in Support.
+RF-1582,Missing Support Record,Finance Tracker,Finance reference was not found in Support.
+RF-1700,Missing Support Record,Finance Tracker,Finance reference was not found in Support.
+RF-1701,Missing Support Record,Finance Tracker,Finance reference was not found in Support.
+RF-1741,Missing Support Record,Finance Tracker,Finance reference was not found in Support.
+RF-1747,Missing Support Record,Finance Tracker,Finance reference was not found in Support.
+RF-1842,Missing Support Record,Finance Tracker,Finance reference was not found in Support.
+RF-1844,Missing Support Record,Finance Tracker,Finance reference was not found in Support.
+RF-1041,Duplicate Support Reference,Support Tracker,Reference appears in 2 Support rows.
+RF-1045,Duplicate Support Reference,Support Tracker,Reference appears in 2 Support rows.
+RF-1052,Duplicate Support Reference,Support Tracker,Reference appears in 2 Support rows.
+RF-1065,Duplicate Support Reference,Support Tracker,Reference appears in 2 Support rows.
+RF-1066,Duplicate Support Reference,Support Tracker,Reference appears in 2 Support rows.
+RF-1069,Duplicate Support Reference,Support Tracker,Reference appears in 2 Support rows.
+RF-1126,Duplicate Support Reference,Support Tracker,Reference appears in 2 Support rows.
+RF-1178,Duplicate Support Reference,Support Tracker,Reference appears in 2 Support rows.
+RF-1181,Duplicate Support Reference,Support Tracker,Reference appears in 2 Support rows.
+RF-1199,Duplicate Support Reference,Support Tracker,Reference appears in 2 Support rows.
+RF-1232,Duplicate Support Reference,Support Tracker,Reference appears in 2 Support rows.
+RF-1241,Duplicate Support Reference,Support Tracker,Reference appears in 2 Support rows.
+RF-1245,Duplicate Support Reference,Support Tracker,Reference appears in 2 Support rows.
+RF-1359,Duplicate Support Reference,Support Tracker,Reference appears in 2 Support rows.
+RF-1365,Duplicate Support Reference,Support Tracker,Reference appears in 2 Support rows.
+RF-1368,Duplicate Support Reference,Support Tracker,Reference appears in 2 Support rows.
+RF-1435,Duplicate Support Reference,Support Tracker,Reference appears in 2 Support rows.
+RF-1768,Duplicate Support Reference,Support Tracker,Reference appears in 2 Support rows.
+RF-1780,Duplicate Support Reference,Support Tracker,Reference appears in 2 Support rows.
+RF-1791,Duplicate Support Reference,Support Tracker,Reference appears in 2 Support rows.
+RF-1809,Duplicate Support Reference,Support Tracker,Reference appears in 2 Support rows.
+RF-1847,Duplicate Support Reference,Support Tracker,Reference appears in 2 Support rows.
+RF-1148,Duplicate Finance Reference,Finance Tracker,Reference appears in 2 Finance rows.
+RF-1177,Duplicate Finance Reference,Finance Tracker,Reference appears in 2 Finance rows.
+RF-1238,Duplicate Finance Reference,Finance Tracker,Reference appears in 2 Finance rows.
+RF-1393,Duplicate Finance Reference,Finance Tracker,Reference appears in 2 Finance rows.
+RF-1395,Duplicate Finance Reference,Finance Tracker,Reference appears in 2 Finance rows.
+RF-1545,Duplicate Finance Reference,Finance Tracker,Reference appears in 2 Finance rows.
+RF-1606,Duplicate Finance Reference,Finance Tracker,Reference appears in 2 Finance rows.
+RF-1672,Duplicate Finance Reference,Finance Tracker,Reference appears in 2 Finance rows.
+RF-1851,Duplicate Finance Reference,Finance Tracker,Reference appears in 2 Finance rows.
+RF-1713,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1714,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1722,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1812,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1612,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1663,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1169,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1281,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1219,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1122,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1145,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1275,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1123,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1180,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1736,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1030,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1315,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1222,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1552,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1613,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1074,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1369,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1708,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1537,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1001,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1441,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1129,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1542,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1292,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1819,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1745,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1700,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1259,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1235,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1187,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1550,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1381,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1856,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1010,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1655,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1063,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1401,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1482,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1280,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1107,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1430,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1113,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1150,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1461,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1306,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1463,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1511,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1791,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1757,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1778,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1782,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1548,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1591,Pending Payout,Finance Tracker,Refund payout is awaiting completion.
+RF-1796,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1652,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1232,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1680,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1557,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1380,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1518,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1440,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1840,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1303,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1296,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1070,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1393,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1555,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1535,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1262,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1735,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1583,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1484,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1403,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1474,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1473,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1220,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1310,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1300,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1636,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1524,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1395,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1453,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1265,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1089,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1115,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1111,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1250,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1431,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1021,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1217,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1055,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1384,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1116,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1019,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1728,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1124,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1254,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1580,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1439,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1331,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1606,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1078,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1672,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1153,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1435,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1147,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1742,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1012,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1182,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1312,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1337,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1786,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1487,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1530,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1238,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1408,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1571,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1859,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1356,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1108,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1847,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1240,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1135,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1637,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1449,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1379,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1657,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1036,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1248,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1025,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1688,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1329,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1174,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1277,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1083,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1291,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1684,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1087,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1017,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1154,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1748,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1003,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1148,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1822,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1697,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1097,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1825,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1760,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1723,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1501,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1731,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1626,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1093,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1848,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1706,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1372,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1048,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1481,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1218,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1020,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1804,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1584,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1834,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1758,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1707,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1094,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1743,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1768,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1827,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1712,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1590,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1640,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1588,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1503,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1587,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1202,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1496,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1374,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1634,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1750,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1674,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1737,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1165,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1618,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1456,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1756,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1828,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1649,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1131,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1578,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1554,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1284,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1325,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1521,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1181,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1502,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1366,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1121,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1601,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1717,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1186,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1738,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1478,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1105,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1126,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1194,Missing Deduction Information,Finance Tracker,Deduction amount is missing for a completed payout.
+RF-1010,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1018,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1040,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1042,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1043,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1064,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1067,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1075,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1081,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1085,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1118,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1123,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1129,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1134,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1144,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1150,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1183,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1187,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1190,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1199,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1201,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1234,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1235,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1241,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1259,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1260,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1266,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1273,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1285,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1336,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1385,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1411,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1413,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1418,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1434,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1444,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1451,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1458,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1477,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1479,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1490,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1499,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1507,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1508,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1516,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1517,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1533,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1542,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1558,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1560,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1564,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1566,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1570,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1577,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1585,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1597,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1627,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1638,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1645,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1654,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1655,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1668,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1673,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1696,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1704,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1716,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1727,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1733,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1757,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1764,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1770,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1791,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1794,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1800,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1809,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1810,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1816,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1854,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1856,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1858,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1860,Unverified Support Closure,Support Tracker,Support is closed without a corresponding Finance completed or declined outcome.
+RF-1589,Declined Refund,Finance Tracker,Refund requires eligibility or approval review.
+RF-1568,Declined Refund,Finance Tracker,Refund requires eligibility or approval review.
+RF-1679,Declined Refund,Finance Tracker,Refund requires eligibility or approval review.
+RF-1536,Declined Refund,Finance Tracker,Refund requires eligibility or approval review.
+RF-1534,Declined Refund,Finance Tracker,Refund requires eligibility or approval review.
+RF-1420,Declined Refund,Finance Tracker,Refund requires eligibility or approval review.
+RF-1392,Declined Refund,Finance Tracker,Refund requires eligibility or approval review.
+RF-1193,Declined Refund,Finance Tracker,Refund requires eligibility or approval review.
+RF-1573,Declined Refund,Finance Tracker,Refund requires eligibility or approval review.
+RF-1683,Declined Refund,Finance Tracker,Refund requires eligibility or approval review.
+RF-1082,Declined Refund,Finance Tracker,Refund requires eligibility or approval review.
+RF-1783,Declined Refund,Finance Tracker,Refund requires eligibility or approval review.
+RF-1376,Declined Refund,Finance Tracker,Refund requires eligibility or approval review.
+RF-1016,Declined Refund,Finance Tracker,Refund requires eligibility or approval review.
+RF-1762,Declined Refund,Finance Tracker,Refund requires eligibility or approval review.
+RF-1195,Declined Refund,Finance Tracker,Refund requires eligibility or approval review.
+RF-1572,Declined Refund,Finance Tracker,Refund requires eligibility or approval review.
+RF-1817,Declined Refund,Finance Tracker,Refund requires eligibility or approval review.
+RF-1504,Declined Refund,Finance Tracker,Refund requires eligibility or approval review.
+RF-1377,Declined Refund,Finance Tracker,Refund requires eligibility or approval review.
+RF-1062,Declined Refund,Finance Tracker,Refund requires eligibility or approval review.
+RF-1619,Declined Refund,Finance Tracker,Refund requires eligibility or approval review.
+RF-1464,Declined Refund,Finance Tracker,Refund requires eligibility or approval review.
+RF-1739,Declined Refund,Finance Tracker,Refund requires eligibility or approval review.
+RF-1671,Declined Refund,Finance Tracker,Refund requires eligibility or approval review.
+RF-1532,Declined Refund,Finance Tracker,Refund requires eligibility or approval review.
+RF-1054,Declined Refund,Finance Tracker,Refund requires eligibility or approval review.
+RF-1773,Declined Refund,Finance Tracker,Refund requires eligibility or approval review.
+RF-1823,Declined Refund,Finance Tracker,Refund requires eligibility or approval review.
+RF-1375,Declined Refund,Finance Tracker,Refund requires eligibility or approval review.
+RF-1314,Declined Refund,Finance Tracker,Refund requires eligibility or approval review.
+RF-1141,Declined Refund,Finance Tracker,Refund requires eligibility or approval review.
+RF-1776,Declined Refund,Finance Tracker,Refund requires eligibility or approval review.
+RF-1344,Declined Refund,Finance Tracker,Refund requires eligibility or approval review.
+RF-1614,Declined Refund,Finance Tracker,Refund requires eligibility or approval review.
+RF-1676,Declined Refund,Finance Tracker,Refund requires eligibility or approval review.
+RF-1527,Declined Refund,Finance Tracker,Refund requires eligibility or approval review.
+RF-1710,Declined Refund,Finance Tracker,Refund requires eligibility or approval review.
+RF-1373,Declined Refund,Finance Tracker,Refund requires eligibility or approval review.

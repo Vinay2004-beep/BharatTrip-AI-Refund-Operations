@@ -1,0 +1,156 @@
+Escalation ID,Raised On,Related Ticket / Ref,Raised By,Agent / Team,Channel,Complaint,Status,Resolved On,Days Open,Normalized_Refund_ID,Candidate_Refund_ID,Reference_Validation,Status_Key,Escalation_Status,Raised_Date,Resolved_Date,Escalation_Age_Days,Priority
+ESC-501,2026-03-01 00:00:00,RF-1325,Agent,GoFly Holidays,Email,"Agent chasing for a status update, no response",Resolved,2026-03-11 00:00:00,10,RF-1325,,Valid Reference,RESOLVED,Resolved,2026-03-01,2026-03-11,10,Resolved
+ESC-502,2026-03-02 00:00:00,RF-1096,Agent,GoFly Holidays,Email,"Agent chasing for a status update, no response",Resolved,2026-03-15 00:00:00,13,RF-1096,,Valid Reference,RESOLVED,Resolved,2026-03-02,2026-03-15,13,Resolved
+ESC-503,2026-03-05 00:00:00,RF-1202,Agent,TripHub,WhatsApp,"Agent chasing for a status update, no response",Open,,117,RF-1202,,Valid Reference,OPEN,Open,2026-03-05,,117,High
+ESC-504,2026-03-05 00:00:00,RF-1593,Agent,Peak Journeys,Email,"No reference number given, agent chasing for two weeks",Resolved,19/03/26,14,RF-1593,,Valid Reference,RESOLVED,Resolved,2026-03-05,2026-03-19,14,Resolved
+ESC-505,2026-03-06 00:00:00,RF-1529,Agent,TripHub,WhatsApp,Repeated follow-ups on refund status with no reply,Resolved,2026-03-15 00:00:00,9,RF-1529,,Valid Reference,RESOLVED,Resolved,2026-03-06,2026-03-15,9,Resolved
+ESC-506,2026-03-07 00:00:00,RF-1389,Agent,Orbit Travels,Email,"Agent chasing for a status update, no response",Resolved,2026-03-14 00:00:00,7,RF-1389,,Valid Reference,RESOLVED,Resolved,2026-03-07,2026-03-14,7,Resolved
+ESC-507,2026-03-07 00:00:00,RF-1517,Agent,Nomad Travel,Phone,"Ticket shows closed, Finance has no record of this refund",Resolved,2026-03-14 00:00:00,7,RF-1517,,Valid Reference,RESOLVED,Resolved,2026-03-07,2026-03-14,7,Resolved
+ESC-508,2026-03-08 00:00:00,RF-1042,Agent,Metro Yatra,Phone,Support says refund is done but agent says money not credited,Resolved,2026-03-22 00:00:00,14,RF-1042,,Valid Reference,RESOLVED,Resolved,2026-03-08,2026-03-22,14,Resolved
+ESC-509,2026-03-09 00:00:00,RF-1703,Agent,Skyline Travels,Email,Repeated follow-ups on refund status with no reply,Resolved,2026-03-13 00:00:00,4,RF-1703,,Valid Reference,RESOLVED,Resolved,2026-03-09,2026-03-13,4,Resolved
+ESC-510,2026-03-10 00:00:00,RF-1164,Agent,Sunrise Trips,Email,"Agent chasing for a status update, no response",Resolved,2026-03-23 00:00:00,13,RF-1164,,Valid Reference,RESOLVED,Resolved,2026-03-10,2026-03-23,13,Resolved
+ESC-511,2026-03-12 00:00:00,RF-1454,Agent,Pinnacle Getaways,Email,Repeated follow-ups on refund status with no reply,Resolved,2026-03-29 00:00:00,17,RF-1454,,Valid Reference,RESOLVED,Resolved,2026-03-12,2026-03-29,17,Resolved
+ESC-512,2026-03-13 00:00:00,RF-1671,Agent,Peak Journeys,Email,"Told refund rejected, but no reason given",Resolved,2026-03-30 00:00:00,17,RF-1671,,Valid Reference,RESOLVED,Resolved,2026-03-13,2026-03-30,17,Resolved
+ESC-513,2026-03-13 00:00:00,RF-1425,Agent,Yatri Junction,WhatsApp,Repeated follow-ups on refund status with no reply,Resolved,2026-03-17 00:00:00,4,RF-1425,,Valid Reference,RESOLVED,Resolved,2026-03-13,2026-03-17,4,Resolved
+ESC-514,2026-03-15 00:00:00,RF-1590,Agent,Wander Agency,Phone,"Agent chasing for a status update, no response",Resolved,2026-04-01 00:00:00,17,RF-1590,,Valid Reference,RESOLVED,Resolved,2026-03-15,2026-04-01,17,Resolved
+ESC-515,16/03/26,RF-1151,Agent,GoFly Holidays,WhatsApp,Repeated follow-ups on refund status with no reply,Resolved,2026-03-31 00:00:00,15,RF-1151,,Valid Reference,RESOLVED,Resolved,2026-03-16,2026-03-31,15,Resolved
+ESC-516,2026-03-17 00:00:00,RF-1021,Agent,Kaveri Tours,Phone,"Agent chasing for a status update, no response",Resolved,2026-04-02 00:00:00,16,RF-1021,,Valid Reference,RESOLVED,Resolved,2026-03-17,2026-04-02,16,Resolved
+ESC-517,2026-03-20 00:00:00,RF-1308,Agent,BlueJet Tours,WhatsApp,"Agent chasing for a status update, no response",Resolved,2026-03-25 00:00:00,5,RF-1308,,Valid Reference,RESOLVED,Resolved,2026-03-20,2026-03-25,5,Resolved
+ESC-518,2026-03-20 00:00:00,RF-1373,Agent,BlueJet Tours,Phone,Repeated follow-ups on refund status with no reply,Resolved,2026-04-06 00:00:00,17,RF-1373,,Valid Reference,RESOLVED,Resolved,2026-03-20,2026-04-06,17,Resolved
+ESC-519,2026-03-20 00:00:00,RF-1543,Agent,Yatri Junction,WhatsApp,"Agent chasing for a status update, no response",Open,,102,RF-1543,,Valid Reference,OPEN,Open,2026-03-20,,102,High
+ESC-520,2026-03-20 00:00:00,RF-1126,Agent,Metro Yatra,Email,"Agent chasing for a status update, no response",Resolved,2026-04-07 00:00:00,18,RF-1126,,Valid Reference,RESOLVED,Resolved,2026-03-20,2026-04-07,18,Resolved
+ESC-521,22-03-2026,RF-1817,Agent,TripHub,Email,Decline communicated without any policy explanation,Resolved,2026-03-29 00:00:00,7,RF-1817,,Valid Reference,RESOLVED,Resolved,2026-03-22,2026-03-29,7,Resolved
+ESC-522,2026-03-29 00:00:00,RF-1338,Agent,GoFly Holidays,Email,Repeated follow-ups on refund status with no reply,Resolved,2026-04-01 00:00:00,3,RF-1338,,Valid Reference,RESOLVED,Resolved,2026-03-29,2026-04-01,3,Resolved
+ESC-523,2026-03-31 00:00:00,no ref,Agent,Peak Journeys,Email,Repeated follow-ups on refund status with no reply,Resolved,2026-04-08 00:00:00,8,,,Missing Reference,RESOLVED,Resolved,2026-03-31,2026-04-08,8,Resolved
+ESC-524,2026-04-02 00:00:00,RF-1595,Agent,Metro Yatra,WhatsApp,Repeated follow-ups on refund status with no reply,Resolved,2026-04-06 00:00:00,4,RF-1595,,Valid Reference,RESOLVED,Resolved,2026-04-02,2026-04-06,4,Resolved
+ESC-525,02-04-2026,RF-1409,Agent,Nomad Travel,WhatsApp,Repeated follow-ups on refund status with no reply,Resolved,2026-04-17 00:00:00,15,RF-1409,,Valid Reference,RESOLVED,Resolved,2026-04-02,2026-04-17,15,Resolved
+ESC-526,02/04/26,RF-1632,Agent,BlueJet Tours,Email,"Agent chasing for a status update, no response",Open,,89,RF-1632,,Valid Reference,OPEN,Open,2026-04-02,,89,High
+ESC-527,2026-04-04 00:00:00,RF-1852,Agent,Metro Yatra,Email,"Agent chasing for a status update, no response",Open,,87,RF-1852,,Valid Reference,OPEN,Open,2026-04-04,,87,High
+ESC-528,2026-04-05 00:00:00,RF-1758,Agent,Yatri Junction,Phone,"Agent chasing for a status update, no response",Resolved,2026-04-07 00:00:00,2,RF-1758,,Valid Reference,RESOLVED,Resolved,2026-04-05,2026-04-07,2,Resolved
+ESC-529,2026-04-07 00:00:00,RF-1787,Agent,Peak Journeys,Phone,"Agent chasing for a status update, no response",Resolved,2026-04-16 00:00:00,9,RF-1787,,Valid Reference,RESOLVED,Resolved,2026-04-07,2026-04-16,9,Resolved
+ESC-530,2026-04-09 00:00:00,RF-1131,Agent,GoFly Holidays,WhatsApp,Repeated follow-ups on refund status with no reply,Resolved,2026-04-17 00:00:00,8,RF-1131,,Valid Reference,RESOLVED,Resolved,2026-04-09,2026-04-17,8,Resolved
+ESC-531,2026-04-11 00:00:00,RF-1738,Agent,TripHub,Phone,"Agent chasing for a status update, no response",Resolved,2026-04-20 00:00:00,9,RF-1738,,Valid Reference,RESOLVED,Resolved,2026-04-11,2026-04-20,9,Resolved
+ESC-532,2026-04-12 00:00:00,-,Agent,TripHub,Email,"No reference number given, agent chasing for two weeks",Resolved,2026-04-14 00:00:00,2,,,Missing Reference,RESOLVED,Resolved,2026-04-12,2026-04-14,2,Resolved
+ESC-533,2026-04-13 00:00:00,RF-1101,Agent,GoFly Holidays,Email,Repeated follow-ups on refund status with no reply,Resolved,2026-04-26 00:00:00,13,RF-1101,,Valid Reference,RESOLVED,Resolved,2026-04-13,2026-04-26,13,Resolved
+ESC-534,2026-04-13 00:00:00,RF-1007,Agent,TripHub,Phone,Repeated follow-ups on refund status with no reply,Resolved,15/04/26,2,RF-1007,,Valid Reference,RESOLVED,Resolved,2026-04-13,2026-04-15,2,Resolved
+ESC-535,2026-04-14 00:00:00,RF-1111,Agent,TripHub,Email,"Agent chasing for a status update, no response",Resolved,2026-04-21 00:00:00,7,RF-1111,,Valid Reference,RESOLVED,Resolved,2026-04-14,2026-04-21,7,Resolved
+ESC-536,2026-04-15 00:00:00,RF-1839,Agent,TripHub,Email,"Agent chasing for a status update, no response",Resolved,2026-04-23 00:00:00,8,RF-1839,,Valid Reference,RESOLVED,Resolved,2026-04-15,2026-04-23,8,Resolved
+ESC-537,2026-04-15 00:00:00,RF-1777,Agent,GoFly Holidays,Email,"Agent chasing for a status update, no response",Resolved,2026-04-30 00:00:00,15,RF-1777,,Valid Reference,RESOLVED,Resolved,2026-04-15,2026-04-30,15,Resolved
+ESC-538,2026-04-19 00:00:00,RF-1459,Agent,BlueJet Tours,WhatsApp,"Agent chasing for a status update, no response",Resolved,2026-05-04 00:00:00,15,RF-1459,,Valid Reference,RESOLVED,Resolved,2026-04-19,2026-05-04,15,Resolved
+ESC-539,2026-04-20 00:00:00,RF-1800,Agent,Anand Travels,Phone,"Ticket shows closed, Finance has no record of this refund",Resolved,2026-05-05 00:00:00,15,RF-1800,,Valid Reference,RESOLVED,Resolved,2026-04-20,2026-05-05,15,Resolved
+ESC-540,2026-04-20 00:00:00,RF-1020,Agent,BlueJet Tours,WhatsApp,Repeated follow-ups on refund status with no reply,Resolved,2026-04-27 00:00:00,7,RF-1020,,Valid Reference,RESOLVED,Resolved,2026-04-20,2026-04-27,7,Resolved
+ESC-541,2026-04-22 00:00:00,RF-1585,Internal,Wander Agency,WhatsApp,"Marked complete on Support side, nothing received by agent",Resolved,2026-05-02 00:00:00,10,RF-1585,,Valid Reference,RESOLVED,Resolved,2026-04-22,2026-05-02,10,Resolved
+ESC-542,2026-04-22 00:00:00,RF-1803,Agent,TripHub,Email,"Agent chasing for a status update, no response",Resolved,2026-05-05 00:00:00,13,RF-1803,,Valid Reference,RESOLVED,Resolved,2026-04-22,2026-05-05,13,Resolved
+ESC-543,2026-04-23 00:00:00,RF-1331,Agent,Wander Agency,WhatsApp,"Agent chasing for a status update, no response",Open,,68,RF-1331,,Valid Reference,OPEN,Open,2026-04-23,,68,High
+ESC-544,2026-04-25 00:00:00,RF-1333,Agent,Nomad Travel,Email,Repeated follow-ups on refund status with no reply,Resolved,09-05-2026,14,RF-1333,,Valid Reference,RESOLVED,Resolved,2026-04-25,2026-05-09,14,Resolved
+ESC-545,2026-04-25 00:00:00,RF-1859,Agent,Himalaya Holidays,Email,"Agent chasing for a status update, no response",Resolved,2026-05-01 00:00:00,6,RF-1859,,Valid Reference,RESOLVED,Resolved,2026-04-25,2026-05-01,6,Resolved
+ESC-546,2026-04-25 00:00:00,RF-1635,Agent,Wander Agency,Email,"Agent chasing for a status update, no response",Resolved,2026-04-27 00:00:00,2,RF-1635,,Valid Reference,RESOLVED,Resolved,2026-04-25,2026-04-27,2,Resolved
+ESC-547,2026-04-27 00:00:00,RF-1089,Agent,Sunrise Trips,Email,"Agent chasing for a status update, no response",Open,,64,RF-1089,,Valid Reference,OPEN,Open,2026-04-27,,64,High
+ESC-548,2026-04-28 00:00:00,no ref,Agent,Nomad Travel,Phone,"Sent refund request on Email, never got a ticket number",Resolved,2026-05-14 00:00:00,16,,,Missing Reference,RESOLVED,Resolved,2026-04-28,2026-05-14,16,Resolved
+ESC-549,30-04-2026,,Agent,GoFly Holidays,Phone,WhatsApp request appears to have been ignored entirely,Resolved,2026-05-06 00:00:00,6,,,Missing Reference,RESOLVED,Resolved,2026-04-30,2026-05-06,6,Resolved
+ESC-550,04-05-2026,RF-1324,Agent,Nomad Travel,Email,"Agent chasing for a status update, no response",Resolved,2026-05-11 00:00:00,7,RF-1324,,Valid Reference,RESOLVED,Resolved,2026-05-04,2026-05-11,7,Resolved
+ESC-551,2026-05-06 00:00:00,RF-1432,Agent,Global Wings,Phone,"Agent chasing for a status update, no response",Resolved,2026-05-14 00:00:00,8,RF-1432,,Valid Reference,RESOLVED,Resolved,2026-05-06,2026-05-14,8,Resolved
+ESC-552,2026-05-06 00:00:00,RF-1508,Internal,Metro Yatra,WhatsApp,"Ticket shows closed, Finance has no record of this refund",Open,,55,RF-1508,,Valid Reference,OPEN,Open,2026-05-06,,55,High
+ESC-553,2026-05-09 00:00:00,RF-1697,Agent,Voyage Desk,Email,"Agent chasing for a status update, no response",Open,,52,RF-1697,,Valid Reference,OPEN,Open,2026-05-09,,52,High
+ESC-554,2026-05-11 00:00:00,RF-1743,Agent,Global Wings,Email,Repeated follow-ups on refund status with no reply,Open,,50,RF-1743,,Valid Reference,OPEN,Open,2026-05-11,,50,High
+ESC-555,2026-05-12 00:00:00,RF-1248,Agent,Peak Journeys,WhatsApp,Repeated follow-ups on refund status with no reply,Open,,49,RF-1248,,Valid Reference,OPEN,Open,2026-05-12,,49,High
+ESC-556,2026-05-12 00:00:00,RF-1197,Agent,GoFly Holidays,WhatsApp,Two different refund figures quoted to the same agent,Resolved,2026-05-22 00:00:00,10,RF-1197,,Valid Reference,RESOLVED,Resolved,2026-05-12,2026-05-22,10,Resolved
+ESC-557,2026-05-13 00:00:00,RF-1363,Agent,Metro Yatra,WhatsApp,"Agent chasing for a status update, no response",Resolved,2026-05-19 00:00:00,6,RF-1363,,Valid Reference,RESOLVED,Resolved,2026-05-13,2026-05-19,6,Resolved
+ESC-558,2026-05-13 00:00:00,RF-1645,Agent,BlueJet Tours,Phone,"Ticket shows closed, Finance has no record of this refund",Open,,48,RF-1645,,Valid Reference,OPEN,Open,2026-05-13,,48,High
+ESC-559,2026-05-14 00:00:00,RF-1394,Agent,BlueJet Tours,Phone,Repeated follow-ups on refund status with no reply,Resolved,2026-05-20 00:00:00,6,RF-1394,,Valid Reference,RESOLVED,Resolved,2026-05-14,2026-05-20,6,Resolved
+ESC-560,2026-05-14 00:00:00,RF-1040,Internal,Voyage Desk,Phone,"Ticket shows closed, Finance has no record of this refund",Open,,47,RF-1040,,Valid Reference,OPEN,Open,2026-05-14,,47,High
+ESC-561,2026-05-16 00:00:00,RF-1524,Agent,Orbit Travels,Phone,"Agent chasing for a status update, no response",Resolved,2026-05-25 00:00:00,9,RF-1524,,Valid Reference,RESOLVED,Resolved,2026-05-16,2026-05-25,9,Resolved
+ESC-562,2026-05-16 00:00:00,RF-1805,Agent,Peak Journeys,Phone,Two different refund figures quoted to the same agent,Resolved,2026-05-22 00:00:00,6,RF-1805,,Valid Reference,RESOLVED,Resolved,2026-05-16,2026-05-22,6,Resolved
+ESC-563,2026-05-18 00:00:00,RF-1753,Agent,DeccanFly,Phone,Repeated follow-ups on refund status with no reply,Open,,43,RF-1753,,Valid Reference,OPEN,Open,2026-05-18,,43,High
+ESC-564,2026-05-18 00:00:00,RF-1535,Agent,Sunrise Trips,Email,Repeated follow-ups on refund status with no reply,Open,,43,RF-1535,,Valid Reference,OPEN,Open,2026-05-18,,43,High
+ESC-565,2026-05-19 00:00:00,RF-1118,Internal,Lotus Travel Co,Email,"Marked complete on Support side, nothing received by agent",Resolved,2026-05-27 00:00:00,8,RF-1118,,Valid Reference,RESOLVED,Resolved,2026-05-19,2026-05-27,8,Resolved
+ESC-566,2026-05-19 00:00:00,RF-1233,Agent,Orbit Travels,Email,Email request appears to have been ignored entirely,Open,,42,RF-1233,,Valid Reference,OPEN,Open,2026-05-19,,42,High
+ESC-567,2026-05-19 00:00:00,RF-1139,Agent,Nomad Travel,Phone,"Short payment - agent expected full amount, no deduction explained",Open,,42,RF-1139,,Valid Reference,OPEN,Open,2026-05-19,,42,High
+ESC-568,2026-05-23 00:00:00,RF-1501,Agent,Peak Journeys,WhatsApp,"Agent chasing for a status update, no response",Resolved,2026-06-03 00:00:00,11,RF-1501,,Valid Reference,RESOLVED,Resolved,2026-05-23,2026-06-03,11,Resolved
+ESC-569,2026-05-23 00:00:00,RF-1707,Agent,Coral Voyages,Phone,"Refund promised weeks ago, still sitting unpaid",Resolved,2026-06-09 00:00:00,17,RF-1707,,Valid Reference,RESOLVED,Resolved,2026-05-23,2026-06-09,17,Resolved
+ESC-570,2026-05-23 00:00:00,RF-1065,Agent,BlueJet Tours,Email,Refund amount received is less than the amount promised,Resolved,2026-05-27 00:00:00,4,RF-1065,,Valid Reference,RESOLVED,Resolved,2026-05-23,2026-05-27,4,Resolved
+ESC-571,2026-05-24 00:00:00,RF-1614,Agent,Metro Yatra,Email,"Told refund rejected, but no reason given",Open,,37,RF-1614,,Valid Reference,OPEN,Open,2026-05-24,,37,High
+ESC-572,2026-05-24 00:00:00,RF-1382,Agent,Wander Agency,Phone,"Short payment - agent expected full amount, no deduction explained",Open,,37,RF-1382,,Valid Reference,OPEN,Open,2026-05-24,,37,High
+ESC-573,2026-05-25 00:00:00,RF-1339,Agent,Peak Journeys,Email,"No reference number given, agent chasing for two weeks",Open,,36,RF-1339,,Valid Reference,OPEN,Open,2026-05-25,,36,High
+ESC-574,2026-05-26 00:00:00,RF-1416,Agent,Wander Agency,Phone,"Short payment - agent expected full amount, no deduction explained",Resolved,2026-06-02 00:00:00,7,RF-1416,,Valid Reference,RESOLVED,Resolved,2026-05-26,2026-06-02,7,Resolved
+ESC-575,27/05/26,RF-1355,Agent,Peak Journeys,Email,Refund amount received is less than the amount promised,Open,,34,RF-1355,,Valid Reference,OPEN,Open,2026-05-27,,34,High
+ESC-576,2026-05-28 00:00:00,RF-1776,Agent,Lotus Travel Co,Email,Decline communicated without any policy explanation,Resolved,2026-06-12 00:00:00,15,RF-1776,,Valid Reference,RESOLVED,Resolved,2026-05-28,2026-06-12,15,Resolved
+ESC-577,2026-05-29 00:00:00,RF-1199,Internal,Nomad Travel,Email,"Ticket shows closed, Finance has no record of this refund",Resolved,2026-06-14 00:00:00,16,RF-1199,,Valid Reference,RESOLVED,Resolved,2026-05-29,2026-06-14,16,Resolved
+ESC-578,2026-05-29 00:00:00,RF-1273,Internal,TripHub,Email,"Marked complete on Support side, nothing received by agent",Resolved,06/06/26,8,RF-1273,,Valid Reference,RESOLVED,Resolved,2026-05-29,2026-06-06,8,Resolved
+ESC-579,2026-05-31 00:00:00,RF-1422,Agent,Wander Agency,WhatsApp,Refund amount received is less than the amount promised,Resolved,2026-06-14 00:00:00,14,RF-1422,,Valid Reference,RESOLVED,Resolved,2026-05-31,2026-06-14,14,Resolved
+ESC-580,2026-05-31 00:00:00,RF-1672,Agent,TripHub,Phone,"Refund stuck, no one owns it",Open,,30,RF-1672,,Valid Reference,OPEN,Open,2026-05-31,,30,High
+ESC-581,2026-06-02 00:00:00,RF-1476,Agent,BlueJet Tours,WhatsApp,Repeated follow-ups on refund status with no reply,Open,,28,RF-1476,,Valid Reference,OPEN,Open,2026-06-02,,28,High
+ESC-582,2026-06-02 00:00:00,RF-1566,Agent,Skyline Travels,Email,Support says refund is done but agent says money not credited,Open,,28,RF-1566,,Valid Reference,OPEN,Open,2026-06-02,,28,High
+ESC-583,2026-06-02 00:00:00,RF-1211,Agent,Metro Yatra,Phone,Refund amount received is less than the amount promised,Open,,28,RF-1211,,Valid Reference,OPEN,Open,2026-06-02,,28,High
+ESC-584,2026-06-03 00:00:00,RF-1183,Agent,Global Wings,Phone,"Ticket shows closed, Finance has no record of this refund",Resolved,2026-06-19 00:00:00,16,RF-1183,,Valid Reference,RESOLVED,Resolved,2026-06-03,2026-06-19,16,Resolved
+ESC-585,2026-06-03 00:00:00,RF-1555,Agent,Global Wings,Phone,"Agent chasing for a status update, no response",Resolved,2026-06-08 00:00:00,5,RF-1555,,Valid Reference,RESOLVED,Resolved,2026-06-03,2026-06-08,5,Resolved
+ESC-586,2026-06-03 00:00:00,not known,Agent,Peak Journeys,Phone,Email request appears to have been ignored entirely,Open,,27,,,Missing Reference,OPEN,Open,2026-06-03,,27,High
+ESC-587,2026-06-05 00:00:00,RF-1099,Agent,Peak Journeys,Email,"Emailed refund request for DEL-DXB, never got a ticket number",Open,,25,RF-1099,,Valid Reference,OPEN,Open,2026-06-05,,25,High
+ESC-588,2026-06-05 00:00:00,RF-1092,Agent,Wander Agency,Email,"Agent chasing for a status update, no response",Open,,25,RF-1092,,Valid Reference,OPEN,Open,2026-06-05,,25,High
+ESC-589,2026-06-05 00:00:00,RF-1558,Agent,Peak Journeys,Email,"Marked complete on Support side, nothing received by agent",Resolved,2026-06-23 00:00:00,18,RF-1558,,Valid Reference,RESOLVED,Resolved,2026-06-05,2026-06-23,18,Resolved
+ESC-590,2026-06-06 00:00:00,RF-1188,Agent,TripHub,WhatsApp,Two different refund figures quoted to the same agent,Open,,24,RF-1188,,Valid Reference,OPEN,Open,2026-06-06,,24,High
+ESC-591,2026-06-07 00:00:00,RF-1466,Agent,Coral Voyages,WhatsApp,Refund amount received is less than the amount promised,Resolved,2026-06-11 00:00:00,4,RF-1466,,Valid Reference,RESOLVED,Resolved,2026-06-07,2026-06-11,4,Resolved
+ESC-592,2026-06-08 00:00:00,RF-1098,Agent,Nomad Travel,WhatsApp,WhatsApp refund request for BLR-MAA ignored for two weeks,Open,,22,RF-1098,,Valid Reference,OPEN,Open,2026-06-08,,22,High
+ESC-593,2026-06-09 00:00:00,RF-1062,Agent,DeccanFly,WhatsApp,"Told refund rejected, but no reason given",Open,,21,RF-1062,,Valid Reference,OPEN,Open,2026-06-09,,21,High
+ESC-594,2026-06-10 00:00:00,RF-1526,Agent,BlueJet Tours,WhatsApp,Refund amount received is less than the amount promised,Open,,20,RF-1526,,Valid Reference,OPEN,Open,2026-06-10,,20,High
+ESC-595,2026-06-10 00:00:00,RF-1144,Agent,SafarNama Travel,Email,"Marked complete on Support side, nothing received by agent",Open,,20,RF-1144,,Valid Reference,OPEN,Open,2026-06-10,,20,High
+ESC-596,2026-06-11 00:00:00,,Internal,Support,Email,Finance says they never received several refunds Support closed last month,Open,,19,,,Missing Reference,OPEN,Open,2026-06-11,,19,High
+ESC-597,2026-06-11 00:00:00,RF-1064,Agent,Orbit Travels,Email,"Ticket shows closed, Finance has no record of this refund",Open,,19,RF-1064,,Valid Reference,OPEN,Open,2026-06-11,,19,High
+ESC-598,2026-06-11 00:00:00,RF-1810,Agent,BlueJet Tours,Phone,"Ticket shows closed, Finance has no record of this refund",Resolved,2026-06-28 00:00:00,17,RF-1810,,Valid Reference,RESOLVED,Resolved,2026-06-11,2026-06-28,17,Resolved
+ESC-599,2026-06-11 00:00:00,RF-1598,Agent,Voyage Desk,Phone,"Refund promised weeks ago, still sitting unpaid",Open,,19,RF-1598,,Valid Reference,OPEN,Open,2026-06-11,,19,High
+ESC-600,2026-06-13 00:00:00,RF-1533,Agent,Metro Yatra,Email,"Ticket shows closed, Finance has no record of this refund",Resolved,2026-06-24 00:00:00,11,RF-1533,,Valid Reference,RESOLVED,Resolved,2026-06-13,2026-06-24,11,Resolved
+ESC-601,13/06/26,,Agent,SafarNama Travel,Phone,Two different refund figures quoted to the same agent,Resolved,17/06/26,4,,,Missing Reference,RESOLVED,Resolved,2026-06-13,2026-06-17,4,Resolved
+ESC-602,16/06/26,RF-1474,Agent,Kaveri Tours,Email,"Agent chasing for a status update, no response",Open,,14,RF-1474,,Valid Reference,OPEN,Open,2026-06-16,,14,Medium
+ESC-603,2026-06-16 00:00:00,RF-1336,Agent,TripHub,Email,"Marked complete on Support side, nothing received by agent",Open,,14,RF-1336,,Valid Reference,OPEN,Open,2026-06-16,,14,Medium
+ESC-604,2026-06-16 00:00:00,RF-1696,Agent,Peak Journeys,Email,"Ticket shows closed, Finance has no record of this refund",Resolved,2026-06-18 00:00:00,2,RF-1696,,Valid Reference,RESOLVED,Resolved,2026-06-16,2026-06-18,2,Resolved
+ESC-605,2026-06-17 00:00:00,RF-1638,Internal,Wander Agency,Email,"Ticket shows closed, Finance has no record of this refund",Open,,13,RF-1638,,Valid Reference,OPEN,Open,2026-06-17,,13,Medium
+ESC-606,2026-06-17 00:00:00,,Agent,Himalaya Holidays,Email,"No reference number given, agent chasing for two weeks",Open,,13,,,Missing Reference,OPEN,Open,2026-06-17,,13,Medium
+ESC-607,2026-06-17 00:00:00,RF-1067,Agent,GoFly Holidays,Phone,"Ticket shows closed, Finance has no record of this refund",Open,,13,RF-1067,,Valid Reference,OPEN,Open,2026-06-17,,13,Medium
+ESC-608,2026-06-17 00:00:00,not known,Agent,Peak Journeys,WhatsApp,Email request appears to have been ignored entirely,Open,,13,,,Missing Reference,OPEN,Open,2026-06-17,,13,Medium
+ESC-609,2026-06-18 00:00:00,RF-1390,Agent,Metro Yatra,Email,Two different refund figures quoted to the same agent,Open,,12,RF-1390,,Valid Reference,OPEN,Open,2026-06-18,,12,Medium
+ESC-610,2026-06-18 00:00:00,RF-1549,Agent,Peak Journeys,Phone,Two different refund figures quoted to the same agent,Open,,12,RF-1549,,Valid Reference,OPEN,Open,2026-06-18,,12,Medium
+ESC-611,2026-06-19 00:00:00,RF-1778,Agent,Skyline Travels,Email,"No update at all, payout stuck in approval queue",Resolved,2026-06-29 00:00:00,10,RF-1778,,Valid Reference,RESOLVED,Resolved,2026-06-19,2026-06-29,10,Resolved
+ESC-612,2026-06-19 00:00:00,RF-1446,Agent,Orbit Travels,Phone,Two different refund figures quoted to the same agent,Open,,11,RF-1446,,Valid Reference,OPEN,Open,2026-06-19,,11,Medium
+ESC-613,2026-06-19 00:00:00,RF-1313,Agent,SafarNama Travel,Email,Refund amount received is less than the amount promised,Open,,11,RF-1313,,Valid Reference,OPEN,Open,2026-06-19,,11,Medium
+ESC-614,2026-06-21 00:00:00,RF-1001,Agent,Skyline Travels,Email,"Refund promised weeks ago, still sitting unpaid",Open,,9,RF-1001,,Valid Reference,OPEN,Open,2026-06-21,,9,Medium
+ESC-615,2026-06-22 00:00:00,RF-1574,Agent,GoFly Holidays,WhatsApp,"Agent chasing for a status update, no response",Open,,8,RF-1574,,Valid Reference,OPEN,Open,2026-06-22,,8,Medium
+ESC-616,2026-06-22 00:00:00,RF-1537,Agent,Sunrise Trips,WhatsApp,"No update at all, payout stuck in approval queue",Open,,8,RF-1537,,Valid Reference,OPEN,Open,2026-06-22,,8,Medium
+ESC-617,2026-06-23 00:00:00,RF-1259,Agent,BlueJet Tours,Phone,"Refund promised weeks ago, still sitting unpaid",Resolved,2026-06-25 00:00:00,2,RF-1259,,Valid Reference,RESOLVED,Resolved,2026-06-23,2026-06-25,2,Resolved
+ESC-618,2026-06-24 00:00:00,RF-1152,Agent,BlueJet Tours,Email,Two different refund figures quoted to the same agent,Open,,6,RF-1152,,Valid Reference,OPEN,Open,2026-06-24,,6,Normal
+ESC-619,2026-06-25 00:00:00,RF-1123,Agent,BlueJet Tours,Email,"No update at all, payout stuck in approval queue",Open,,5,RF-1123,,Valid Reference,OPEN,Open,2026-06-25,,5,Normal
+ESC-620,2026-06-25 00:00:00,RF-1745,Agent,BlueJet Tours,Email,"No update at all, payout stuck in approval queue",Open,,5,RF-1745,,Valid Reference,OPEN,Open,2026-06-25,,5,Normal
+ESC-621,2026-06-25 00:00:00,-,Agent,Himalaya Holidays,Phone,Email request appears to have been ignored entirely,Open,,5,,,Missing Reference,OPEN,Open,2026-06-25,,5,Normal
+ESC-622,2026-06-25 00:00:00,RF-1221,Agent,Kaveri Tours,Email,Repeated follow-ups on refund status with no reply,Open,,5,RF-1221,,Valid Reference,OPEN,Open,2026-06-25,,5,Normal
+ESC-623,2026-06-25 00:00:00,not known,Agent,GoFly Holidays,Email,"Sent refund request on WhatsApp, never got a ticket number",Open,,5,,,Missing Reference,OPEN,Open,2026-06-25,,5,Normal
+ESC-624,2026-06-26 00:00:00,RF-1145,Agent,Peak Journeys,Email,"Refund promised weeks ago, still sitting unpaid",Open,,4,RF-1145,,Valid Reference,OPEN,Open,2026-06-26,,4,Normal
+ESC-625,2026-06-26 00:00:00,RF-1809,Agent,Metro Yatra,Email,"Marked complete on Support side, nothing received by agent",Open,,4,RF-1809,,Valid Reference,OPEN,Open,2026-06-26,,4,Normal
+ESC-626,2026-06-26 00:00:00,RF-1490,Agent,Metro Yatra,Email,"Marked complete on Support side, nothing received by agent",Open,,4,RF-1490,,Valid Reference,OPEN,Open,2026-06-26,,4,Normal
+ESC-627,2026-06-26 00:00:00,-,Agent,Sunrise Trips,Email,WhatsApp request appears to have been ignored entirely,Open,,4,,,Missing Reference,OPEN,Open,2026-06-26,,4,Normal
+ESC-628,2026-06-27 00:00:00,RF-1166,Agent,Peak Journeys,WhatsApp,Email request appears to have been ignored entirely,Open,,3,RF-1166,,Valid Reference,OPEN,Open,2026-06-27,,3,Normal
+ESC-629,27/06/26,RF-1129,Agent,Global Wings,Email,Repeated follow-ups on refund status with no reply,Open,,3,RF-1129,,Valid Reference,OPEN,Open,2026-06-27,,3,Normal
+ESC-630,2026-06-27 00:00:00,RF-1832,Agent,Nomad Travel,Phone,Refund amount received is less than the amount promised,Open,,3,RF-1832,,Valid Reference,OPEN,Open,2026-06-27,,3,Normal
+ESC-631,2026-06-27 00:00:00,RF-1010,Agent,BlueJet Tours,Phone,Repeated follow-ups on refund status with no reply,Open,,3,RF-1010,,Valid Reference,OPEN,Open,2026-06-27,,3,Normal
+ESC-632,2026-06-27 00:00:00,,Agent,Voyage Desk,Email,Email request appears to have been ignored entirely,Open,,3,,,Missing Reference,OPEN,Open,2026-06-27,,3,Normal
+ESC-633,2026-06-27 00:00:00,no ref,Agent,BlueJet Tours,Email,"Sent refund request on Email, never got a ticket number",Open,,3,,,Missing Reference,OPEN,Open,2026-06-27,,3,Normal
+ESC-634,2026-06-27 00:00:00,RF-1458,Agent,Skyline Travels,Phone,"Marked complete on Support side, nothing received by agent",Open,,3,RF-1458,,Valid Reference,OPEN,Open,2026-06-27,,3,Normal
+ESC-635,2026-06-27 00:00:00,RF-1547,Agent,Metro Yatra,WhatsApp,WhatsApp request appears to have been ignored entirely,Resolved,2026-06-29 00:00:00,2,RF-1547,,Valid Reference,RESOLVED,Resolved,2026-06-27,2026-06-29,2,Resolved
+ESC-636,2026-06-27 00:00:00,RF-1757,Agent,Wander Agency,WhatsApp,"No update at all, payout stuck in approval queue",Open,,3,RF-1757,,Valid Reference,OPEN,Open,2026-06-27,,3,Normal
+ESC-637,2026-06-27 00:00:00,not known,Agent,Coral Voyages,WhatsApp,Email request appears to have been ignored entirely,Open,,3,,,Missing Reference,OPEN,Open,2026-06-27,,3,Normal
+ESC-638,2026-06-28 00:00:00,RF-1794,Internal,Sunrise Trips,WhatsApp,"Ticket shows closed, Finance has no record of this refund",Open,,2,RF-1794,,Valid Reference,OPEN,Open,2026-06-28,,2,Normal
+ESC-639,2026-06-28 00:00:00,RF-1292,Agent,Voyage Desk,Phone,"Agent chasing for a status update, no response",Open,,2,RF-1292,,Valid Reference,OPEN,Open,2026-06-28,,2,Normal
+ESC-640,2026-06-28 00:00:00,RF-1668,Agent,Peak Journeys,Email,Support says refund is done but agent says money not credited,Open,,2,RF-1668,,Valid Reference,OPEN,Open,2026-06-28,,2,Normal
+ESC-641,2026-06-28 00:00:00,RF-1854,Agent,DeccanFly,Email,Support says refund is done but agent says money not credited,Open,,2,RF-1854,,Valid Reference,OPEN,Open,2026-06-28,,2,Normal
+ESC-642,2026-06-28 00:00:00,,Agent,Orbit Travels,WhatsApp,"No reference number given, agent chasing for two weeks",Open,,2,,,Missing Reference,OPEN,Open,2026-06-28,,2,Normal
+ESC-643,2026-06-28 00:00:00,RF-1560,Internal,TripHub,Email,Support says refund is done but agent says money not credited,Open,,2,RF-1560,,Valid Reference,OPEN,Open,2026-06-28,,2,Normal
+ESC-644,2026-06-29 00:00:00,RF-1779,Agent,TripHub,WhatsApp,"Sent refund request on Email, never got a ticket number",Open,,1,RF-1779,,Valid Reference,OPEN,Open,2026-06-29,,1,Normal
+ESC-645,2026-06-29 00:00:00,no ref,Agent,Voyage Desk,WhatsApp,WhatsApp request appears to have been ignored entirely,Open,,1,,,Missing Reference,OPEN,Open,2026-06-29,,1,Normal
+ESC-646,2026-06-29 00:00:00,no ref,Agent,Himalaya Holidays,Email,"No reference number given, agent chasing for two weeks",Open,,1,,,Missing Reference,OPEN,Open,2026-06-29,,1,Normal
+ESC-647,2026-06-29 00:00:00,RF-1791,Agent,TripHub,Email,"Agent chasing for a status update, no response",Open,,1,RF-1791,,Valid Reference,OPEN,Open,2026-06-29,,1,Normal
+ESC-648,2026-06-29 00:00:00,RF-1511,Agent,Anand Travels,Email,"Refund promised weeks ago, still sitting unpaid",Open,,1,RF-1511,,Valid Reference,OPEN,Open,2026-06-29,,1,Normal
+ESC-649,2026-06-29 00:00:00,RF-1516,Agent,GoFly Holidays,Email,"Ticket shows closed, Finance has no record of this refund",Open,,1,RF-1516,,Valid Reference,OPEN,Open,2026-06-29,,1,Normal
+ESC-650,2026-06-30 00:00:00,no ref,Agent,Peak Journeys,Email,Email request appears to have been ignored entirely,Open,,0,,,Missing Reference,OPEN,Open,2026-06-30,,0,Normal
+ESC-651,2026-06-30 00:00:00,RF-1146,Agent,Wander Agency,Email,Email request appears to have been ignored entirely,Open,,0,RF-1146,,Valid Reference,OPEN,Open,2026-06-30,,0,Normal
+ESC-652,2026-06-30 00:00:00,RF-1281,Agent,Voyage Desk,Phone,"Agent chasing for a status update, no response",Open,,0,RF-1281,,Valid Reference,OPEN,Open,2026-06-30,,0,Normal
+ESC-653,2026-06-30 00:00:00,RF-1444,Agent,GoFly Holidays,Email,"Ticket shows closed, Finance has no record of this refund",Open,,0,RF-1444,,Valid Reference,OPEN,Open,2026-06-30,,0,Normal
+ESC-654,2026-06-30 00:00:00,RF-1236,Agent,BlueJet Tours,Phone,"No reference number given, agent chasing for two weeks",Open,,0,RF-1236,,Valid Reference,OPEN,Open,2026-06-30,,0,Normal
+ESC-655,2026-06-30 00:00:00,RF-1285,Agent,BlueJet Tours,Email,"Marked complete on Support side, nothing received by agent",Open,,0,RF-1285,,Valid Reference,OPEN,Open,2026-06-30,,0,Normal

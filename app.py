@@ -19,8 +19,7 @@ st.caption(
     "and escalation management"
 )
 
-DATA_FOLDER = "bharattrip_dashboard_data"
-
+DATA_FOLDER = "."
 
 # --------------------------------------------------
 # DATA LOADING

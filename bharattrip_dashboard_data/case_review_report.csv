@@ -1,0 +1,86 @@
+Escalation ID,Normalized_Refund_ID,Agent / Team,Complaint,Escalation_Age_Days,Priority,AI_Issue_Category,Responsible_Team,Recommended_Next_Action
+ESC-503,RF-1202,TripHub,"Agent chasing for a status update, no response",117,High,Status Communication Issue,Support,Check the latest refund status and send a verified update to the agent.
+ESC-519,RF-1543,Yatri Junction,"Agent chasing for a status update, no response",102,High,Status Communication Issue,Support,Check the latest refund status and send a verified update to the agent.
+ESC-526,RF-1632,BlueJet Tours,"Agent chasing for a status update, no response",89,High,Status Communication Issue,Support,Check the latest refund status and send a verified update to the agent.
+ESC-527,RF-1852,Metro Yatra,"Agent chasing for a status update, no response",87,High,Status Communication Issue,Support,Check the latest refund status and send a verified update to the agent.
+ESC-543,RF-1331,Wander Agency,"Agent chasing for a status update, no response",68,High,Status Communication Issue,Support,Check the latest refund status and send a verified update to the agent.
+ESC-547,RF-1089,Sunrise Trips,"Agent chasing for a status update, no response",64,High,Status Communication Issue,Support,Check the latest refund status and send a verified update to the agent.
+ESC-552,RF-1508,Metro Yatra,"Ticket shows closed, Finance has no record of this refund",55,High,Support-Finance Coordination Issue,Support + Finance,Compare Support and Finance records and verify payment evidence.
+ESC-553,RF-1697,Voyage Desk,"Agent chasing for a status update, no response",52,High,Status Communication Issue,Support,Check the latest refund status and send a verified update to the agent.
+ESC-554,RF-1743,Global Wings,Repeated follow-ups on refund status with no reply,50,High,Status Communication Issue,Support,Check the latest refund status and send a verified update to the agent.
+ESC-555,RF-1248,Peak Journeys,Repeated follow-ups on refund status with no reply,49,High,Status Communication Issue,Support,Check the latest refund status and send a verified update to the agent.
+ESC-558,RF-1645,BlueJet Tours,"Ticket shows closed, Finance has no record of this refund",48,High,Support-Finance Coordination Issue,Support + Finance,Compare Support and Finance records and verify payment evidence.
+ESC-560,RF-1040,Voyage Desk,"Ticket shows closed, Finance has no record of this refund",47,High,Support-Finance Coordination Issue,Support + Finance,Compare Support and Finance records and verify payment evidence.
+ESC-563,RF-1753,DeccanFly,Repeated follow-ups on refund status with no reply,43,High,Status Communication Issue,Support,Check the latest refund status and send a verified update to the agent.
+ESC-564,RF-1535,Sunrise Trips,Repeated follow-ups on refund status with no reply,43,High,Status Communication Issue,Support,Check the latest refund status and send a verified update to the agent.
+ESC-566,RF-1233,Orbit Travels,Email request appears to have been ignored entirely,42,High,Request Intake / Tracking Issue,Support,Verify the original request channel and create or locate the refund record.
+ESC-567,RF-1139,Nomad Travel,"Short payment - agent expected full amount, no deduction explained",42,High,Refund Amount Discrepancy,Finance,"Compare the approved amount, deduction and actual payment."
+ESC-571,RF-1614,Metro Yatra,"Told refund rejected, but no reason given",37,High,Refund Eligibility / Decline Issue,Finance,Review the rejection reason and verify that the decision was communicated.
+ESC-572,RF-1382,Wander Agency,"Short payment - agent expected full amount, no deduction explained",37,High,Refund Amount Discrepancy,Finance,"Compare the approved amount, deduction and actual payment."
+ESC-573,RF-1339,Peak Journeys,"No reference number given, agent chasing for two weeks",36,High,Request Intake / Tracking Issue,Support,Verify the original request channel and create or locate the refund record.
+ESC-575,RF-1355,Peak Journeys,Refund amount received is less than the amount promised,34,High,Refund Amount Discrepancy,Finance,"Compare the approved amount, deduction and actual payment."
+ESC-580,RF-1672,TripHub,"Refund stuck, no one owns it",30,High,Other / Manual Review,Operations,Assign the case for manual investigation.
+ESC-581,RF-1476,BlueJet Tours,Repeated follow-ups on refund status with no reply,28,High,Status Communication Issue,Support,Check the latest refund status and send a verified update to the agent.
+ESC-582,RF-1566,Skyline Travels,Support says refund is done but agent says money not credited,28,High,Other / Manual Review,Operations,Assign the case for manual investigation.
+ESC-583,RF-1211,Metro Yatra,Refund amount received is less than the amount promised,28,High,Refund Amount Discrepancy,Finance,"Compare the approved amount, deduction and actual payment."
+ESC-586,,Peak Journeys,Email request appears to have been ignored entirely,27,High,Request Intake / Tracking Issue,Support,Verify the original request channel and create or locate the refund record.
+ESC-587,RF-1099,Peak Journeys,"Emailed refund request for DEL-DXB, never got a ticket number",25,High,Request Intake / Tracking Issue,Support,Verify the original request channel and create or locate the refund record.
+ESC-588,RF-1092,Wander Agency,"Agent chasing for a status update, no response",25,High,Status Communication Issue,Support,Check the latest refund status and send a verified update to the agent.
+ESC-590,RF-1188,TripHub,Two different refund figures quoted to the same agent,24,High,Refund Amount Discrepancy,Finance,"Compare the approved amount, deduction and actual payment."
+ESC-592,RF-1098,Nomad Travel,WhatsApp refund request for BLR-MAA ignored for two weeks,22,High,Request Intake / Tracking Issue,Support,Verify the original request channel and create or locate the refund record.
+ESC-593,RF-1062,DeccanFly,"Told refund rejected, but no reason given",21,High,Refund Eligibility / Decline Issue,Finance,Review the rejection reason and verify that the decision was communicated.
+ESC-594,RF-1526,BlueJet Tours,Refund amount received is less than the amount promised,20,High,Refund Amount Discrepancy,Finance,"Compare the approved amount, deduction and actual payment."
+ESC-595,RF-1144,SafarNama Travel,"Marked complete on Support side, nothing received by agent",20,High,Support-Finance Coordination Issue,Support + Finance,Compare Support and Finance records and verify payment evidence.
+ESC-596,,Support,Finance says they never received several refunds Support closed last month,19,High,Other / Manual Review,Operations,Assign the case for manual investigation.
+ESC-597,RF-1064,Orbit Travels,"Ticket shows closed, Finance has no record of this refund",19,High,Support-Finance Coordination Issue,Support + Finance,Compare Support and Finance records and verify payment evidence.
+ESC-599,RF-1598,Voyage Desk,"Refund promised weeks ago, still sitting unpaid",19,High,Pending Payout Issue,Finance,Check the Finance approval queue and confirm the expected next action.
+ESC-602,RF-1474,Kaveri Tours,"Agent chasing for a status update, no response",14,Medium,Status Communication Issue,Support,Check the latest refund status and send a verified update to the agent.
+ESC-603,RF-1336,TripHub,"Marked complete on Support side, nothing received by agent",14,Medium,Support-Finance Coordination Issue,Support + Finance,Compare Support and Finance records and verify payment evidence.
+ESC-605,RF-1638,Wander Agency,"Ticket shows closed, Finance has no record of this refund",13,Medium,Support-Finance Coordination Issue,Support + Finance,Compare Support and Finance records and verify payment evidence.
+ESC-606,,Himalaya Holidays,"No reference number given, agent chasing for two weeks",13,Medium,Request Intake / Tracking Issue,Support,Verify the original request channel and create or locate the refund record.
+ESC-607,RF-1067,GoFly Holidays,"Ticket shows closed, Finance has no record of this refund",13,Medium,Support-Finance Coordination Issue,Support + Finance,Compare Support and Finance records and verify payment evidence.
+ESC-608,,Peak Journeys,Email request appears to have been ignored entirely,13,Medium,Request Intake / Tracking Issue,Support,Verify the original request channel and create or locate the refund record.
+ESC-609,RF-1390,Metro Yatra,Two different refund figures quoted to the same agent,12,Medium,Refund Amount Discrepancy,Finance,"Compare the approved amount, deduction and actual payment."
+ESC-610,RF-1549,Peak Journeys,Two different refund figures quoted to the same agent,12,Medium,Refund Amount Discrepancy,Finance,"Compare the approved amount, deduction and actual payment."
+ESC-612,RF-1446,Orbit Travels,Two different refund figures quoted to the same agent,11,Medium,Refund Amount Discrepancy,Finance,"Compare the approved amount, deduction and actual payment."
+ESC-613,RF-1313,SafarNama Travel,Refund amount received is less than the amount promised,11,Medium,Refund Amount Discrepancy,Finance,"Compare the approved amount, deduction and actual payment."
+ESC-614,RF-1001,Skyline Travels,"Refund promised weeks ago, still sitting unpaid",9,Medium,Pending Payout Issue,Finance,Check the Finance approval queue and confirm the expected next action.
+ESC-615,RF-1574,GoFly Holidays,"Agent chasing for a status update, no response",8,Medium,Status Communication Issue,Support,Check the latest refund status and send a verified update to the agent.
+ESC-616,RF-1537,Sunrise Trips,"No update at all, payout stuck in approval queue",8,Medium,Pending Payout Issue,Finance,Check the Finance approval queue and confirm the expected next action.
+ESC-618,RF-1152,BlueJet Tours,Two different refund figures quoted to the same agent,6,Normal,Refund Amount Discrepancy,Finance,"Compare the approved amount, deduction and actual payment."
+ESC-619,RF-1123,BlueJet Tours,"No update at all, payout stuck in approval queue",5,Normal,Pending Payout Issue,Finance,Check the Finance approval queue and confirm the expected next action.
+ESC-620,RF-1745,BlueJet Tours,"No update at all, payout stuck in approval queue",5,Normal,Pending Payout Issue,Finance,Check the Finance approval queue and confirm the expected next action.
+ESC-621,,Himalaya Holidays,Email request appears to have been ignored entirely,5,Normal,Request Intake / Tracking Issue,Support,Verify the original request channel and create or locate the refund record.
+ESC-622,RF-1221,Kaveri Tours,Repeated follow-ups on refund status with no reply,5,Normal,Status Communication Issue,Support,Check the latest refund status and send a verified update to the agent.
+ESC-623,,GoFly Holidays,"Sent refund request on WhatsApp, never got a ticket number",5,Normal,Request Intake / Tracking Issue,Support,Verify the original request channel and create or locate the refund record.
+ESC-624,RF-1145,Peak Journeys,"Refund promised weeks ago, still sitting unpaid",4,Normal,Pending Payout Issue,Finance,Check the Finance approval queue and confirm the expected next action.
+ESC-625,RF-1809,Metro Yatra,"Marked complete on Support side, nothing received by agent",4,Normal,Support-Finance Coordination Issue,Support + Finance,Compare Support and Finance records and verify payment evidence.
+ESC-626,RF-1490,Metro Yatra,"Marked complete on Support side, nothing received by agent",4,Normal,Support-Finance Coordination Issue,Support + Finance,Compare Support and Finance records and verify payment evidence.
+ESC-627,,Sunrise Trips,WhatsApp request appears to have been ignored entirely,4,Normal,Request Intake / Tracking Issue,Support,Verify the original request channel and create or locate the refund record.
+ESC-628,RF-1166,Peak Journeys,Email request appears to have been ignored entirely,3,Normal,Request Intake / Tracking Issue,Support,Verify the original request channel and create or locate the refund record.
+ESC-629,RF-1129,Global Wings,Repeated follow-ups on refund status with no reply,3,Normal,Status Communication Issue,Support,Check the latest refund status and send a verified update to the agent.
+ESC-630,RF-1832,Nomad Travel,Refund amount received is less than the amount promised,3,Normal,Refund Amount Discrepancy,Finance,"Compare the approved amount, deduction and actual payment."
+ESC-631,RF-1010,BlueJet Tours,Repeated follow-ups on refund status with no reply,3,Normal,Status Communication Issue,Support,Check the latest refund status and send a verified update to the agent.
+ESC-632,,Voyage Desk,Email request appears to have been ignored entirely,3,Normal,Request Intake / Tracking Issue,Support,Verify the original request channel and create or locate the refund record.
+ESC-633,,BlueJet Tours,"Sent refund request on Email, never got a ticket number",3,Normal,Request Intake / Tracking Issue,Support,Verify the original request channel and create or locate the refund record.
+ESC-634,RF-1458,Skyline Travels,"Marked complete on Support side, nothing received by agent",3,Normal,Support-Finance Coordination Issue,Support + Finance,Compare Support and Finance records and verify payment evidence.
+ESC-636,RF-1757,Wander Agency,"No update at all, payout stuck in approval queue",3,Normal,Pending Payout Issue,Finance,Check the Finance approval queue and confirm the expected next action.
+ESC-637,,Coral Voyages,Email request appears to have been ignored entirely,3,Normal,Request Intake / Tracking Issue,Support,Verify the original request channel and create or locate the refund record.
+ESC-638,RF-1794,Sunrise Trips,"Ticket shows closed, Finance has no record of this refund",2,Normal,Support-Finance Coordination Issue,Support + Finance,Compare Support and Finance records and verify payment evidence.
+ESC-639,RF-1292,Voyage Desk,"Agent chasing for a status update, no response",2,Normal,Status Communication Issue,Support,Check the latest refund status and send a verified update to the agent.
+ESC-640,RF-1668,Peak Journeys,Support says refund is done but agent says money not credited,2,Normal,Other / Manual Review,Operations,Assign the case for manual investigation.
+ESC-641,RF-1854,DeccanFly,Support says refund is done but agent says money not credited,2,Normal,Other / Manual Review,Operations,Assign the case for manual investigation.
+ESC-642,,Orbit Travels,"No reference number given, agent chasing for two weeks",2,Normal,Request Intake / Tracking Issue,Support,Verify the original request channel and create or locate the refund record.
+ESC-643,RF-1560,TripHub,Support says refund is done but agent says money not credited,2,Normal,Other / Manual Review,Operations,Assign the case for manual investigation.
+ESC-644,RF-1779,TripHub,"Sent refund request on Email, never got a ticket number",1,Normal,Request Intake / Tracking Issue,Support,Verify the original request channel and create or locate the refund record.
+ESC-645,,Voyage Desk,WhatsApp request appears to have been ignored entirely,1,Normal,Request Intake / Tracking Issue,Support,Verify the original request channel and create or locate the refund record.
+ESC-646,,Himalaya Holidays,"No reference number given, agent chasing for two weeks",1,Normal,Request Intake / Tracking Issue,Support,Verify the original request channel and create or locate the refund record.
+ESC-647,RF-1791,TripHub,"Agent chasing for a status update, no response",1,Normal,Status Communication Issue,Support,Check the latest refund status and send a verified update to the agent.
+ESC-648,RF-1511,Anand Travels,"Refund promised weeks ago, still sitting unpaid",1,Normal,Pending Payout Issue,Finance,Check the Finance approval queue and confirm the expected next action.
+ESC-649,RF-1516,GoFly Holidays,"Ticket shows closed, Finance has no record of this refund",1,Normal,Support-Finance Coordination Issue,Support + Finance,Compare Support and Finance records and verify payment evidence.
+ESC-650,,Peak Journeys,Email request appears to have been ignored entirely,0,Normal,Request Intake / Tracking Issue,Support,Verify the original request channel and create or locate the refund record.
+ESC-651,RF-1146,Wander Agency,Email request appears to have been ignored entirely,0,Normal,Request Intake / Tracking Issue,Support,Verify the original request channel and create or locate the refund record.
+ESC-652,RF-1281,Voyage Desk,"Agent chasing for a status update, no response",0,Normal,Status Communication Issue,Support,Check the latest refund status and send a verified update to the agent.
+ESC-653,RF-1444,GoFly Holidays,"Ticket shows closed, Finance has no record of this refund",0,Normal,Support-Finance Coordination Issue,Support + Finance,Compare Support and Finance records and verify payment evidence.
+ESC-654,RF-1236,BlueJet Tours,"No reference number given, agent chasing for two weeks",0,Normal,Request Intake / Tracking Issue,Support,Verify the original request channel and create or locate the refund record.
+ESC-655,RF-1285,BlueJet Tours,"Marked complete on Support side, nothing received by agent",0,Normal,Support-Finance Coordination Issue,Support + Finance,Compare Support and Finance records and verify payment evidence.

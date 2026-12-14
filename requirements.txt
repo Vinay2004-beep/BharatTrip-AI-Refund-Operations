@@ -1,11 +1,4 @@
-requirements = """streamlit
+streamlit
 pandas
 numpy
 openpyxl
-plotly
-"""
-
-with open("requirements.txt", "w") as file:
-    file.write(requirements)
-
-print("Updated requirements.txt successfully.")

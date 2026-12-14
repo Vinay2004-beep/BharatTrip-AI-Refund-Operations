@@ -1,0 +1,756 @@
+Ticket ID,Agent,Route,Refund Amount (INR),Request Date,Last Updated,Status,Handled By,Channel,Notes
+RF-1286,Sunrise Trips,DEL-KTM,10200.0,2026-05-25 00:00:00,2026-05-31 00:00:00,Closed,Aditi M.,WhatsApp,"refund processed, informed agent"
+RF-1757,Wander Agency,COK-DXB,22900.0,09-06-2026,2026-06-28 00:00:00,Closed,Faizan K.,Phone,"refund processed, informed agent"
+RF-1580,Skyline Travels,DEL-KUL,34300.0,2026-02-10 00:00:00,2026-02-18 00:00:00,Closed,Vikram T.,Email,customer notified
+RF-1090,ZipTrip,PNQ-DEL,10300.0,2026-03-26 00:00:00,2026-04-05 00:00:00,Closed,,Portal,"refund processed, informed agent"
+RF-1295,Metro Yatra,BOM-DXB,28800.0,2026-02-16 00:00:00,2026-02-19 00:00:00,Closed,Aditi M.,Phone,refund given
+RF-1148,Skyline Travels,COK-DXB,16500.0,30/05/26,2026-06-09 00:00:00,Closed,Faizan K.,Portal,closed - agent informed
+RF-1570,Skyline Travels,BLR-DXB,23600.0,2026-06-18 00:00:00,2026-06-20 00:00:00,Closed,Rakesh N.,WhatsApp,customer notified
+RF 1750,BlueJet Tours,DEL-CCU,12900.0,2026-02-07 00:00:00,2026-02-17 00:00:00,Closed,Aditi M.,Phone,amount credited as per process
+RF-1018,Voyage Desk,BOM-DXB,14500.0,2026-05-10 00:00:00,2026-05-10 00:00:00,Closed,Faizan K.,Portal,refund given
+RF-1595,Metro Yatra,GOI-BOM,4000.0,2026-03-18 00:00:00,2026-03-24 00:00:00,Closed,Rakesh N.,Phone,amount credited as per process
+RF-1386,TripHub,HYD-DEL,8000.0,2026-04-25 00:00:00,2026-05-03 00:00:00,Closed,Rakesh N.,Portal,refund given
+RF-1252,TripHub,DEL-KUL,21100.0,2026-05-18 00:00:00,2026-06-05 00:00:00,Closed,Priya S.,Phone,amount credited as per process
+RF-1775,Sunrise Trips,DEL-CCU,9400.0,19/03/26,2026-03-31 00:00:00,Closed,Aditi M.,Portal,done
+RF-1725,GoFly Holidays,MAA-CMB,16700.0,2026-03-31 00:00:00,2026-04-08 00:00:00,Closed,Rakesh N.,Phone,customer notified
+RF-1851,Voyage Desk,BLR-DXB,30500.0,2026-04-17 00:00:00,2026-04-26 00:00:00,Closed,Aditi M.,Email,"refund processed, informed agent"
+RF-1365,ZipTrip,BLR-DXB,13900.0,02-03-2026,2026-03-11 00:00:00,Closed,Vikram T.,Portal,done
+RF-1256,Peak Journeys,BOM-DXB,13200.0,2026-04-18 00:00:00,2026-04-23 00:00:00,Closed,Aditi M.,Email,refund given
+RF-1298,GoFly Holidays,MAA-CMB,15400.0,2026-06-06 00:00:00,2026-06-13 00:00:00,Closed,Sneha R.,Portal,amount credited as per process
+RF-1627,Wander Agency,CCU-BOM,8400.0,2026-06-14 00:00:00,2026-06-15 00:00:00,Closed,Priya S.,Portal,"refund processed, informed agent"
+RF-1096,GoFly Holidays,BOM-DXB,24200.0,2026-02-13 00:00:00,2026-02-25 00:00:00,Closed,Aditi M.,Email,done
+RF-1561,Nomad Travel,GOI-BOM,9100.0,2026-04-19 00:00:00,2026-04-26 00:00:00,Closed,Vikram T.,Phone,amount credited as per process
+RF-1351,TripHub,HYD-BKK,31100.0,2026-04-08 00:00:00,2026-04-12 00:00:00,Closed,Rakesh N.,Phone,done
+RF-1405,Global Wings,GOI-BOM,4900.0,2026-02-06 00:00:00,2026-02-10 00:00:00,Closed,Priya S.,Portal,"refund processed, informed agent"
+RF-1706,BlueJet Tours,DEL-SIN,36700.0,2026-02-28 00:00:00,2026-03-08 00:00:00,Closed,Sneha R.,Portal,"refund processed, informed agent"
+RF-1215,Orbit Travels,DEL-BOM,7500.0,29-03-2026,07/04/26,Closed,Vikram T.,Portal,amount credited as per process
+RF-1067,GoFly Holidays,DEL-DXB,16900.0,2026-06-07 00:00:00,2026-06-08 00:00:00,Closed,Rakesh N.,Portal,customer notified
+RF-1199,Nomad Travel,BOM-DXB,24700.0,2026-05-13 00:00:00,2026-05-14 00:00:00,Closed,Priya S.,Portal,refund given
+RF-1486,Peak Journeys,DEL-DXB,31200.0,2026-04-17 00:00:00,2026-04-27 00:00:00,Closed,Aditi M.,WhatsApp,customer notified
+RF-1676,Pinnacle Getaways,COK-DXB,19400.0,2026-02-08 00:00:00,17-02-2026,Not Eligible,Vikram T.,Email,past cancellation window
+RF-1760,Sunrise Trips,DEL-KTM,12000.0,26-04-2026,2026-05-03 00:00:00,Closed,Vikram T.,Email,done
+RF-1545,Coral Voyages,BOM-DXB,19000.0,2026-02-24 00:00:00,2026-03-01 00:00:00,Closed,Rakesh N.,Portal,done
+RF-1232,GoFly Holidays,DEL-KTM,8800.0,2026-04-22 00:00:00,2026-04-30 00:00:00,Working,Faizan K.,WhatsApp,customer notified
+RF-1594,TripHub,DEL-BOM,6800.0,10-05-2026,2026-05-18 00:00:00,Closed,Rakesh N.,Phone,amount credited as per process
+RF-1265,Lotus Travel Co,HYD-DEL,7500.0,2026-05-10 00:00:00,20/05/26,Closed,Priya S.,Portal,closed - agent informed
+RF-1729,TripHub,HYD-DEL,11100.0,2026-04-21 00:00:00,2026-04-24 00:00:00,Closed,Faizan K.,Phone,done
+RF-1665,Himalaya Holidays,DEL-KUL,14000.0,2026-03-17 00:00:00,2026-03-23 00:00:00,Closed,Priya S.,Portal,customer notified
+RF-1606,BlueJet Tours,DEL-KUL,32500.0,2026-03-10 00:00:00,2026-03-20 00:00:00,Closed  ,Faizan K.,Portal,"refund processed, informed agent"
+RF-1175, Orbit Travels,DEL-KTM,16600.0,2026-05-12 00:00:00,2026-05-19 00:00:00,Closed,Priya S.,Portal,customer notified
+RF-1836,Peak Journeys,COK-DXB,24100.0,2026-03-12 00:00:00,22-03-2026,Closed,Aditi M.,Phone,"refund processed, informed agent"
+RF-1135,Orbit Travels,CCU-BOM,12500.0,2026-03-02 00:00:00,2026-03-07 00:00:00,Closed,Rakesh N.,Email,closed - agent informed
+RF-1495,TripHub,BOM-BKK,28900.0,2026-03-22 00:00:00,2026-03-27 00:00:00,Closed,Sneha R.,Portal,amount credited as per process
+RF-1791,TripHub,BLR-DXB,19100.0,2026-06-25 00:00:00,2026-06-30 00:00:00,Closed,Sneha R.,Portal,"refund processed, informed agent"
+RF-1527,Wander Agency,DEL-CCU,12300.0,2026-04-17 00:00:00,2026-04-26 00:00:00,Closed,Faizan K.,Phone,informed agent
+RF-1786,Peak Journeys,HYD-DEL,7300.0,2026-02-15 00:00:00,2026-02-21 00:00:00,Closed,Rakesh N.,Phone,refund given
+RF-1112,Metro Yatra,MAA-CMB,10100.0,2026-04-29 00:00:00,2026-05-05 00:00:00,Closed,Aditi M.,Portal,refund given
+RF-1160,GoFly Holidays,BLR-DXB,14000.0,2026-05-05 00:00:00,2026-05-13 00:00:00,Closed,Vikram T.,Email,refund given
+RF-1688,Voyage Desk,HYD-DEL,8300.0,2026-03-27 00:00:00,03-04-2026,Closed,Aditi M.,Portal,done
+RF-1164,Sunrise Trips,DEL-BOM,10700.0,2026-02-28 00:00:00,2026-03-09 00:00:00,Closed,Priya S.,Portal,done
+RF-1743,Global Wings,HYD-DEL,11700.0,2026-04-27 00:00:00,2026-05-04 00:00:00,Closed,Aditi M.,Portal,amount credited as per process
+RF-1186,TripHub,DEL-KUL,31800.0,2026-02-27 00:00:00,2026-03-07 00:00:00,Closed,Vikram T.,WhatsApp,customer notified
+RF-1522,Nomad Travel,MAA-CMB,13400.0,2026-02-28 00:00:00,2026-03-06 00:00:00,Closed,Vikram T.,Email,amount credited as per process
+RF-1086,GoFly Holidays,DEL-DXB,28200.0,2026-03-11 00:00:00,2026-03-18 00:00:00,Closed,Faizan K.,Email,refund given
+RF-1127,Voyage Desk ,BOM-DXB,16300.0,09/02/26,2026-02-15 00:00:00,Closed,Sneha R.,Portal,customer notified
+RF-1068,Nomad Travel,DEL-SIN,19500.0,2026-05-16 00:00:00,2026-05-27 00:00:00,Closed,Priya S.,Phone,customer notified
+RF-1280, ZipTrip,DEL-BOM,9200.0,2026-06-30 00:00:00,2026-06-30 00:00:00,Escalated,Vikram T.,Email,pending confirmation
+RF-1539,Nomad Travel,BLR-MAA,6100.0,2026-04-22 00:00:00,2026-04-30 00:00:00,Closed,Priya S.,Portal,refund given
+RF-1316,BlueJet Tours,DEL-CCU,7700.0,04/02/26,2026-02-12 00:00:00,Closed,Priya S.,Portal,closed - agent informed
+RF-1472,Sunrise Trips,BLR-DXB,28300.0,23/03/26,2026-04-04 00:00:00,Closed,Aditi M.,Portal,amount credited as per process
+RF-1069,Peak Journeys,BLR-DXB,22200.0,2026-04-01 00:00:00,2026-04-11 00:00:00,Closed,Vikram T.,Portal,"refund processed, informed agent"
+RF-1746,DeccanFly,BLR-DXB,24900.0,2026-05-20 00:00:00,2026-06-05 00:00:00,Closed,Aditi M.,Email,"refund processed, informed agent"
+RF-1802,Orbit Travels,DEL-SIN,40500.0,2026-02-11 00:00:00,2026-02-21 00:00:00,Closed,Faizan K.,Portal,customer notified
+RF-1262,Orbit Travels,DEL-CCU,5900.0,2026-05-11 00:00:00,2026-05-20 00:00:00,Closed,Rakesh N.,Phone,refund given
+RF-1331,Wander Agency,GOI-BOM,,2026-04-13 00:00:00,24-04-2026,Closed,Rakesh N.,Portal,"refund processed, informed agent"
+RF-1145,Peak Journeys,DEL-DXB,21300.0,2026-06-10 00:00:00,2026-06-14 00:00:00,Working,Rakesh N.,Phone,waiting on supplier
+RF-1312,ORBIT TRAVELS,PNQ-DEL,5400.0,2026-05-26 00:00:00,2026-05-29 00:00:00,Closed,Faizan K.,Phone,done
+RF-1040,Voyage Desk,DEL-BOM,6400.0,2026-05-01 00:00:00,2026-05-04 00:00:00,Closed,Rakesh N.,Portal,"refund processed, informed agent"
+RF-1129,Global Wings,DEL-KTM,17600.0,2026-06-27 00:00:00,2026-06-30 00:00:00,Closed,Sneha R.,Phone,"refund processed, informed agent"
+RF-1019,GoFly Holidays,DEL-KTM,13500.0,2026-06-01 00:00:00,2026-06-10 00:00:00,Closed,Rakesh N.,Portal,amount credited as per process
+RF-1227,Peak Journeys,DEL-BOM,12300.0,18/06/26,2026-06-30 00:00:00,Closed,Faizan K.,Portal,"refund processed, informed agent"
+RF-1764,Wander Agency,DEL-BOM,13400.0,2026-06-29 00:00:00,2026-06-30 00:00:00,Closed,Aditi M.,Phone,refund given
+RF-1083,Wander Agency,BOM-BKK,33600.0,2026-02-21 00:00:00,01-03-2026,Closed,Priya S.,Email,refund given
+RF-1021,Kaveri Tours,AMD-BOM,7000.0,2026-03-02 00:00:00,2026-03-12 00:00:00,Closed,Sneha R.,Phone,done
+RF-1498,Kaveri Tours,DEL-KTM,14000.0,05-04-2026,2026-04-09 00:00:00,Closed,Rakesh N.,Portal,done
+RF-1353,GoFly Holidays,AMD-BOM,8700.0,11/02/26,14/02/26,Closed,Priya S.,Portal,refund given
+RF-1826,Pinnacle Getaways,DEL-CCU,8000.0,2026-03-27 00:00:00,2026-03-31 00:00:00,Closed,Rakesh N.,Phone,"refund processed, informed agent"
+RF-1414,TripHub,BLR-DXB,28500.0,2026-03-16 00:00:00,2026-03-24 00:00:00,Closed,Rakesh N.,WhatsApp,closed - agent informed
+RF-1426,Peak Journeys,BOM-BKK,13000.0,25/02/26,2026-03-05 00:00:00,Closed,Rakesh N.,Portal,"refund processed, informed agent"
+RF-1668,Peak Journeys,DEL-CCU,5000.0,2026-06-11 00:00:00,2026-06-13 00:00:00,Closed,Rakesh N.,Portal,customer notified
+RF-1356,Skyline Travels,BOM-BKK,25200.0,18-03-2026,2026-03-24 00:00:00,Closed,Sneha R.,Portal,"refund processed, informed agent"
+RF-1045,GoFly Holidays,CCU-BOM,10900.0,2026-02-19 00:00:00,2026-02-26 00:00:00,Closed,Faizan K.,Phone,"refund processed, informed agent"
+RF-1327,Sunrise Trips,BOM-DXB,,2026-02-26 00:00:00,2026-03-02 00:00:00,Closed,Rakesh N.,Phone,customer notified
+RF-1124,GoFly Holidays,HYD-DEL,11900.0,2026-03-24 00:00:00,2026-03-31 00:00:00,Closed,Priya S.,Phone,refund given
+RF-1629,BlueJet Tours,DEL-BOM,12500.0,2026-02-06 00:00:00,2026-02-12 00:00:00,Closed,Faizan K.,,customer notified
+RF-1062,DeccanFly,DEL-BOM,,2026-05-16 00:00:00,2026-05-19 00:00:00,Not Eligible,Priya S.,Phone,"no-show, not eligible"
+rf-1650,BlueJet Tours,DEL-CCU,4200.0,2026-04-06 00:00:00,2026-04-11 00:00:00,Closed,Sneha R.,Portal,"refund processed, informed agent"
+RF-1156,Peak Journeys,DEL-DXB,26200.0,2026-03-12 00:00:00,2026-03-20 00:00:00,Closed,Aditi M.,Portal,refund given
+RF-1624,Wander Agency,HYD-BKK,13500.0,2026-05-28 00:00:00,2026-06-07 00:00:00,Closed,Aditi M.,WhatsApp,amount credited as per process
+RF-1376,Anand Travels,HYD-DEL,12300.0,05-03-2026,2026-03-16 00:00:00,Not Eligible,Faizan K.,Portal,"no-show, not eligible"
+RF-1514,Lotus Travel Co,DEL-DXB,31000.0,2026-03-16 00:00:00,2026-03-23 00:00:00,Closed,Sneha R.,Portal,done
+RF-1069,Peak Journeys,BLR-DXB,22200.0,2026-04-01 00:00:00,2026-04-11 00:00:00,Closed,Vikram T.,Portal,"refund processed, informed agent"
+RF-1596,Peak Journeys,DEL-BOM,6000.0,2026-03-01 00:00:00,2026-03-09 00:00:00,Closed,Faizan K.,Portal,done
+RF-1850,ORBIT TRAVELS,BOM-BKK,32500.0,2026-04-01 00:00:00,2026-04-11 00:00:00,Closed,Sneha R.,Portal,closed - agent informed
+RF-1555,Global Wings,HYD-DEL,12300.0,2026-05-19 00:00:00,2026-05-26 00:00:00,Closed,Rakesh N.,Portal,done
+RF-1461,Skyline Travels,DEL-BOM,13200.0,2026-06-27 00:00:00,2026-06-30 00:00:00,Escalated,Aditi M.,Portal,under review
+RF-1502,DeccanFly,DEL-DXB,22500.0,2026-03-02 00:00:00,2026-03-06 00:00:00,Closed,Sneha R.,Phone,amount credited as per process
+RF-1616,Skyline Travels,COK-DXB,11700.0,2026-03-30 00:00:00,2026-04-08 00:00:00,Closed,Rakesh N.,Portal,closed - agent informed
+RF-1362,SafarNama Travel,BLR-DXB,31400.0,05/04/26,2026-04-13 00:00:00,Closed,Faizan K.,Email,customer notified
+RF-1500,Wander Agency,HYD-BKK,19900.0,2026-05-03 00:00:00,2026-05-16 00:00:00,Closed,Priya S.,Phone,closed - agent informed
+RF-1126,METRO YATRA,GOI-BOM,3900.0,2026-02-24 00:00:00,2026-03-05 00:00:00,Closed,Faizan K.,Portal,refund given
+RF-1759,Voyage Desk,DEL-CCU,12000.0,2026-02-25 00:00:00,2026-03-01 00:00:00,Closed,Vikram T.,Portal,customer notified
+RF-1194,Metro Yatra,BOM-DXB,18300.0,2026-02-07 00:00:00,2026-02-12 00:00:00,Closed,Priya S.,,amount credited as per process
+RF-1598,Voyage Desk,DEL-KUL,23300.0,2026-05-20 00:00:00,2026-06-09 00:00:00,Closed,Vikram T.,Portal,refund given
+RF-1373,BlueJet Tours,DEL-KUL,13300.0,2026-03-09 00:00:00,2026-03-17 00:00:00,Not Eligible,Priya S.,Phone,non-refundable fare
+RF-1315,Kaveri Tours,BOM-DXB,24600.0,2026-06-19 00:00:00,2026-06-30 00:00:00,Escalated,Rakesh N.,WhatsApp,pending confirmation
+RF-1487,Yatri Junction,COK-DXB,28000.0,2026-04-29 00:00:00,2026-05-07 00:00:00,Closed,Aditi M.,Portal,refund given
+RF-1825,Wander Agency,BLR-MAA,8000.0,2026-02-17 00:00:00,2026-02-21 00:00:00,Closed,,Portal,closed - agent informed
+RF-1449,Voyage Desk,BOM-DXB,14400.0,02-03-2026,2026-03-13 00:00:00,Closed,Aditi M.,Email,amount credited as per process
+RF-1742,BlueJet Tours,DEL-BOM,8600.0,2026-03-20 00:00:00,2026-03-28 00:00:00,Closed,Faizan K.,Portal,amount credited as per process
+RF-1667,Nomad Travel,GOI-BOM,6400.0,15-05-2026,2026-05-20 00:00:00,Closed,Rakesh N.,Portal,refund given
+RF-1384,BlueJet Tours,BLR-DXB,28900.0,2026-02-07 00:00:00,2026-02-14 00:00:00,Closed,Sneha R.,Portal,"refund processed, informed agent"
+RF-1014,Global Wings,BLR-MAA,4100.0,2026-03-24 00:00:00,2026-03-31 00:00:00,Closed,Aditi M.,Portal,closed - agent informed
+RF-1346,Nomad Travel,HYD-DEL,13000.0,2026-03-25 00:00:00,29-03-2026,Closed,Aditi M.,Email,amount credited as per process
+RF-1762,BlueJet Tours,DEL-DXB,23000.0,2026-03-19 00:00:00,2026-03-26 00:00:00,Not Eligible,Faizan K.,Portal,"no-show, not eligible"
+RF-1431,GoFly Holidays,DEL-CCU,12300.0,2026-03-25 00:00:00,2026-04-01 00:00:00,Closed,Sneha R.,Phone,amount credited as per process
+RF-1619,GoFly Holidays,HYD-BKK,26200.0,2026-03-06 00:00:00,2026-03-12 00:00:00,Closed,Faizan K.,Portal,closed as per policy
+RF-1454,Pinnacle Getaways,DEL-KUL,24300.0,2026-02-25 00:00:00,2026-03-08 00:00:00,Closed,Rakesh N.,Portal,done
+RF-1097,TripHub,BLR-DXB,22200.0,2026-04-01 00:00:00,2026-04-09 00:00:00,Closed,Rakesh N.,Portal,refund given
+RF-1181,Pinnacle Getaways,GOI-BOM,8800.0,2026-06-05 00:00:00,2026-06-14 00:00:00,Closed,Priya S.,Portal,amount credited as per process
+RF-1242,BlueJet Tours,DEL-DXB,12900.0,04-03-2026,2026-03-10 00:00:00,Closed,Faizan K.,Phone,"refund processed, informed agent"
+RF-1463,DeccanFly,DEL-BOM,9000.0,2026-06-28 00:00:00,2026-06-30 00:00:00,Working,Faizan K.,Portal,pending confirmation
+RF-1417,Orbit Travels,PNQ-DEL,4100.0,26/05/26,2026-06-02 00:00:00,Closed,Priya S.,Email,done
+RF-1796,Skyline Travels,DEL-BOM,5100.0,2026-05-24 00:00:00,2026-05-30 00:00:00,Closed,Aditi M.,Email,amount credited as per process
+RF-1199,Nomad Travel,BOM-DXB,24700.0,2026-05-13 00:00:00,2026-05-14 00:00:00,Closed,Priya S.,Portal,refund given
+RF-1666,TripHub,DEL-KTM,18700.0,2026-03-02 00:00:00,2026-03-10 00:00:00,Closed,Rakesh N.,Email,amount credited as per process
+RF-1571,Orbit Travels,BLR-MAA,8000.0,21/04/26,2026-04-28 00:00:00,Closed,Priya S.,Email,refund given
+RF-1492,Skyline Travels,BOM-BKK,,2026-04-16 00:00:00,2026-04-27 00:00:00,Closed,Sneha R.,Email,amount credited as per process
+RF-1429,Lotus Travel Co,MAA-CMB,12500.0,2026-04-29 00:00:00,2026-05-08 00:00:00,Closed,Faizan K.,Portal,"refund processed, informed agent"
+RF-1707,coral voyages,BLR-DXB,26400.0,2026-05-11 00:00:00,2026-05-30 00:00:00,Closed  ,Aditi M.,Portal,closed - agent informed
+RF-1843,GoFly Holidays,BOM-DXB,24900.0,2026-05-04 00:00:00,2026-05-20 00:00:00,Closed,Priya S.,,done
+RF-1800,Anand Travels,DEL-KUL,24800.0,2026-03-30 00:00:00,2026-04-01 00:00:00,Closed,Aditi M.,Portal,customer notified
+RF-1711,TripHub,DEL-DXB,13600.0,2026-03-14 00:00:00,2026-03-22 00:00:00,Closed,Sneha R.,Phone,customer notified
+RF-1149,BlueJet Tours,BOM-BKK,23900.0,2026-04-03 00:00:00,2026-04-09 00:00:00,Closed,Aditi M.,Portal,done
+RF-1716,Lotus Travel Co,BOM-DXB,14200.0,2026-05-24 00:00:00,2026-05-25 00:00:00,Closed,Rakesh N.,Portal,customer notified
+RF-1488,Peak Journeys,DEL-CCU,8800.0,18/05/26,2026-05-29 00:00:00,Closed,Sneha R.,Portal,closed - agent informed
+RF-1176,DeccanFly,DEL-SIN,20000.0,2026-03-06 00:00:00,2026-03-11 00:00:00,Closed,Priya S.,Portal,closed - agent informed
+RF-1798,gofly holidays,DEL-BOM,4300.0,2026-05-16 00:00:00,2026-05-27 00:00:00,Closed,Sneha R.,Email,"refund processed, informed agent"
+RF-1044,Pinnacle Getaways,COK-DXB,21400.0,2026-04-27 00:00:00,2026-05-05 00:00:00,Closed,Sneha R.,Email,refund given
+RF-1647,Voyage Desk,HYD-DEL,6300.0,03-05-2026,12/05/26,Closed,Aditi M.,Portal,done
+RF-1202,TripHub,BLR-MAA,7900.0,2026-02-15 00:00:00,2026-02-25 00:00:00,Closed,Rakesh N.,Portal,"refund processed, informed agent"
+RF-1780,Wander Agency,HYD-BKK,12800.0,17/02/26,2026-02-23 00:00:00,Closed,Aditi M.,WhatsApp,customer notified
+RF-1140,Kaveri Tours,COK-DXB,13100.0,2026-02-24 00:00:00,2026-03-03 00:00:00,Closed,Sneha R.,Email,done
+RF-1670,SafarNama Travel,COK-DXB,22000.0,2026-02-19 00:00:00,2026-02-25 00:00:00,Closed,Rakesh N.,Portal,amount credited as per process
+RF-1318,Kaveri Tours,HYD-DEL,11100.0,2026-03-07 00:00:00,2026-03-12 00:00:00,Closed,Priya S.,Portal,amount credited as per process
+RF-1442,DeccanFly,MAA-CMB,14600.0,2026-05-01 00:00:00,2026-05-09 00:00:00,Closed,Faizan K.,Portal,amount credited as per process
+RF-1319,Skyline Travels,GOI-BOM,6300.0,2026-04-30 00:00:00,2026-05-08 00:00:00,Closed,Aditi M.,Portal,"refund processed, informed agent"
+RF-1613,Kaveri Tours,AMD-BOM,7100.0,2026-06-24 00:00:00,2026-06-28 00:00:00,Working,Sneha R.,Portal,waiting on supplier
+RF-1075,Nomad Travel,DEL-BOM,12600.0,2026-05-13 00:00:00,2026-05-14 00:00:00,Closed,Priya S.,Email,customer notified
+RF-1683,Skyline Travels,DEL-SIN,22100.0,2026-02-14 00:00:00,2026-02-25 00:00:00,Not Eligible,Vikram T.,Portal,past cancellation window
+RF-1192,Yatri Junction,AMD-BOM,9600.0,2026-05-03 00:00:00,08-05-2026,Closed,Aditi M.,Email,customer notified
+RF-1477,Orbit Travels,BLR-DXB,20800.0,22-06-2026,2026-06-24 00:00:00,Closed,Vikram T.,Portal,done
+RF-1508,Metro Yatra,DEL-BOM,13700.0,2026-04-21 00:00:00,2026-04-23 00:00:00,Closed,Rakesh N.,Portal,customer notified
+RF-1524,Orbit Travels,HYD-BKK,22900.0,2026-04-21 00:00:00,2026-04-27 00:00:00,Closed,Aditi M.,Phone,refund given
+RF-1549,Peak Journeys,DEL-KTM,15400.0,2026-06-07 00:00:00,2026-06-16 00:00:00,Closed,Rakesh N.,Portal,"refund processed, informed agent"
+RF-1694,Skyline Travels,BLR-MAA,6400.0,2026-05-07 00:00:00,2026-05-15 00:00:00,Closed,Priya S.,Portal,refund given
+RF 1512,Metro Yatra ,CCU-BOM,7100.0,2026-04-14 00:00:00,2026-04-19 00:00:00,Closed,Priya S.,Portal,done
+RF-1147,Global Wings,AMD-BOM,3700.0,2026-03-21 00:00:00,2026-03-30 00:00:00,Closed,Aditi M.,Portal,amount credited as per process
+RF-1769,Anand Travels,DEL-DXB,10800.0,2026-02-22 00:00:00,2026-03-03 00:00:00,Closed,Faizan K.,Portal,refund given
+RF-1304,Nomad Travel,DEL-KTM,9700.0,2026-03-04 00:00:00,2026-03-11 00:00:00,Closed,Rakesh N.,Portal,done
+RF-1476,BlueJet Tours,PNQ-DEL,10800.0,2026-05-24 00:00:00,2026-05-30 00:00:00,Closed,Priya S.,Phone,done
+RF-1841,Peak Journeys,BLR-MAA,9000.0,2026-03-24 00:00:00,2026-03-29 00:00:00,Closed,Priya S.,Portal,closed - agent informed
+RF-1226,Orbit Travels,MAA-CMB,17300.0,2026-05-31 00:00:00,2026-06-11 00:00:00,Closed,Aditi M.,Phone,customer notified
+RF-1422,Wander Agency,BOM-DXB,10200.0,18/05/26,2026-05-26 00:00:00,Closed,Faizan K.,Portal,amount credited as per process
+RF-1273,triphub,PNQ-DEL,6500.0,2026-05-13 00:00:00,2026-05-13 00:00:00,Closed,Rakesh N.,Portal,done
+RF-1198,GoFly Holidays,PNQ-DEL,10800.0,17/06/26,2026-06-29 00:00:00,Closed,Faizan K.,Email,"refund processed, informed agent"
+RF-1184,Nomad Travel,COK-DXB,11000.0,2026-03-10 00:00:00,2026-03-15 00:00:00,Closed,Aditi M.,Portal,refund given
+RF-1824,GoFly Holidays,BLR-DXB,16500.0,2026-04-01 00:00:00,2026-04-08 00:00:00,Closed,Priya S.,WhatsApp,customer notified
+RF-1023,Peak Journeys,DEL-DXB,12900.0,2026-05-11 00:00:00,2026-05-18 00:00:00,Closed,Faizan K.,Email,done
+RF-1379,BlueJet Tours,DEL-BOM,12000.0,2026-03-04 00:00:00,2026-03-08 00:00:00,Closed,Rakesh N.,Portal,customer notified
+RF-1111,TripHub,HYD-BKK,30500.0,2026-03-19 00:00:00,2026-03-29 00:00:00,Closed,Faizan K.,Phone,closed - agent informed
+RF-1597,Peak Journeys,DEL-CCU,7700.0,2026-02-27 00:00:00,2026-02-27 00:00:00,Closed,Priya S.,Email,customer notified
+RF-1163,Metro Yatra,HYD-DEL,5100.0,2026-03-07 00:00:00,2026-03-10 00:00:00,Closed,Sneha R.,WhatsApp,refund given
+RF-1397,Lotus Travel Co,DEL-KUL,13200.0,2026-04-08 00:00:00,2026-04-17 00:00:00,Closed,Rakesh N.,Portal,closed - agent informed
+RF-1142,Himalaya  Holidays,BLR-DXB,18000.0,2026-06-12 00:00:00,2026-06-23 00:00:00,Closed,Vikram T.,WhatsApp,"refund processed, informed agent"
+RF-1778,Skyline Travels,DEL-KUL,28700.0,2026-06-02 00:00:00,2026-06-15 00:00:00,Escalated,Aditi M.,Phone,under review
+RF-1073,Peak Journeys,BLR-MAA,7500.0,2026-06-10 00:00:00,2026-06-19 00:00:00,Closed,Rakesh N.,Portal,customer notified
+RF-1659,BlueJet Tours,DEL-KUL,18000.0,2026-03-29 00:00:00,2026-04-05 00:00:00,Closed,,Phone,refund given
+RF-1306,Skyline Travels,HYD-DEL,8600.0,2026-06-24 00:00:00,2026-06-30 00:00:00,Escalated,Rakesh N.,Portal,pending confirmation
+RF-1278,Kaveri Tours,BLR-DXB,10500.0,2026-02-09 00:00:00,2026-02-18 00:00:00,Closed,Vikram T.,Phone,amount credited as per process
+RF-1013,Sunrise Trips,CCU-BOM,4600.0,2026-03-21 00:00:00,2026-03-30 00:00:00,Closed,Priya S.,Phone,done
+RF-1333,Nomad Travel,DEL-SIN,40600.0,2026-04-11 00:00:00,2026-04-19 00:00:00,Closed,Vikram T.,Portal,customer notified
+RF-1268,ZipTrip,DEL-CCU,11800.0,2026-03-18 00:00:00,2026-03-26 00:00:00,Closed,,Portal,"refund processed, informed agent"
+RF-1302,Pinnacle Getaways,DEL-DXB,11300.0,2026-05-17 00:00:00,2026-05-26 00:00:00,Closed,Sneha R.,Phone,done
+RF-1795,Kaveri Tours,DEL-DXB,12800.0,2026-06-19 00:00:00,30/06/26,Closed,,Portal,refund given
+RF-1203,Peak Journeys,HYD-DEL,5500.0,2026-05-31 00:00:00,2026-06-13 00:00:00,Closed,Sneha R.,WhatsApp,customer notified
+RF-1470,Kaveri Tours,DEL-CCU,8300.0,2026-04-26 00:00:00,2026-05-03 00:00:00,Closed,Rakesh N.,Portal,amount credited as per process
+RF-1601,TripHub,DEL-DXB,30400.0,2026-02-08 00:00:00,2026-02-15 00:00:00,Closed,Priya S.,Portal,closed - agent informed
+RF-1727,Anand Travels,BOM-DXB,30000.0,23-06-2026,2026-06-25 00:00:00,Closed,Rakesh N.,Portal,done
+RF-1642,BlueJet Tours,BOM-DXB,16200.0,2026-02-08 00:00:00,2026-02-14 00:00:00,Closed,Aditi M.,Portal,closed - agent informed
+RF-1587,Global Wings,BLR-MAA,10100.0,2026-06-06 00:00:00,2026-06-14 00:00:00,Closed,Vikram T.,Email,closed - agent informed
+RF-1804,TripHub,BOM-DXB,30200.0,2026-04-18 00:00:00,2026-04-24 00:00:00,Closed,Aditi M.,Email,refund given
+RF-1785,GoFly Holidays,BLR-DXB,17900.0,2026-03-30 00:00:00,2026-04-09 00:00:00,Closed  ,Rakesh N.,Portal,done
+RF-1244,SKYLINE TRAVELS,DEL-CCU,11000.0,2026-04-18 00:00:00,2026-04-24 00:00:00,Closed,Sneha R.,Phone,closed - agent informed
+RF-1714,Yatri Junction,DEL-KUL,22100.0,2026-06-24 00:00:00,2026-06-28 00:00:00,Working,Priya S.,Email,with finance team
+RF-1740,BlueJet Tours,GOI-BOM,5400.0,2026-04-24 00:00:00,2026-05-01 00:00:00,Closed,Vikram T.,Portal,customer notified
+RF-1464,Voyage  Desk,BLR-DXB,29500.0,2026-02-02 00:00:00,2026-02-09 00:00:00,Not Eligible,Vikram T.,Portal,past cancellation window
+RF-1313,SafarNama Travel,HYD-BKK,18700.0,2026-06-09 00:00:00,2026-06-18 00:00:00,Closed,Faizan K.,Phone,done
+RF-1323,Kaveri Tours,HYD-BKK,16100.0,2026-06-02 00:00:00,2026-06-08 00:00:00,Closed,Faizan K.,Email,done
+RF-1006,DeccanFly,GOI-BOM,4500.0,2026-02-07 00:00:00,16-02-2026,Closed,Aditi M.,Email,refund given
+RF-1681,BlueJet Tours,BLR-MAA,9800.0,2026-02-25 00:00:00,2026-03-06 00:00:00,Closed,Priya S.,,customer notified
+RF-1754,Metro Yatra,DEL-CCU,4700.0,2026-03-13 00:00:00,2026-03-23 00:00:00,Closed,Faizan K.,Portal,customer notified
+RF-1718,Nomad Travel,DEL-DXB,24600.0,2026-03-02 00:00:00,2026-03-09 00:00:00,Closed,Vikram T.,Portal,"refund processed, informed agent"
+RF-1196,BlueJet Tours,DEL-DXB,30900.0,2026-04-08 00:00:00,2026-04-17 00:00:00,Closed,Rakesh N.,Portal,"refund processed, informed agent"
+RF-1277,TripHub,DEL-KTM,11600.0,2026-06-20 00:00:00,28/06/26,Closed,Aditi M.,,"refund processed, informed agent"
+RF-1282,Wander Agency,HYD-BKK,12400.0,2026-05-05 00:00:00,2026-05-12 00:00:00,Closed,Rakesh N.,Phone,amount credited as per process
+RF-1657,Voyage Desk,DEL-KTM,11600.0,2026-04-26 00:00:00,2026-04-30 00:00:00,Closed,Priya S.,Phone,done
+RF-1579,Skyline Travels,MAA-CMB,10700.0,2026-04-24 00:00:00,2026-05-03 00:00:00,Closed,Priya S.,Portal,"refund processed, informed agent"
+RF-1767,Wander Agency,DEL-KUL,31800.0,26/04/26,03-05-2026,Closed,Rakesh N.,Phone,customer notified
+RF-1603,Wander Agency,DEL-KUL,24500.0,2026-03-04 00:00:00,2026-03-13 00:00:00,Closed,Vikram T.,Phone,"refund processed, informed agent"
+RF 1653,Himalaya Holidays,DEL-SIN,28300.0,2026-02-07 00:00:00,2026-02-16 00:00:00,Closed,Vikram T.,Phone,"refund processed, informed agent"
+RF-1830,Pinnacle Getaways,DEL-BOM,10300.0,07-02-2026,2026-02-16 00:00:00,Closed,Aditi M.,Portal,done
+RF-1130,GoFly Holidays,BLR-DXB,26100.0,2026-05-05 00:00:00,2026-05-19 00:00:00,Closed,Sneha R.,Email,done
+RF-1856,Yatri Junction,BLR-DXB,28800.0,04/06/26,14-06-2026,Closed,Vikram T.,Portal,refund given
+RF-1070,Lotus Travel Co,CCU-BOM,13700.0,2026-05-15 00:00:00,2026-05-21 00:00:00,Closed,Priya S.,WhatsApp,refund given
+RF-1161,Nomad Travel,DEL-DXB,18700.0,2026-05-18 00:00:00,2026-05-31 00:00:00,Closed,Faizan K.,Email,refund given
+RF-1689,Voyage Desk,BLR-DXB,32100.0,2026-05-08 00:00:00,2026-06-03 00:00:00,Closed,Sneha R.,Phone,closed - agent informed
+RF-1791,TripHub,BLR-DXB,19600.0,2026-06-25 00:00:00,2026-06-30 00:00:00,Closed,Sneha R.,Portal,"refund processed, informed agent"
+RF-1085,ZipTrip,DEL-KTM,16500.0,2026-05-19 00:00:00,2026-05-20 00:00:00,Closed,,Portal,done
+RF-1059,BlueJet Tours,HYD-DEL,7000.0,2026-03-28 00:00:00,2026-04-05 00:00:00,Closed,Rakesh N.,Portal,closed - agent informed
+RF-1581,Yatri Junction,COK-DXB,14300.0,2026-02-03 00:00:00,2026-02-08 00:00:00,Closed,Priya S.,Portal,amount credited as per process
+RF-1640,Peak Journeys,CCU-BOM,11300.0,2026-05-28 00:00:00,2026-06-02 00:00:00,Closed,Sneha R.,Phone,done
+RF-1218,Voyage Desk,DEL-DXB,26700.0,2026-02-07 00:00:00,2026-02-19 00:00:00,Closed,,Phone,done
+RF-1853,Coral Voyages,PNQ-DEL,8400.0,2026-03-06 00:00:00,2026-03-13 00:00:00,Closed,Priya S.,Portal,"refund processed, informed agent"
+RF-1810,BlueJet Tours,MAA-CMB,15100.0,2026-05-20 00:00:00,2026-05-23 00:00:00,Closed,Sneha R.,Portal,refund given
+RF-1576,GoFly Holidays,DEL-BOM,10100.0,2026-06-08 00:00:00,2026-06-17 00:00:00,Closed,Priya S.,WhatsApp,amount credited as per process
+RF-1106,BlueJet Tours,DEL-KTM,19000.0,2026-06-22 00:00:00,2026-06-30 00:00:00,Closed,Sneha R.,Email,done
+RF-1031,GoFly Holidays,BLR-MAA,,2026-03-11 00:00:00,2026-03-14 00:00:00,Closed,Rakesh N.,Portal,refund given
+RF-1104,GoFly Holidays,DEL-DXB,12700.0,24/05/26,04-06-2026,Closed,Priya S.,Portal,done
+RF-1425,Yatri Junction,BLR-DXB,32000.0,2026-02-24 00:00:00,2026-03-03 00:00:00,Closed,Aditi M.,Email,done
+RF-1618,Lotus Travel Co,BLR-DXB,16300.0,2026-03-17 00:00:00,2026-03-21 00:00:00,Closed,Faizan K.,Phone,refund given
+RF-1343,Skyline Travels,CCU-BOM,10800.0,2026-03-28 00:00:00,2026-04-04 00:00:00,Closed,,Email,"refund processed, informed agent"
+RF-1809,Metro Yatra,GOI-BOM,5200.0,2026-06-10 00:00:00,2026-06-12 00:00:00,Closed,Vikram T.,Email,customer notified
+RF-1755,GoFly Holidays,DEL-DXB,10700.0,2026-05-15 00:00:00,2026-05-20 00:00:00,Closed,Vikram T.,Portal,refund given
+RF-1248,Peak Journeys,MAA-CMB,13600.0,2026-04-25 00:00:00,2026-05-04 00:00:00,Closed,Aditi M.,Portal,amount credited as per process
+RF-1496,Skyline Travels,BLR-DXB,25600.0,06-03-2026,2026-03-11 00:00:00,Closed,Priya S.,Phone,customer notified
+RF-1180,Kaveri Tours,PNQ-DEL,11800.0,24-06-2026,2026-06-30 00:00:00,Working,Aditi M.,Portal,with finance team
+RF-1617,Anand Travels,HYD-DEL,9300.0,2026-03-06 00:00:00,2026-03-09 00:00:00,Closed,Faizan K.,Phone,customer notified
+RF-1279,Peak Journeys,BOM-DXB,22400.0,2026-03-31 00:00:00,2026-04-05 00:00:00,Closed,Rakesh N.,Portal,refund given
+RF-1054,Kaveri Tours,DEL-DXB,15900.0,2026-06-19 00:00:00,2026-06-26 00:00:00,Closed,Rakesh N.,Portal,informed agent
+RF-1434,Peak Journeys,DEL-KTM,12000.0,2026-04-09 00:00:00,2026-04-11 00:00:00,Closed,Vikram T.,Portal,"refund processed, informed agent"
+RF-1797,GoFly Holidays,BOM-BKK,21100.0,2026-03-19 00:00:00,2026-03-26 00:00:00,Closed,Sneha R.,Portal,done
+RF-1401,Metro Yatra,DEL-KUL,25000.0,2026-06-11 00:00:00,2026-06-26 00:00:00,Working,Priya S.,Portal,pending confirmation
+RF-1237,TripHub,HYD-BKK,19800.0,06/05/26,2026-05-17 00:00:00,Closed,Sneha R.,Portal,done
+RF-1138,GoFly Holidays,BLR-MAA,10500.0,2026-03-09 00:00:00,2026-03-21 00:00:00,Closed,Rakesh N.,Portal,"refund processed, informed agent"
+RF-1116,Yatri Junction,BLR-DXB,24700.0,2026-02-07 00:00:00,2026-02-15 00:00:00,Closed,Rakesh N.,Portal,customer notified
+RF-1133,Himalaya Holidays,DEL-CCU,9300.0,2026-06-08 00:00:00,2026-06-13 00:00:00,Closed,Faizan K.,Email,"refund processed, informed agent"
+RF-1029,Skyline Travels,HYD-BKK,17100.0,2026-03-03 00:00:00,2026-03-12 00:00:00,Closed,Priya S.,Portal,"refund processed, informed agent"
+rf-1276,Skyline Travels,CCU-BOM,11600.0,2026-02-18 00:00:00,2026-02-24 00:00:00,Closed,Faizan K.,Portal,closed - agent informed
+RF-1839,TripHub,DEL-CCU,5800.0,2026-03-28 00:00:00,2026-04-01 00:00:00,Closed,Priya S.,Email,refund given
+RF-1171,Nomad Travel,DEL-KUL,17200.0,21-04-2026,2026-04-26 00:00:00,Closed,Faizan K.,Portal,refund given
+RF-1632,BlueJet Tours,HYD-BKK,27800.0,2026-03-19 00:00:00,2026-03-25 00:00:00,Closed,Rakesh N.,WhatsApp,closed - agent informed
+RF-1849,BlueJet Tours,DEL-KUL,24900.0,2026-02-10 00:00:00,2026-02-18 00:00:00,Closed,Sneha R.,Portal,done
+RF-1305,TripHub,BOM-BKK,28900.0,2026-05-18 00:00:00,2026-06-11 00:00:00,Closed,Sneha R.,Email,done
+RF-1696,Peak Journeys,DEL-SIN,41100.0,2026-06-02 00:00:00,2026-06-03 00:00:00,Closed,Faizan K.,WhatsApp,"refund processed, informed agent"
+RF-1144,SafarNama Travel,DEL-KUL,22900.0,2026-05-20 00:00:00,2026-05-20 00:00:00,Closed,Vikram T.,Portal,refund given
+rf-1314,Nomad Travel,DEL-DXB,18500.0,2026-04-29 00:00:00,2026-05-08 00:00:00,Working,Priya S.,Portal,closed as per policy
+RF-1109,Voyage Desk,BLR-DXB,27700.0,2026-03-11 00:00:00,2026-03-16 00:00:00,Closed,Sneha R.,Portal,closed - agent informed
+RF-1334,GoFly Holidays,DEL-BOM,6500.0,14/02/26,21/02/26,Closed,Priya S.,Portal,customer notified
+RF-1703,Skyline Travels,DEL-BOM,6700.0,2026-02-24 00:00:00,2026-03-04 00:00:00,Closed,Vikram T.,Email,refund given
+RF-1178,Coral Voyages,DEL-KUL,22300.0,2026-03-03 00:00:00,2026-03-07 00:00:00,Closed,Sneha R.,Portal,refund given
+RF-1151,GoFly Holidays,BLR-DXB,27800.0,2026-02-27 00:00:00,2026-03-05 00:00:00,Closed,Rakesh N.,Portal,done
+RF-1847,BlueJet Tours,BOM-DXB,24500.0,08-04-2026,2026-04-16 00:00:00,Closed,Rakesh N.,Email,customer notified
+RF-1519,Pinnacle Getaways,DEL-KUL,29700.0,2026-02-28 00:00:00,2026-03-09 00:00:00,Closed,Priya S.,Portal,customer notified
+RF-1542,TripHub,DEL-CCU,4500.0,25-06-2026,2026-06-30 00:00:00,Closed,Faizan K.,Portal,"refund processed, informed agent"
+RF-1643,SafarNama Travel,DEL-DXB,9500.0,2026-04-08 00:00:00,2026-04-15 00:00:00,Closed,Vikram T.,Phone,"refund processed, informed agent"
+RF-1065,BlueJet Tours,COK-DXB,14300.0,10/05/26,2026-05-22 00:00:00,Closed,Aditi M.,WhatsApp,refund given
+RF-1720,Lotus Travel Co,BOM-BKK,15300.0,2026-05-16 00:00:00,2026-05-27 00:00:00,Closed,Aditi M.,Phone,done
+RF-1645,BlueJet Tours,DEL-DXB,26400.0,2026-04-25 00:00:00,2026-04-28 00:00:00,Closed,Rakesh N.,Phone,refund given
+RF-1325,GoFly Holidays,BLR-MAA,,2026-02-10 00:00:00,2026-02-15 00:00:00,Closed,Rakesh N.,Phone,refund given
+RF-1035,Nomad Travel,BLR-DXB,12300.0,2026-05-27 00:00:00,2026-06-04 00:00:00,Closed,Faizan K.,Phone,refund given
+RF-1266,TripHub,COK-DXB,16000.0,2026-05-06 00:00:00,2026-05-06 00:00:00,Closed,Priya S.,Phone,refund given
+RF-1267,TripHub,BLR-MAA,6400.0,2026-05-27 00:00:00,2026-06-02 00:00:00,Closed,Rakesh N.,Portal,amount credited as per process
+RF-1432,Global Wings,PNQ-DEL,10800.0,2026-04-26 00:00:00,2026-05-01 00:00:00,Closed,Sneha R.,Phone,amount credited as per process
+RF-1296,Skyline Travels,BLR-DXB,20900.0,2026-03-15 00:00:00,2026-03-26 00:00:00,Closed,Faizan K.,WhatsApp,amount credited as per process
+RF-1840,GoFly Holidays,DEL-DXB,27600.0,08-03-2026,2026-03-18 00:00:00,Closed,Rakesh N.,Email,"refund processed, informed agent"
+RF-1536,DeccanFly,BOM-BKK,29400.0,2026-05-19 00:00:00,2026-05-29 00:00:00,Not Eligible,Rakesh N.,Portal,past cancellation window
+RF-1410,Sunrise Trips,BLR-MAA,8300.0,2026-05-19 00:00:00,2026-05-25 00:00:00,Closed,Aditi M.,WhatsApp,refund given
+RF-1201,Anand Travels,DEL-BOM,4500.0,09-06-2026,2026-06-10 00:00:00,Closed  ,Rakesh N.,Email,"refund processed, informed agent"
+RF-1608,TripHub,DEL-DXB,26700.0,2026-04-07 00:00:00,2026-04-18 00:00:00,Closed,Rakesh N.,,refund given
+RF-1114,Peak Journeys,DEL-KTM,17200.0,2026-05-24 00:00:00,2026-05-31 00:00:00,Closed,Aditi M.,Portal,amount credited as per process
+RF-1589,Nomad Travel,HYD-BKK,14500.0,2026-02-14 00:00:00,2026-03-01 00:00:00,Not Eligible,Rakesh N.,Email,non-refundable fare
+RF-1820,Himalaya Holidays,DEL-DXB,15800.0,2026-02-02 00:00:00,2026-02-09 00:00:00,Closed,Rakesh N.,WhatsApp,closed - agent informed
+RF-1321,Wander Agency,BLR-DXB,30500.0,2026-05-03 00:00:00,2026-05-20 00:00:00,Closed,Sneha R.,Phone,"refund processed, informed agent"
+RF-1773,DeccanFly,BLR-DXB,11900.0,2026-05-01 00:00:00,2026-05-10 00:00:00,Not Eligible,Vikram T.,WhatsApp,past cancellation window
+RF-1223,Kaveri Tours,BOM-BKK,23600.0,2026-04-18 00:00:00,2026-04-24 00:00:00,Closed,Priya S.,Portal,done
+RF-1735,TripHub,DEL-CCU,8800.0,25/04/26,2026-05-01 00:00:00,Closed,Aditi M.,Phone,"refund processed, informed agent"
+RF-1663,Metro Yatra,DEL-BOM,12800.0,2026-06-27 00:00:00,2026-06-30 00:00:00,Working,Aditi M.,Portal,with finance team
+RF-1195,Peak Journeys,DEL-KUL,,2026-05-25 00:00:00,2026-06-03 00:00:00,Not Eligible,Rakesh N.,WhatsApp,non-refundable fare
+RF-1122,Wander Agency,DEL-KUL,32200.0,2026-06-04 00:00:00,2026-06-13 00:00:00,Escalated  ,Rakesh N.,,escalated to finance
+RF-1443,BlueJet Tours,HYD-DEL,11900.0,2026-02-09 00:00:00,2026-02-15 00:00:00,Closed,Vikram T.,Email,amount credited as per process
+RF-1591 ,Lotus Travel Co,GOI-BOM,6400.0,2026-06-29 00:00:00,2026-06-30 00:00:00,Working,Aditi M.,Portal,with finance team
+RF-1231,Skyline Travels,GOI-BOM,6800.0,2026-05-17 00:00:00,2026-05-25 00:00:00,Closed,Rakesh N.,Email,refund given
+RF-1421,BlueJet Tours,DEL-KUL,23000.0,2026-02-03 00:00:00,12-02-2026,Closed,Aditi M.,Portal,refund given
+RF-1848,Metro Yatra,CCU-BOM,11900.0,2026-02-28 00:00:00,2026-03-06 00:00:00,Closed,Faizan K.,Phone,amount credited as per process
+RF-1241,GoFly Holidays,CCU-BOM,13900.0,2026-02-13 00:00:00,2026-02-14 00:00:00,Closed,Sneha R.,Phone,"refund processed, informed agent"
+RF-1005,Voyage Desk,DEL-DXB,28700.0,2026-03-13 00:00:00,2026-03-18 00:00:00,Closed,Priya S.,Phone,refund given
+RF-1091,SafarNama Travel,GOI-BOM,,2026-02-06 00:00:00,2026-02-08 00:00:00,Closed,Rakesh N.,Email,done
+RF-1336,TripHub,DEL-KUL,23300.0,2026-05-29 00:00:00,2026-05-29 00:00:00,Closed,Aditi M.,Phone,"refund processed, informed agent"
+RF-1082,Voyage Desk,BOM-BKK,22500.0,2026-06-09 00:00:00,2026-06-21 00:00:00,Not Eligible,Priya S.,Portal,past cancellation window
+RF-1038,Wander Agency,DEL-BOM,12400.0,2026-03-18 00:00:00,2026-03-24 00:00:00,Closed,Vikram T.,Portal,customer notified
+RF-1077,GoFly Holidays,DEL-DXB,26400.0,2026-03-13 00:00:00,2026-03-20 00:00:00,Closed,Sneha R.,Portal,amount credited as per process
+RF-1212,Metro Yatra,HYD-DEL,12400.0,2026-06-15 00:00:00,2026-06-24 00:00:00,Closed,Faizan K.,Portal,customer notified
+RF-1723,SafarNama Travel,DEL-BOM,8000.0,2026-04-17 00:00:00,2026-04-23 00:00:00,Closed,Priya S.,Portal,customer notified
+RF-1566,Skyline Travels,BLR-MAA,9500.0,2026-05-22 00:00:00,2026-05-25 00:00:00,Closed,Rakesh N.,Phone,"refund processed, informed agent"
+RF-1479,SafarNama Travel,DEL-BOM,6500.0,2026-06-23 00:00:00,2026-06-25 00:00:00,Closed,Faizan K.,WhatsApp,done
+RF-1251,Wander Agency,DEL-DXB,11800.0,2026-04-19 00:00:00,2026-04-25 00:00:00,Closed,Priya S.,WhatsApp,done
+RF-1413,Skyline Travels,DEL-SIN,34600.0,2026-06-04 00:00:00,04-06-2026,Closed,Rakesh N.,Phone,"refund processed, informed agent"
+RF-1222,TripHub,DEL-BOM,9400.0,2026-06-29 00:00:00,2026-06-30 00:00:00,Working,Rakesh N.,Email,pending confirmation
+RF-1602,SafarNama Travel,BOM-BKK,12400.0,2026-06-08 00:00:00,2026-06-18 00:00:00,Closed,Aditi M.,Phone,closed - agent informed
+RF-1468,Voyage Desk,DEL-DXB,27700.0,2026-05-06 00:00:00,17-05-2026,Closed,Rakesh N.,Phone,refund given
+rf-1489,Nomad Travel,DEL-KTM,11000.0,05-03-2026,15/03/26,Closed,Aditi M.,Portal,closed - agent informed
+RF-1418, Orbit Travels,DEL-CCU,6300.0,02/05/26,2026-05-02 00:00:00,Closed,Vikram T.,Portal,"refund processed, informed agent"
+RF-1483,BlueJet Tours,DEL-DXB,29100.0,2026-03-20 00:00:00,2026-03-30 00:00:00,Closed,Faizan K.,Email,done
+RF-1399,Wander Agency,CCU-BOM,6100.0,2026-02-26 00:00:00,2026-03-04 00:00:00,Closed,Rakesh N.,Portal,refund given
+RF-1615,Sunrise Trips,DEL-CCU,12200.0,2026-03-08 00:00:00,11/03/26,Closed,Faizan K.,Phone,refund given
+RF-1065,BlueJet Tours,COK-DXB,14300.0,10/05/26,2026-05-22 00:00:00,Closed,Aditi M.,WhatsApp,refund given
+RF-1858,Metro Yatra,AMD-BOM,9300.0,2026-04-11 00:00:00,2026-04-14 00:00:00,Closed,Rakesh N.,Phone,done
+RF-1520,Nomad Travel,DEL-DXB,20000.0,2026-02-25 00:00:00,2026-03-04 00:00:00,Closed,Aditi M.,,closed - agent informed
+RF-1369,Yatri Junction,DEL-KTM,8700.0,2026-06-24 00:00:00,2026-06-30 00:00:00,Escalated,Priya S.,Portal,escalated to finance
+RF-1030 ,Voyage Desk,AMD-BOM,5300.0,2026-06-24 00:00:00,29-06-2026,Working,Aditi M.,Email,awaiting approval
+RF-1815,TripHub,DEL-BOM,10300.0,2026-04-20 00:00:00,2026-04-26 00:00:00,Closed,Priya S.,Email,refund given
+RF-1340,Orbit Travels,PNQ-DEL,4300.0,2026-06-11 00:00:00,2026-06-22 00:00:00,Closed,Rakesh N.,Portal,"refund processed, informed agent"
+RF-1200,Peak Journeys,CCU-BOM,12900.0,2026-05-29 00:00:00,2026-06-07 00:00:00,Closed,Priya S.,Portal,closed - agent informed
+RF-1126,METRO YATRA,GOI-BOM,3900.0,2026-02-24 00:00:00,2026-03-05 00:00:00,Closed,Faizan K.,Portal,refund given
+RF-1563,Orbit Travels,BLR-MAA,7500.0,2026-06-11 00:00:00,2026-06-22 00:00:00,Closed,Vikram T.,Phone,customer notified
+RF-1033,Skyline Travels,HYD-DEL,8100.0,2026-04-05 00:00:00,2026-04-10 00:00:00,Closed,Faizan K.,WhatsApp,"refund processed, informed agent"
+RF-1664, Voyage Desk,DEL-BOM,6700.0,01-05-2026,11-05-2026,Closed,Priya S.,Portal,customer notified
+RF-1534,Orbit Travels,DEL-DXB,10400.0,31/05/26,2026-06-11 00:00:00,Not Eligible,Sneha R.,Portal,outside policy
+RF-1628,Skyline Travels,COK-DXB,27000.0,2026-03-23 00:00:00,2026-03-29 00:00:00,Closed,Priya S.,Portal,closed - agent informed
+RF-1515,Metro Yatra,DEL-DXB,17000.0,2026-04-24 00:00:00,2026-04-29 00:00:00,Closed,Vikram T.,Phone,closed - agent informed
+RF-1152,BlueJet Tours,DEL-DXB,25000.0,2026-06-01 00:00:00,2026-06-24 00:00:00,Closed,Vikram T.,Email,amount credited as per process
+RF-1562,Nomad Travel,BOM-BKK,26800.0,2026-03-18 00:00:00,2026-03-26 00:00:00,Closed,Priya S.,Portal,"refund processed, informed agent"
+RF-1494,BlueJet Tours,BLR-DXB,10800.0,2026-03-05 00:00:00,2026-03-13 00:00:00,Closed,Sneha R.,Email,refund given
+RF-1047,Peak Journeys,BOM-BKK,26300.0,2026-02-11 00:00:00,2026-02-18 00:00:00,Closed,Vikram T.,Portal,closed - agent informed
+RF-1540,Kaveri Tours,BLR-MAA,5700.0,2026-02-08 00:00:00,2026-02-19 00:00:00,Closed,Vikram T.,Phone,amount credited as per process
+RF-1583,Anand Travels,DEL-BOM,11700.0,2026-03-09 00:00:00,2026-03-15 00:00:00,Closed,Priya S.,Portal,customer notified
+RF-1803,TripHub,DEL-CCU,11700.0,2026-04-02 00:00:00,2026-04-12 00:00:00,Closed,Vikram T.,Portal,customer notified
+RF-1254,TripHub,GOI-BOM,8200.0,2026-02-04 00:00:00,2026-02-08 00:00:00,Closed,Faizan K.,Portal,refund given
+RF-1533,Metro Yatra,GOI-BOM,,2026-05-21 00:00:00,2026-05-23 00:00:00,Closed,Rakesh N.,Phone,customer notified
+RF-1221,Kaveri Tours,DEL-BOM,11600.0,2026-06-05 00:00:00,2026-06-14 00:00:00,Closed,Faizan K.,Email,closed - agent informed
+RF-1107,Peak Journeys,BLR-DXB,31700.0,2026-06-25 00:00:00,2026-06-30 00:00:00,Escalated,Aditi M.,WhatsApp,under review
+RF-1009,Voyage Desk,CCU-BOM,5300.0,08/03/26,12/03/26,Closed,Aditi M.,Portal,closed - agent informed
+RF-1177,Pinnacle Getaways,DEL-KUL,13300.0,2026-03-22 00:00:00,2026-04-01 00:00:00,Closed,Rakesh N.,Email,amount credited as per process
+RF-1017,SafarNama Travel,AMD-BOM,8000.0,2026-03-11 00:00:00,17/03/26,Closed,Priya S.,Phone,refund given
+RF-1165,Orbit Travels,DEL-BOM,10300.0,2026-04-15 00:00:00,2026-04-23 00:00:00,Closed,Faizan K.,Email,"refund processed, informed agent"
+RF-1115,GoFly Holidays,CCU-BOM,12600.0,2026-04-08 00:00:00,16-04-2026,Closed,Priya S.,Email,refund given
+RF-1817,TripHub,PNQ-DEL,9800.0,2026-02-28 00:00:00,08-03-2026,Working,Priya S.,Phone,closed as per policy
+RF-1411,Peak Journeys,CCU-BOM,6200.0,2026-05-23 00:00:00,2026-05-26 00:00:00,Closed,Rakesh N.,Email,"refund processed, informed agent"
+RF-1134,GoFly Holidays,DEL-BOM,8300.0,16-06-2026,2026-06-16 00:00:00,Closed,Priya S.,WhatsApp,done
+RF-1635,Wander Agency,CCU-BOM,14800.0,2026-04-02 00:00:00,2026-04-10 00:00:00,Closed,Rakesh N.,Email,customer notified
+RF-1478,BLUEJET TOURS,DEL-BOM,6000.0,2026-06-01 00:00:00,2026-06-11 00:00:00,Closed,Faizan K.,Email,done
+RF-1081,Metro Yatra,DEL-DXB,29000.0,2026-03-22 00:00:00,2026-03-25 00:00:00,Closed,Vikram T.,Email,done
+RF-1751,GoFly Holidays,HYD-DEL,7000.0,2026-05-28 00:00:00,2026-06-04 00:00:00,Closed,Vikram T.,Portal,amount credited as per process
+RF-1526,BlueJet Tours,DEL-KUL,26600.0,2026-05-13 00:00:00,2026-06-05 00:00:00,Closed,Aditi M.,Portal,refund given
+RF-1016,SafarNama Travel,BLR-DXB,27300.0,02/06/26,2026-06-10 00:00:00,Not Eligible,Vikram T.,Portal,non-refundable fare
+RF-1535,Sunrise Trips,BOM-BKK,22000.0,2026-05-09 00:00:00,2026-05-24 00:00:00,Closed,Sneha R.,Phone,closed - agent informed
+RF-1158,Kaveri Tours,DEL-SIN,39400.0,02-02-2026,2026-02-13 00:00:00,Closed,Sneha R.,Portal,done
+RF-1516,GoFly Holidays,BLR-DXB,27100.0,2026-06-29 00:00:00,2026-06-30 00:00:00,Closed,Priya S.,Portal,refund given
+RF-1559,Metro Yatra,BOM-DXB,14700.0,2026-02-27 00:00:00,2026-03-08 00:00:00,Closed,Rakesh N.,Portal,closed - agent informed
+RF-1225,Voyage Desk,BOM-BKK,19800.0,2026-05-03 00:00:00,2026-05-15 00:00:00,Closed,Aditi M.,WhatsApp,closed - agent informed
+RF-1188,TripHub,MAA-CMB,10400.0,2026-05-31 00:00:00,2026-06-05 00:00:00,Closed,Faizan K.,,customer notified
+RF-1028,BLUEJET TOURS,DEL-DXB,11700.0,2026-05-24 00:00:00,2026-06-03 00:00:00,Closed,Sneha R.,,customer notified
+RF-1383,Orbit Travels,BLR-DXB,19100.0,03/04/26,11/04/26,Closed,Aditi M.,Portal,refund given
+RF-1518,Lotus Travel Co,DEL-BOM,4900.0,2026-03-29 00:00:00,2026-04-06 00:00:00,Closed,Sneha R.,Email,amount credited as per process
+RF-1702,Wander Agency,HYD-BKK,32200.0,2026-05-08 00:00:00,2026-06-05 00:00:00,Closed,Aditi M.,Portal,done
+RF-1121,Global Wings,BLR-MAA,,2026-02-07 00:00:00,2026-02-16 00:00:00,Closed,Vikram T.,Email,closed - agent informed
+RF-1400,Wander Agency,DEL-CCU,12300.0,2026-02-08 00:00:00,2026-02-17 00:00:00,Closed,Rakesh N.,Email,amount credited as per process
+RF-1776,Lotus Travel Co,BLR-MAA,4100.0,2026-05-19 00:00:00,2026-05-28 00:00:00,Closed,Vikram T.,Portal,informed agent
+RF-1344,Himalaya Holidays,BLR-DXB,19900.0,2026-04-23 00:00:00,01/05/26,Not Eligible,Priya S.,Portal,non-refundable fare
+RF-1368,TripHub,DEL-BOM,14200.0,2026-03-30 00:00:00,2026-04-07 00:00:00,Closed,Faizan K.,Email,done
+RF-1441,Voyage Desk,HYD-BKK,18600.0,2026-06-26 00:00:00,30-06-2026,Working  ,Faizan K.,WhatsApp,escalated to finance
+RF-1504,Nomad Travel,DEL-SIN,15200.0,17/06/26,2026-06-23 00:00:00,Working,Faizan K.,Phone,checking with finance
+RF-1064,Orbit Travels,DEL-KTM,17700.0,2026-05-28 00:00:00,2026-05-29 00:00:00,Closed,Vikram T.,Portal,customer notified
+RF-1055,Sunrise Trips,HYD-DEL,5800.0,2026-04-19 00:00:00,2026-04-26 00:00:00,Closed,Rakesh N.,Portal,"refund processed, informed agent"
+RF 1531,BlueJet Tours,BLR-MAA,8900.0,2026-03-17 00:00:00,2026-03-23 00:00:00,Closed,Rakesh N.,Portal,refund given
+RF-1758,Yatri Junction,DEL-CCU,12000.0,2026-03-22 00:00:00,31/03/26,Closed,Rakesh N.,Phone,closed - agent informed
+RF-1437,himalaya holidays,DEL-DXB,26400.0,2026-03-03 00:00:00,2026-03-14 00:00:00,Closed  ,Aditi M.,Portal,customer notified
+RF-1717, Lotus Travel Co,AMD-BOM,7500.0,2026-06-11 00:00:00,2026-06-25 00:00:00,Closed,Faizan K.,Phone,closed - agent informed
+RF-1348, Himalaya Holidays,GOI-BOM,5700.0,2026-05-22 00:00:00,2026-05-29 00:00:00,Closed,Aditi M.,Portal,"refund processed, informed agent"
+RF-1345,BlueJet Tours,DEL-CCU,5600.0,2026-02-01 00:00:00,2026-02-06 00:00:00,Closed,Rakesh N.,Phone,closed - agent informed
+RF-1308,BlueJet Tours,HYD-BKK,33000.0,2026-03-02 00:00:00,2026-03-14 00:00:00,Closed,Aditi M.,Phone,"refund processed, informed agent"
+RF-1737,Wander Agency,PNQ-DEL,4900.0,2026-06-24 00:00:00,2026-06-30 00:00:00,Closed,Rakesh N.,Portal,amount credited as per process
+RF-1007,TripHub,DEL-DXB,21400.0,2026-04-01 00:00:00,2026-04-08 00:00:00,Closed,Aditi M.,Phone,done
+RF-1137,BlueJet Tours,MAA-CMB,10900.0,2026-02-10 00:00:00,2026-02-19 00:00:00,Closed,Rakesh N.,Portal,amount credited as per process
+RF-1080,Lotus Travel Co,BLR-DXB,19300.0,2026-05-12 00:00:00,2026-05-17 00:00:00,Closed,Vikram T.,Phone,refund given
+RF-1020,BlueJet Tours,AMD-BOM,7700.0,2026-04-02 00:00:00,2026-04-10 00:00:00,Closed,Rakesh N.,Portal,"refund processed, informed agent"
+RF-1359,ZipTrip,COK-DXB,15600.0,2026-02-08 00:00:00,13-02-2026,Working,Vikram T.,Portal,done
+RF-1424,Nomad Travel,DEL-DXB,14700.0,2026-03-20 00:00:00,2026-03-26 00:00:00,Closed,Faizan K.,Portal,amount credited as per process
+RF-1739, TripHub,COK-DXB,17200.0,2026-06-10 00:00:00,2026-06-16 00:00:00,Not Eligible,Aditi M.,Portal,past cancellation window
+RF-1179,GoFly Holidays,CCU-BOM,12600.0,2026-04-23 00:00:00,2026-05-02 00:00:00,Closed,Rakesh N.,Phone,customer notified
+RF-1392,Skyline Travels,DEL-KUL,23300.0,2026-05-07 00:00:00,2026-05-15 00:00:00,Closed,Priya S.,Portal,informed agent
+RF-1026,BlueJet Tours,DEL-CCU,6800.0,2026-02-11 00:00:00,2026-02-16 00:00:00,Closed,Aditi M.,Portal,done
+RF-1482,TripHub,DEL-DXB,21000.0,2026-06-09 00:00:00,2026-06-29 00:00:00,Escalated,Priya S.,WhatsApp,waiting on supplier
+RF-1003,Orbit Travels,BLR-DXB,17800.0,2026-02-10 00:00:00,2026-02-15 00:00:00,Closed,Faizan K.,Phone,customer notified
+RF-1713,TripHub,DEL-SIN,39900.0,2026-06-17 00:00:00,2026-06-30 00:00:00,Escalated,Faizan K.,Portal,with finance team
+RF-1234,Skyline Travels,AMD-BOM,4000.0,03/06/26,2026-06-06 00:00:00,Closed,Priya S.,Phone,done
+RF-1328,Wander Agency,HYD-DEL,6000.0,2026-04-23 00:00:00,2026-04-29 00:00:00,Closed,Sneha R.,Portal,amount credited as per process
+RF 1113,Nomad Travel,DEL-SIN,38800.0,2026-06-25 00:00:00,2026-06-30 00:00:00,Working,Faizan K.,Portal,pending confirmation
+RF-1611,TripHub,HYD-DEL,11900.0,2026-05-22 00:00:00,2026-06-02 00:00:00,Closed,Priya S.,Portal,closed - agent informed
+RF-1490,Metro Yatra,HYD-DEL,7700.0,2026-06-10 00:00:00,2026-06-13 00:00:00,Closed,Aditi M.,Phone,"refund processed, informed agent"
+RF-1056,GoFly Holidays,CCU-BOM,11400.0,2026-03-30 00:00:00,2026-04-03 00:00:00,Closed,Rakesh N.,Phone,done
+RF-1288,Sunrise Trips,MAA-CMB,12800.0,2026-04-10 00:00:00,19/04/26,Closed,Priya S.,Portal,customer notified
+RF-1092,Wander Agency,HYD-DEL,7500.0,2026-05-25 00:00:00,2026-06-04 00:00:00,Closed,Aditi M.,Portal,customer notified
+RF-1185,Skyline Travels,DEL-DXB,14400.0,2026-03-26 00:00:00,2026-04-04 00:00:00,Closed,Aditi M.,Portal,customer notified
+RF-1652,Wander Agency,MAA-CMB,17000.0,2026-05-18 00:00:00,2026-05-24 00:00:00,Closed,Rakesh N.,Portal,closed - agent informed
+RF-1253,Wander Agency,AMD-BOM,7300.0,2026-02-01 00:00:00,2026-02-06 00:00:00,Closed,Vikram T.,Portal,done
+RF-1733,BlueJet Tours,DEL-BOM,11900.0,2026-06-06 00:00:00,2026-06-08 00:00:00,Closed,Vikram T.,Portal,customer notified
+RF-1466,Coral Voyages,BLR-DXB,25500.0,2026-05-10 00:00:00,2026-06-09 00:00:00,Closed,Priya S.,Portal,"refund processed, informed agent"
+RF-1066,safarnama travel,HYD-BKK,25700.0,2026-02-25 00:00:00,2026-03-05 00:00:00,Closed  ,Rakesh N.,,customer notified
+RF-1630,TripHub,DEL-BOM,10700.0,2026-03-07 00:00:00,2026-03-11 00:00:00,Closed,Vikram T.,Portal,"refund processed, informed agent"
+RF-1728,gofly holidays,PNQ-DEL,6500.0,2026-05-21 00:00:00,2026-05-28 00:00:00,Closed,Aditi M.,Portal,customer notified
+RF-1299,Metro Yatra,BOM-DXB,16100.0,2026-06-13 00:00:00,2026-06-21 00:00:00,Closed,Priya S.,Portal,amount credited as per process
+RF-1809,Metro Yatra,GOI-BOM,5200.0,2026-06-10 00:00:00,2026-06-12 00:00:00,Closed,Vikram T.,Email,customer notified
+RF-1481,GoFly Holidays,MAA-CMB,15800.0,2026-02-19 00:00:00,2026-02-26 00:00:00,Closed,Sneha R.,Email,closed - agent informed
+RF-1736,Pinnacle Getaways,MAA-CMB,9800.0,2026-06-30 00:00:00,2026-06-30 00:00:00,Working,Priya S.,Email,waiting on supplier
+RF-1845,GoFly Holidays,PNQ-DEL,10100.0,2026-04-02 00:00:00,2026-04-12 00:00:00,Closed,Sneha R.,Portal,amount credited as per process
+RF-1855,Himalaya Holidays,DEL-CCU,11400.0,2026-03-25 00:00:00,2026-04-03 00:00:00,Closed,Faizan K.,Phone,done
+RF-1181,Pinnacle Getaways,GOI-BOM,8300.0,2026-06-05 00:00:00,2026-06-14 00:00:00,Working,Priya S.,Portal,amount credited as per process
+RF-1125,Global Wings,MAA-CMB,6800.0,2026-04-30 00:00:00,2026-05-09 00:00:00,Closed,Aditi M.,Email,done
+RF-1374,Voyage Desk,CCU-BOM,8500.0,2026-02-28 00:00:00,2026-03-07 00:00:00,Closed,Priya S.,Portal,done
+RF-1183,Global Wings,DEL-BOM,8700.0,25-05-2026,2026-05-27 00:00:00,Closed,Vikram T.,Portal,"refund processed, informed agent"
+RF-1610,TripHub,HYD-DEL,10100.0,2026-02-04 00:00:00,2026-02-11 00:00:00,Closed,Priya S.,Email,refund given
+RF-1404,Voyage Desk,DEL-DXB,18600.0,2026-04-09 00:00:00,2026-04-16 00:00:00,Closed,Faizan K.,Portal,amount credited as per process
+RF-1493,Nomad Travel,DEL-DXB,17300.0,2026-05-19 00:00:00,2026-05-26 00:00:00,Closed,,Phone,refund given
+RF 1433,Skyline Travels,HYD-BKK,21600.0,2026-04-19 00:00:00,2026-04-27 00:00:00,Closed,Faizan K.,Portal,amount credited as per process
+RF-1435,Anand Travels,HYD-DEL,13600.0,2026-02-27 00:00:00,2026-03-06 00:00:00,Closed,Aditi M.,Portal,closed - agent informed
+RF-1731,Wander Agency,DEL-CCU,6200.0,06/03/26,2026-03-13 00:00:00,Closed,Aditi M.,Email,done
+RF-1191,Peak Journeys,HYD-BKK,28200.0,2026-04-12 00:00:00,2026-04-23 00:00:00,Closed,Faizan K.,Portal,done
+RF-1505 ,BlueJet Tours,DEL-CCU,11200.0,2026-05-22 00:00:00,02-06-2026,Closed,Vikram T.,Phone,"refund processed, informed agent"
+RF-1444,GoFly Holidays,DEL-DXB,13600.0,2026-06-19 00:00:00,2026-06-21 00:00:00,Closed,Rakesh N.,WhatsApp,customer notified
+RF-1436,BlueJet Tours,GOI-BOM,4900.0,2026-06-11 00:00:00,2026-06-21 00:00:00,Closed,Priya S.,Portal,amount credited as per process
+RF-1398,Pinnacle Getaways,CCU-BOM,,2026-04-20 00:00:00,2026-04-26 00:00:00,Closed,Faizan K.,Email,done
+RF-1832,Nomad Travel,DEL-KTM,17200.0,2026-06-17 00:00:00,2026-06-29 00:00:00,Closed,Rakesh N.,WhatsApp,done
+RF-1749,Anand Travels,COK-DXB,26300.0,2026-05-14 00:00:00,2026-06-05 00:00:00,Closed,Sneha R.,Email,"refund processed, informed agent"
+RF-1042,Metro  Yatra,BLR-DXB,11800.0,2026-02-10 00:00:00,2026-02-11 00:00:00,Closed,Rakesh N.,Phone,refund given
+RF 1403,Peak Journeys,DEL-BOM,11000.0,2026-02-19 00:00:00,2026-02-26 00:00:00,Closed,Vikram T.,Portal,closed - agent informed
+RF-1658,Pinnacle Getaways,DEL-BOM,10300.0,2026-04-11 00:00:00,2026-04-18 00:00:00,Closed,Aditi M.,Portal,done
+RF-1473,Wander Agency,BLR-DXB,13400.0,12/03/26,2026-03-16 00:00:00,Closed,Priya S.,Email,done
+RF-1649,Orbit Travels,DEL-KUL,16500.0,2026-02-20 00:00:00,2026-02-28 00:00:00,Closed,Vikram T.,,refund given
+RF-1721,Kaveri Tours,DEL-SIN,16500.0,13-05-2026,2026-05-23 00:00:00,Closed,Rakesh N.,Portal,"refund processed, informed agent"
+RF-1458,Skyline Travels,DEL-DXB,22400.0,2026-06-18 00:00:00,2026-06-20 00:00:00,Closed,Sneha R.,WhatsApp,refund given
+RF-1119,GoFly Holidays,COK-DXB,24000.0,2026-04-07 00:00:00,2026-04-14 00:00:00,Closed,Rakesh N.,Email,closed - agent informed
+RF-1756,Peak Journeys,DEL-CCU,7500.0,2026-03-04 00:00:00,2026-03-14 00:00:00,Closed,Rakesh N.,Portal,"refund processed, informed agent"
+RF-1375,DeccanFly,PNQ-DEL,8900.0,2026-06-08 00:00:00,18/06/26,Not Eligible,Faizan K.,Portal,"no-show, not eligible"
+RF-1548,Metro Yatra,DEL-BOM,6700.0,2026-06-26 00:00:00,2026-06-30 00:00:00,Working,Sneha R.,WhatsApp,with finance team
+RF-1846,BlueJet Tours,DEL-BOM,13200.0,2026-02-15 00:00:00,2026-02-25 00:00:00,Closed,Faizan K.,WhatsApp,"refund processed, informed agent"
+RF-1250,Kaveri Tours,DEL-CCU,12400.0,2026-04-03 00:00:00,2026-04-09 00:00:00,Closed,Vikram T.,Email,customer notified
+RF-1332,Nomad Travel,BOM-DXB,14100.0,2026-02-27 00:00:00,2026-03-06 00:00:00,Closed,Rakesh N.,Portal,amount credited as per process
+RF-1724,TripHub,DEL-DXB,29600.0,2026-05-07 00:00:00,2026-05-24 00:00:00,Closed,Vikram T.,Phone,closed - agent informed
+RF-1637,Metro Yatra,HYD-BKK,33400.0,2026-02-10 00:00:00,2026-02-16 00:00:00,Closed,Aditi M.,Portal,customer notified
+RF-1673,Nomad Travel,CCU-BOM,,2026-06-09 00:00:00,12-06-2026,Closed,Rakesh N.,Portal,"refund processed, informed agent"
+RF-1768,SafarNama Travel,HYD-BKK,29900.0,2026-05-16 00:00:00,2026-06-05 00:00:00,Closed,Aditi M.,,customer notified
+RF-1660,GoFly Holidays,CCU-BOM,13700.0,2026-02-20 00:00:00,2026-02-28 00:00:00,Closed,Faizan K.,Email,refund given
+RF-1577,DeccanFly,DEL-KUL,34700.0,2026-05-22 00:00:00,2026-05-23 00:00:00,Closed,Rakesh N.,Portal,done
+RF-1363,Metro Yatra,DEL-KTM,15000.0,2026-04-30 00:00:00,2026-05-09 00:00:00,Closed,Priya S.,Portal,"refund processed, informed agent"
+RF 1257,Skyline Travels,DEL-DXB,27100.0,2026-02-15 00:00:00,2026-02-26 00:00:00,Closed,,WhatsApp,amount credited as per process
+rf-1101,GoFly Holidays,MAA-CMB,9700.0,2026-04-02 00:00:00,2026-04-10 00:00:00,Closed,Vikram T.,Portal,customer notified
+RF-1032,Metro Yatra,DEL-CCU,9100.0,2026-06-08 00:00:00,2026-06-15 00:00:00,Closed,Faizan K.,Portal,refund given
+RF-1452,Pinnacle Getaways,DEL-BOM,13700.0,2026-05-18 00:00:00,27/05/26,Closed,Faizan K.,Portal,"refund processed, informed agent"
+RF-1459,BlueJet Tours,DEL-DXB,13200.0,2026-03-26 00:00:00,2026-04-03 00:00:00,Closed,,WhatsApp,done
+RF-1385,Coral Voyages,CCU-BOM,9600.0,2026-06-07 00:00:00,09/06/26,Closed,Faizan K.,WhatsApp,refund given
+RF-1558,Peak Journeys,DEL-BOM,9000.0,2026-05-24 00:00:00,2026-05-26 00:00:00,Closed,Priya S.,Portal,customer notified
+RF-1281,Voyage Desk,DEL-BOM,13900.0,2026-06-29 00:00:00,2026-06-30 00:00:00,Escalated,Priya S.,Portal,with finance team
+RF-1167,Kaveri Tours,CCU-BOM,10200.0,2026-05-15 00:00:00,2026-05-22 00:00:00,Closed,Sneha R.,Portal,"refund processed, informed agent"
+RF-1409,Nomad Travel,MAA-CMB,7000.0,2026-03-09 00:00:00,2026-03-18 00:00:00,Closed,Faizan K.,Portal,"refund processed, informed agent"
+RF-1153,Metro Yatra,BOM-DXB,19100.0,23-05-2026,2026-06-01 00:00:00,Closed,Faizan K.,Portal,amount credited as per process
+RF-1049,BlueJet Tours,DEL-SIN,41700.0,2026-04-07 00:00:00,2026-04-16 00:00:00,Closed,Faizan K.,Portal,refund given
+RF-1100,TripHub,PNQ-DEL,9700.0,2026-05-07 00:00:00,2026-05-15 00:00:00,Closed,Aditi M.,Phone,done
+RF-1655,Yatri Junction,DEL-KTM,8200.0,28/06/26,30-06-2026,Closed,Rakesh N.,WhatsApp,refund given
+RF-1586,Metro Yatra,PNQ-DEL,9700.0,2026-04-26 00:00:00,2026-05-05 00:00:00,Closed,Priya S.,,closed - agent informed
+RF-1193,Wander Agency,AMD-BOM,6100.0,31/03/26,2026-04-07 00:00:00,Not Eligible,Rakesh N.,Phone,non-refundable fare
+RF-1506,Nomad Travel,BOM-DXB,,01/03/26,2026-03-12 00:00:00,Closed,Priya S.,Portal,"refund processed, informed agent"
+RF-1648,Orbit Travels,DEL-BOM,8500.0,01-04-2026,2026-04-06 00:00:00,Closed,Priya S.,Phone,refund given
+RF-1046,SafarNama Travel,HYD-DEL,9500.0,01/04/26,2026-04-11 00:00:00,Closed,Rakesh N.,Portal,refund given
+RF-1656,Orbit Travels,DEL-CCU,6600.0,2026-03-27 00:00:00,2026-04-04 00:00:00,Closed,Faizan K.,Email,amount credited as per process
+RF-1567,Coral Voyages,DEL-BOM,4800.0,2026-05-06 00:00:00,2026-05-09 00:00:00,Closed,Aditi M.,Portal,customer notified
+RF-1350,Himalaya Holidays,HYD-BKK,20100.0,2026-03-09 00:00:00,2026-03-15 00:00:00,Closed,Rakesh N.,Phone,done
+RF-1178,Coral Voyages,DEL-KUL,22300.0,2026-03-03 00:00:00,2026-03-07 00:00:00,Closed,Sneha R.,Portal,refund given
+RF-1765,Metro Yatra,CCU-BOM,8400.0,2026-05-27 00:00:00,2026-06-03 00:00:00,Closed,Faizan K.,Portal,refund given
+RF-1445,Global Wings,BOM-DXB,12800.0,2026-03-03 00:00:00,2026-03-06 00:00:00,Closed  ,Vikram T.,Email,refund given
+RF-1497,Nomad Travel,HYD-DEL,9400.0,2026-04-27 00:00:00,2026-05-03 00:00:00,Closed,Sneha R.,Phone,customer notified
+RF-1819,peak journeys,MAA-CMB,12200.0,2026-06-27 00:00:00,2026-06-30 00:00:00,Working,Rakesh N.,Email,pending confirmation
+RF-1072,Kaveri Tours,COK-DXB,13200.0,2026-02-28 00:00:00,2026-03-06 00:00:00,Closed,Vikram T.,WhatsApp,refund given
+RF-1537,Sunrise Trips,HYD-BKK,32600.0,2026-06-02 00:00:00,2026-06-14 00:00:00,Working,Rakesh N.,Portal,waiting on supplier
+RF-1763,SafarNama Travel ,DEL-DXB,28600.0,2026-04-21 00:00:00,2026-04-27 00:00:00,Closed,Faizan K.,Portal,customer notified
+RF-1169,Peak Journeys,BOM-BKK,24000.0,23/06/26,28/06/26,Escalated,Sneha R.,Portal,under review
+RF-1141,TripHub,BOM-BKK,33500.0,2026-06-21 00:00:00,2026-06-28 00:00:00,Working,Rakesh N.,Portal,checking with finance
+RF-1058,Metro Yatra,BOM-DXB,28200.0,2026-05-08 00:00:00,2026-06-06 00:00:00,Closed,Rakesh N.,Portal,amount credited as per process
+RF-1695,Peak Journeys,COK-DXB,15900.0,2026-04-21 00:00:00,02-05-2026,Closed,Sneha R.,Phone,"refund processed, informed agent"
+RF-1704,GoFly Holidays,DEL-KUL,31300.0,2026-04-20 00:00:00,2026-04-21 00:00:00,Closed,Rakesh N.,Portal,"refund processed, informed agent"
+RF-1239,TripHub,BLR-DXB,14200.0,2026-05-24 00:00:00,2026-05-31 00:00:00,Closed,Priya S.,Portal,customer notified
+RF-1259,BlueJet Tours,COK-DXB,26200.0,2026-06-08 00:00:00,2026-06-14 00:00:00,Closed,Rakesh N.,WhatsApp,refund given
+RF-1039,Peak Journeys,DEL-DXB,12900.0,2026-04-29 00:00:00,2026-05-04 00:00:00,Closed,Priya S.,Email,closed - agent informed
+RF-1753,DeccanFly,DEL-DXB,17000.0,2026-04-30 00:00:00,2026-05-08 00:00:00,Closed,Rakesh N.,Email,amount credited as per process
+RF-1396,Kaveri Tours,DEL-DXB,21200.0,2026-04-05 00:00:00,2026-04-14 00:00:00,Closed,Faizan K.,Phone,done
+RF-1812,ZipTrip,DEL-SIN,35900.0,2026-06-07 00:00:00,2026-06-14 00:00:00,Escalated,Rakesh N.,Email,waiting on supplier
+RF-1440,Voyage Desk,MAA-CMB,16100.0,10-04-2026,14/04/26,Closed,Priya S.,Email,amount credited as per process
+RF-1381 ,Nomad Travel,HYD-DEL,6200.0,2026-06-21 00:00:00,2026-06-24 00:00:00,Escalated,Sneha R.,Portal,escalated to finance
+RF-1074,BlueJet Tours,HYD-DEL,5900.0,2026-06-29 00:00:00,2026-06-30 00:00:00,Working,Priya S.,WhatsApp,escalated to finance
+RF-1829,Metro Yatra,DEL-KTM,10900.0,2026-04-17 00:00:00,2026-04-24 00:00:00,Closed,Priya S.,Portal,refund given
+RF-1679,Nomad Travel,DEL-KUL,23100.0,2026-03-01 00:00:00,04/03/26,Not Eligible,Faizan K.,Portal,outside policy
+RF-1529,TripHub,HYD-BKK,28600.0,2026-02-18 00:00:00,2026-02-26 00:00:00,Closed,Aditi M.,Portal,refund given
+RF-1661,Lotus Travel Co,DEL-KUL,24100.0,2026-05-02 00:00:00,2026-05-17 00:00:00,Closed,Sneha R.,Phone,done
+RF-1261,TripHub,BLR-MAA,7600.0,2026-05-02 00:00:00,2026-05-09 00:00:00,Closed,Aditi M.,Portal,done
+RF-1551,Peak Journeys,HYD-BKK,33900.0,2026-05-11 00:00:00,2026-05-27 00:00:00,Closed,Priya S.,Portal,done
+RF-1822,GoFly Holidays,DEL-DXB,16900.0,2026-03-25 00:00:00,2026-04-02 00:00:00,Closed,Rakesh N.,Email,closed - agent informed
+RF-1674,GoFly Holidays,COK-DXB,27900.0,2026-02-07 00:00:00,2026-02-13 00:00:00,Closed,Faizan K.,Portal,refund given
+RF-1554,Peak Journeys,HYD-DEL,7600.0,2026-04-22 00:00:00,28-04-2026,Closed,Sneha R.,Email,refund given
+RF-1722,Orbit  Travels,BOM-BKK,25800.0,25-06-2026,2026-06-30 00:00:00,Escalated,Aditi M.,Portal,under review
+RF-1771,Kaveri Tours,DEL-KUL,31100.0,2026-02-24 00:00:00,2026-03-06 00:00:00,Closed,Aditi M.,Portal,done
+RF-1197,GoFly Holidays,BOM-DXB,17700.0,2026-05-04 00:00:00,2026-05-11 00:00:00,Closed,Vikram T.,Phone,"refund processed, informed agent"
+RF-1365,ZipTrip,BLR-DXB,13900.0,02-03-2026,2026-03-11 00:00:00,Closed,Vikram T.,Portal,done
+RF-1816,TripHub,HYD-BKK,27900.0,31-05-2026,2026-06-03 00:00:00,Closed,Rakesh N.,Email,done
+RF-1317,Nomad Travel,DEL-DXB,18500.0,2026-04-03 00:00:00,2026-04-07 00:00:00,Closed,,Email,done
+RF-1292,Voyage Desk,DEL-KUL,23100.0,2026-06-27 00:00:00,2026-06-30 00:00:00,Working,Faizan K.,Portal,escalated to finance
+RF 1079, SafarNama Travel,DEL-DXB,28800.0,2026-02-09 00:00:00,2026-02-13 00:00:00,Closed,Aditi M.,Portal,done
+RF-1048,Lotus Travel Co,DEL-BOM,5000.0,27/04/26,2026-05-05 00:00:00,Closed,Vikram T.,Portal,refund given
+RF-1034,Himalaya Holidays,DEL-CCU,7400.0,2026-02-18 00:00:00,21-02-2026,Closed,Rakesh N.,Portal,refund given
+RF-1698,TripHub,BLR-MAA,7500.0,2026-04-01 00:00:00,2026-04-07 00:00:00,Closed,Rakesh N.,WhatsApp,refund given
+RF-1078,TripHub,PNQ-DEL,10000.0,2026-04-29 00:00:00,2026-05-08 00:00:00,Closed,Priya S.,Portal,customer notified
+RF-1143,SafarNama Travel,BOM-BKK,14800.0,02-03-2026,2026-03-11 00:00:00,Closed,Priya S.,Phone,closed - agent informed
+RF-1712,Anand Travels,DEL-DXB,18700.0,2026-03-24 00:00:00,2026-04-01 00:00:00,Closed,Aditi M.,Portal,amount credited as per process
+RF-1136,TripHub,CCU-BOM,11200.0,2026-03-26 00:00:00,2026-03-31 00:00:00,Closed,Priya S.,Phone,amount credited as per process
+RF-1784,Metro Yatra,BLR-MAA,8700.0,2026-04-02 00:00:00,2026-04-09 00:00:00,Closed,Sneha R.,Phone,closed - agent informed
+RF-1368,TripHub,DEL-BOM,13700.0,2026-03-30 00:00:00,2026-04-07 00:00:00,Closed,Faizan K.,Email,done
+RF-1467, GoFly Holidays,DEL-SIN,19900.0,2026-06-12 00:00:00,2026-06-21 00:00:00,Closed,Faizan K.,Portal,"refund processed, informed agent"
+RF-1001,Skyline Travels,BOM-BKK,29100.0,2026-06-08 00:00:00,2026-06-16 00:00:00,Escalated,Faizan K.,Portal,under review
+RF-1484,BlueJet Tours,DEL-BOM,7400.0,2026-03-10 00:00:00,2026-03-20 00:00:00,Closed,Faizan K.,Portal,customer notified
+RF-1692,Anand Travels,DEL-BOM,4800.0,2026-03-23 00:00:00,2026-04-01 00:00:00,Closed,Faizan K.,,closed - agent informed
+RF-1338,GoFly Holidays,DEL-SIN,37600.0,2026-03-12 00:00:00,2026-03-16 00:00:00,Closed,Aditi M.,Portal,refund given
+RF-1584,TripHub,CCU-BOM,6400.0,15-04-2026,2026-04-25 00:00:00,Closed,Rakesh N.,Portal,"refund processed, informed agent"
+RF-1438,Anand Travels,BLR-MAA,9300.0,25-03-2026,2026-04-02 00:00:00,Closed,Rakesh N.,Email,done
+RF-1600,Voyage Desk,MAA-CMB,14900.0,2026-03-14 00:00:00,2026-03-22 00:00:00,Closed,Aditi M.,Portal,closed - agent informed
+RF-1847,BlueJet Tours,BOM-DXB,23500.0,08-04-2026,2026-04-16 00:00:00,Closed,Rakesh N.,Email,customer notified
+RF-1294,Himalaya Holidays,BLR-DXB,26300.0,2026-04-05 00:00:00,2026-04-10 00:00:00,Closed,Rakesh N.,Portal,closed - agent informed
+RF-1823,SafarNama Travel,BLR-MAA,4300.0,2026-03-15 00:00:00,2026-03-27 00:00:00,Not Eligible,Faizan K.,Phone,non-refundable fare
+RF-1633,BlueJet Tours,DEL-DXB,12700.0,2026-02-19 00:00:00,2026-02-27 00:00:00,Closed,Priya S.,Email,refund given
+RF-1238,DeccanFly,BOM-BKK,21400.0,2026-03-14 00:00:00,22/03/26,Closed,Priya S.,Portal,done
+RF-1284,BlueJet Tours,DEL-CCU,9900.0,04/03/26,10/03/26,Closed,Priya S.,Portal,refund given
+RF-1614,Metro Yatra,DEL-SIN,20500.0,2026-05-02 00:00:00,2026-05-08 00:00:00,Not Eligible,Vikram T.,Phone,past cancellation window
+RF-1774,Pinnacle Getaways,BLR-MAA,10100.0,2026-06-04 00:00:00,13-06-2026,Closed,Faizan K.,Phone,customer notified
+RF-1768,SafarNama Travel,HYD-BKK,29900.0,2026-05-16 00:00:00,2026-06-05 00:00:00,Closed,Aditi M.,,customer notified
+RF-1734,Wander Agency,MAA-CMB,15500.0,2026-03-04 00:00:00,2026-03-10 00:00:00,Closed,Faizan K.,Portal,done
+RF-1063,Voyage Desk,DEL-KUL,25700.0,2026-06-07 00:00:00,2026-06-21 00:00:00,Working,Vikram T.,Portal,escalated to finance
+RF-1787,Peak Journeys,BLR-DXB,14000.0,21-03-2026,2026-03-26 00:00:00,Closed,Rakesh N.,Portal,amount credited as per process
+RF-1303,Nomad Travel,HYD-DEL,5100.0,2026-04-22 00:00:00,30-04-2026,Closed,Priya S.,Email,customer notified
+RF-1022,TripHub,HYD-BKK,23900.0,2026-02-21 00:00:00,2026-03-05 00:00:00,Closed,Aditi M.,Portal,closed - agent informed
+RF-1430,Himalaya Holidays,CCU-BOM,6100.0,2026-06-23 00:00:00,2026-06-30 00:00:00,Escalated,Priya S.,Portal,escalated to finance
+RF-1190,Pinnacle Getaways,GOI-BOM,8800.0,2026-04-18 00:00:00,2026-04-20 00:00:00,Closed,Rakesh N.,Portal,done
+RF-1285,BlueJet Tours,BOM-DXB,12100.0,2026-06-11 00:00:00,2026-06-12 00:00:00,Closed,Rakesh N.,Portal,done
+RF-1355,Peak Journeys,DEL-KTM,8700.0,2026-05-14 00:00:00,2026-05-23 00:00:00,Closed,Rakesh N.,Portal,refund given
+RF-1588,Wander Agency,HYD-DEL,9400.0,26-04-2026,2026-05-04 00:00:00,Closed,Priya S.,Email,amount credited as per process
+RF-1240,Peak Journeys,DEL-BOM,7700.0,2026-02-03 00:00:00,2026-02-10 00:00:00,Closed,Faizan K.,Portal,"refund processed, informed agent"
+RF-1025,SafarNama Travel,DEL-BOM,11600.0,2026-03-20 00:00:00,2026-03-29 00:00:00,Closed,Priya S.,Email,customer notified
+RF-1521,GoFly Holidays,DEL-KTM,14000.0,2026-03-22 00:00:00,2026-04-02 00:00:00,Closed,Aditi M.,Portal,amount credited as per process
+RF-1471,Metro Yatra,BLR-MAA,10500.0,2026-03-17 00:00:00,2026-03-23 00:00:00,Closed,Rakesh N.,Phone,amount credited as per process
+RF-1530,GoFly Holidays,PNQ-DEL,8700.0,2026-06-10 00:00:00,2026-06-21 00:00:00,Closed,Rakesh N.,Email,amount credited as per process
+RF-1807,Metro Yatra,BLR-DXB,19400.0,2026-02-06 00:00:00,2026-02-16 00:00:00,Closed,Aditi M.,Portal,amount credited as per process
+RF-1187, TripHub,DEL-BOM,6300.0,24-06-2026,2026-06-29 00:00:00,Closed,Aditi M.,Phone,refund given
+RF-1435,Anand Travels,HYD-DEL,13100.0,2026-02-27 00:00:00,2026-03-06 00:00:00,Closed,Aditi M.,Portal,closed - agent informed
+rf-1043,Pinnacle Getaways,DEL-BOM,14000.0,2026-06-30 00:00:00,2026-06-30 00:00:00,Closed,Rakesh N.,Portal,refund given
+RF-1402,BlueJet Tours,COK-DXB,23200.0,2026-05-22 00:00:00,2026-06-20 00:00:00,Closed,Aditi M.,Email,closed - agent informed
+RF-1093,TripHub,DEL-BOM,9300.0,2026-03-09 00:00:00,2026-03-19 00:00:00,Closed,Vikram T.,WhatsApp,customer notified
+RF-1108,Himalaya Holidays,DEL-KUL,30100.0,2026-02-21 00:00:00,01/03/26,Closed,Rakesh N.,Portal,closed - agent informed
+RF-1550,SafarNama Travel,BLR-MAA,7700.0,2026-06-28 00:00:00,2026-06-30 00:00:00,Working,Vikram T.,Portal,pending confirmation
+RF-1474,Kaveri Tours,BLR-MAA,5100.0,2026-05-21 00:00:00,2026-05-31 00:00:00,Closed,Aditi M.,Email,done
+RF-1423,Metro Yatra,PNQ-DEL,5100.0,2026-03-14 00:00:00,2026-03-19 00:00:00,Closed,Priya S.,Portal,amount credited as per process
+RF-1507,Skyline Travels,DEL-KTM,18000.0,2026-06-08 00:00:00,2026-06-08 00:00:00,Closed,Vikram T.,Portal,"refund processed, informed agent"
+RF-1354,Pinnacle Getaways,AMD-BOM,6700.0,2026-02-09 00:00:00,17-02-2026,Closed,Faizan K.,Portal,customer notified
+RF-1337,Pinnacle Getaways,HYD-DEL,12300.0,2026-02-05 00:00:00,2026-02-15 00:00:00,Closed,Aditi M.,Phone,customer notified
+RF-1358,Nomad Travel,BLR-DXB,16600.0,2026-04-13 00:00:00,2026-04-17 00:00:00,Closed,Aditi M.,Portal,done
+RF-1052,TripHub,COK-DXB,23200.0,2026-03-26 00:00:00,2026-04-02 00:00:00,Closed,Aditi M.,Phone,done
+RF-1572,BlueJet Tours,GOI-BOM,3500.0,2026-05-13 00:00:00,2026-05-26 00:00:00,Not Eligible,Priya S.,Portal,past cancellation window
+RF-1639,Global Wings,DEL-SIN,15200.0,2026-04-01 00:00:00,2026-04-10 00:00:00,Closed,Sneha R.,Phone,closed - agent informed
+rf-1553,GoFly Holidays,BLR-MAA,6200.0,2026-04-22 00:00:00,2026-04-26 00:00:00,Closed,Rakesh N.,Portal,amount credited as per process
+RF-1766,Wander Agency,AMD-BOM,6100.0,2026-04-14 00:00:00,2026-04-17 00:00:00,Closed,Faizan K.,WhatsApp,done
+RF-1781,Anand Travels,BLR-DXB,18700.0,2026-03-09 00:00:00,2026-03-14 00:00:00,Closed,Priya S.,Phone,refund given
+RF-1738,TripHub,BOM-BKK,31400.0,2026-04-02 00:00:00,2026-04-08 00:00:00,Closed,Sneha R.,,closed - agent informed
+RF-1012,BlueJet Tours,DEL-DXB,18100.0,2026-02-04 00:00:00,2026-02-13 00:00:00,Closed,Priya S.,Portal,refund given
+RF 1349,Nomad Travel,DEL-BOM,11200.0,15-05-2026,22/05/26,Closed,Aditi M.,Portal,done
+RF-1835,Global Wings,DEL-SIN,37900.0,07-05-2026,2026-06-09 00:00:00,Closed,Priya S.,Phone,"refund processed, informed agent"
+RF-1347,Kaveri Tours,AMD-BOM,9400.0,2026-03-18 00:00:00,2026-03-23 00:00:00,Closed,Sneha R.,Phone,"refund processed, informed agent"
+RF-1393,DeccanFly,BLR-DXB,20900.0,2026-02-20 00:00:00,28-02-2026,Closed,Vikram T.,Portal,amount credited as per process
+RF-1053,Voyage Desk,AMD-BOM,8100.0,2026-06-14 00:00:00,2026-06-26 00:00:00,Closed,Vikram T.,Portal,refund given
+RF-1132,TripHub,DEL-BOM,10200.0,04/02/26,2026-02-11 00:00:00,Closed,Rakesh N.,Phone,customer notified
+RF-1228,Peak Journeys,DEL-DXB,14300.0,06/02/26,10/02/26,Closed,Aditi M.,Portal,"refund processed, informed agent"
+RF-1275,Nomad Travel,COK-DXB,25100.0,2026-06-27 00:00:00,2026-06-30 00:00:00,Working,Aditi M.,Email,waiting on supplier
+RF-1761,Global  Wings,DEL-SIN,24800.0,2026-02-15 00:00:00,2026-02-24 00:00:00,Closed,,Email,done
+RF-1456,GoFly Holidays,DEL-BOM,5100.0,2026-05-22 00:00:00,2026-05-26 00:00:00,Closed,Aditi M.,WhatsApp,refund given
+RF-1499,Peak Journeys,BLR-DXB,18300.0,2026-05-29 00:00:00,2026-05-29 00:00:00,Closed,Faizan K.,Portal,done
+RF-1206,BlueJet Tours,DEL-BOM,5500.0,2026-02-19 00:00:00,2026-02-25 00:00:00,Closed,Priya S.,Portal,done
+RF-1352,Wander Agency,PNQ-DEL,12100.0,2026-03-02 00:00:00,2026-03-10 00:00:00,Closed,Faizan K.,Email,done
+RF-1525,GoFly Holidays,DEL-KTM,12900.0,2026-06-13 00:00:00,2026-06-21 00:00:00,Closed,Sneha R.,Portal,refund given
+RF-1105,GoFly Holidays,BLR-DXB,12800.0,2026-04-11 00:00:00,21-04-2026,Closed,Priya S.,Phone,done
+RF-1232,GoFly Holidays,DEL-KTM,8800.0,2026-04-22 00:00:00,2026-04-30 00:00:00,Closed,Faizan K.,WhatsApp,customer notified
+RF-1752,GoFly Holidays,COK-DXB,16000.0,2026-05-26 00:00:00,2026-06-07 00:00:00,Closed,Vikram T.,Email,customer notified
+RF-1427,Yatri Junction,DEL-KTM,7700.0,2026-02-07 00:00:00,2026-02-11 00:00:00,Closed,Rakesh N.,Portal,amount credited as per process
+RF-1732,Metro Yatra,DEL-DXB,12400.0,2026-02-20 00:00:00,2026-02-27 00:00:00,Closed,Sneha R.,Portal,"refund processed, informed agent"
+RF-1782,TripHub,DEL-SIN,34300.0,2026-06-13 00:00:00,2026-06-30 00:00:00,Working,Faizan K.,WhatsApp,awaiting approval
+RF-1705,Wander Agency,HYD-BKK,30700.0,2026-04-28 00:00:00,05-05-2026,Closed,Priya S.,Email,done
+RF-1687,GoFly Holidays,DEL-KTM,18000.0,2026-04-09 00:00:00,2026-04-15 00:00:00,Closed,Priya S.,Email,closed - agent informed
+RF-1260,Nomad Travel,DEL-BOM,9500.0,2026-06-04 00:00:00,2026-06-07 00:00:00,Closed,Vikram T.,Email,"refund processed, informed agent"
+RF-1801,Voyage Desk,GOI-BOM,6900.0,2026-02-04 00:00:00,2026-02-09 00:00:00,Closed,Sneha R.,Portal,refund given
+RF-1041,GoFly Holidays,PNQ-DEL,7000.0,2026-06-08 00:00:00,2026-06-20 00:00:00,Closed,Aditi M.,Portal,"refund processed, informed agent"
+RF-1690,Voyage Desk,CCU-BOM,5500.0,06/04/26,2026-04-12 00:00:00,Closed,Faizan K.,Portal,"refund processed, informed agent"
+RF-1574,GoFly Holidays,DEL-CCU,12100.0,2026-06-05 00:00:00,2026-06-12 00:00:00,Closed,Priya S.,Email,done
+RF-1366,TripHub,DEL-CCU,9000.0,2026-06-05 00:00:00,19/06/26,Closed,Faizan K.,Phone,amount credited as per process
+RF-1008,Sunrise Trips,AMD-BOM,,2026-02-27 00:00:00,07/03/26,Closed,Aditi M.,,amount credited as per process
+RF-1182,Himalaya Holidays,CCU-BOM,6000.0,2026-05-21 00:00:00,2026-05-30 00:00:00,Closed,Priya S.,Portal,customer notified
+RF-1052,TripHub,COK-DXB,23200.0,2026-03-26 00:00:00,2026-04-02 00:00:00,Closed,Aditi M.,Phone,done
+RF-1543,Yatri Junction ,DEL-KUL,26700.0,2026-02-28 00:00:00,2026-03-05 00:00:00,Closed,Priya S.,Phone,refund given
+RF-1382,Wander Agency,DEL-KTM,16600.0,2026-05-15 00:00:00,2026-05-25 00:00:00,Closed,Priya S.,Portal,refund given
+RF-1416,Wander Agency,DEL-DXB,24600.0,2026-05-05 00:00:00,2026-05-21 00:00:00,Closed,Aditi M.,Email,done
+RF-1446,Orbit Travels,BLR-DXB,12900.0,2026-06-12 00:00:00,2026-06-17 00:00:00,Closed,Rakesh N.,Portal,done
+RF-1310,SafarNama Travel,DEL-KUL,25500.0,2026-03-21 00:00:00,2026-03-31 00:00:00,Closed,Faizan K.,Phone,"refund processed, informed agent"
+RF-1557,Yatri Junction,BLR-MAA,5500.0,2026-04-19 00:00:00,2026-04-27 00:00:00,Closed  ,Rakesh N.,Portal,customer notified
+RF-1291,peak journeys,MAA-CMB,15500.0,2026-03-25 00:00:00,2026-04-03 00:00:00,Closed,Faizan K.,Portal,done
+RF-1609,GoFly Holidays,DEL-KTM,9900.0,2026-03-29 00:00:00,2026-04-05 00:00:00,Closed,Sneha R.,Phone,done
+RF-1439,BlueJet Tours,BLR-MAA,,2026-04-10 00:00:00,2026-04-15 00:00:00,Closed,Rakesh N.,Portal,amount credited as per process
+RF-1805,Peak Journeys,DEL-DXB,11800.0,2026-05-04 00:00:00,2026-05-13 00:00:00,Closed,Sneha R.,Phone,refund given
+RF-1174,Peak Journeys,BLR-MAA,5100.0,2026-03-29 00:00:00,2026-04-06 00:00:00,Closed,Aditi M.,Phone,done
+RF-1120,Kaveri Tours,DEL-SIN,15900.0,2026-06-07 00:00:00,2026-06-17 00:00:00,Closed,Faizan K.,Email,customer notified
+RF-1045,GoFly Holidays,CCU-BOM,10900.0,2026-02-19 00:00:00,2026-02-26 00:00:00,Closed,Faizan K.,Phone,"refund processed, informed agent"
+RF-1131,GoFly Holidays ,AMD-BOM,7000.0,2026-03-21 00:00:00,2026-03-25 00:00:00,Closed,Aditi M.,Portal,refund given
+RF-1036 ,Kaveri Tours,DEL-DXB,11300.0,2026-04-26 00:00:00,2026-05-02 00:00:00,Closed,Faizan K.,Phone,amount credited as per process
+RF-1697,Voyage Desk,DEL-DXB,23200.0,2026-04-15 00:00:00,2026-04-23 00:00:00,Closed,Rakesh N.,Portal,amount credited as per process
+RF-1211,Metro Yatra,HYD-BKK,25200.0,2026-05-11 00:00:00,2026-06-03 00:00:00,Closed,Aditi M.,Portal,refund given
+RF-1154,Nomad Travel ,CCU-BOM,7500.0,2026-04-28 00:00:00,2026-05-01 00:00:00,Closed,Priya S.,Phone,customer notified
+RF-1827,Global Wings,DEL-DXB,21100.0,2026-04-18 00:00:00,2026-04-30 00:00:00,Closed,Faizan K.,Portal,done
+RF-1066,safarnama travel,HYD-BKK,25700.0,2026-02-25 00:00:00,2026-03-05 00:00:00,Closed  ,Rakesh N.,,customer notified
+RF-1585,Wander Agency,COK-DXB,14100.0,2026-03-30 00:00:00,2026-03-30 00:00:00,Closed,Vikram T.,Portal,done
+RF-1789,Orbit Travels,CCU-BOM,10900.0,2026-06-18 00:00:00,2026-06-29 00:00:00,Closed,Aditi M.,Portal,customer notified
+RF-1408,Wander Agency,DEL-SIN,28300.0,2026-04-17 00:00:00,2026-04-22 00:00:00,Closed,Faizan K.,Portal,closed - agent informed
+RF-1708,triphub,AMD-BOM,6200.0,2026-06-23 00:00:00,2026-06-30 00:00:00,Working,Sneha R.,Portal,waiting on supplier
+RF 1301,BlueJet Tours,HYD-DEL,5000.0,2026-03-17 00:00:00,2026-03-27 00:00:00,Closed,Priya S.,Email,amount credited as per process
+RF-1243,GoFly Holidays,DEL-BOM,9900.0,2026-04-02 00:00:00,2026-04-08 00:00:00,Closed,Rakesh N.,Phone,refund given
+RF-1532,Orbit Travels,DEL-DXB,21800.0,2026-05-05 00:00:00,2026-05-13 00:00:00,Working,Vikram T.,Portal,informed agent
+RF-1780,Wander Agency,HYD-BKK,12800.0,17/02/26,2026-02-23 00:00:00,Closed,Aditi M.,WhatsApp,customer notified
+RF-1788,GOFLY HOLIDAYS,DEL-BOM,6800.0,2026-06-06 00:00:00,2026-06-15 00:00:00,Closed,Faizan K.,,customer notified
+RF-1710,GoFly Holidays,PNQ-DEL,6300.0,2026-02-04 00:00:00,2026-02-19 00:00:00,Not Eligible,Faizan K.,Email,outside policy
+RF-1451,Yatri Junction,COK-DXB,29400.0,2026-05-29 00:00:00,01-06-2026,Closed,Sneha R.,Portal,"refund processed, informed agent"
+RF-1709,TripHub,DEL-CCU,7800.0,2026-05-26 00:00:00,04/06/26,Closed,Aditi M.,Portal,amount credited as per process
+RF-1646,BlueJet Tours,CCU-BOM,14100.0,2026-05-02 00:00:00,2026-05-09 00:00:00,Closed,Priya S.,Portal,done
+RF-1324,Nomad Travel,DEL-BOM,12400.0,2026-04-14 00:00:00,2026-04-21 00:00:00,Closed,Rakesh N.,Portal,refund given
+RF-1173,Sunrise Trips,BOM-DXB,23600.0,2026-02-28 00:00:00,2026-03-07 00:00:00,Closed,Rakesh N.,Portal,done
+RF-1621,Lotus Travel Co,DEL-SIN,27100.0,2026-04-18 00:00:00,27-04-2026,Closed,Aditi M.,Portal,amount credited as per process
+RF 1831,Himalaya Holidays,CCU-BOM,11800.0,2026-05-14 00:00:00,2026-05-21 00:00:00,Closed,Priya S.,Portal,customer notified
+RF-1258,Pinnacle Getaways,BLR-MAA,10100.0,2026-02-25 00:00:00,2026-03-03 00:00:00,Closed,Priya S.,Portal,customer notified
+RF-1245,Sunrise Trips,HYD-BKK,15700.0,2026-02-25 00:00:00,2026-03-04 00:00:00,Working,Faizan K.,Portal,closed - agent informed
+RF-1680,GoFly  Holidays,BOM-BKK,22500.0,2026-03-01 00:00:00,2026-03-09 00:00:00,Closed,Vikram T.,Portal,closed - agent informed
+RF-1509,TripHub,GOI-BOM,4600.0,23/02/26,2026-03-04 00:00:00,Closed,Priya S.,Portal,closed - agent informed
+RF-1170,Nomad Travel,BOM-BKK,35900.0,2026-02-27 00:00:00,2026-03-07 00:00:00,Closed,Faizan K.,Phone,customer notified
+RF-1205,DeccanFly,HYD-BKK,,2026-03-04 00:00:00,2026-03-11 00:00:00,Closed,Vikram T.,Portal,"refund processed, informed agent"
+RF-1777,GoFly Holidays,MAA-CMB,13400.0,2026-03-23 00:00:00,2026-04-01 00:00:00,Closed,Vikram T.,Phone,done
+RF-1123,BlueJet Tours,BOM-BKK,25400.0,10-06-2026,2026-06-25 00:00:00,Closed,Priya S.,Email,refund given
+RF-1745,BlueJet Tours,BOM-DXB,29100.0,2026-06-10 00:00:00,2026-06-28 00:00:00,Working,Faizan K.,Portal,waiting on supplier
+RF-1513,TripHub,DEL-CCU,4700.0,2026-05-19 00:00:00,2026-05-25 00:00:00,Closed,Sneha R.,Portal,customer notified
+RF-1511,Anand Travels,DEL-KUL,23300.0,2026-06-07 00:00:00,2026-06-19 00:00:00,Working,Vikram T.,Email,pending confirmation
+RF-1290,Kaveri Tours,PNQ-DEL,12200.0,2026-03-06 00:00:00,13-03-2026,Closed,Aditi M.,Phone,customer notified
+RF-1465,Wander Agency,DEL-KTM,11100.0,2026-05-04 00:00:00,2026-05-12 00:00:00,Closed,Rakesh N.,Portal,amount credited as per process
+RF-1024,Peak Journeys,CCU-BOM,5300.0,2026-02-02 00:00:00,2026-02-07 00:00:00,Closed  ,Rakesh N.,Phone,closed - agent informed
+RF-1770,GoFly Holidays,BOM-BKK,33100.0,2026-06-17 00:00:00,2026-06-18 00:00:00,Closed,Rakesh N.,Portal,"refund processed, informed agent"
+RF-1117, Yatri Junction,BLR-DXB,23200.0,2026-02-09 00:00:00,17/02/26,Closed,Sneha R.,Portal,amount credited as per process
+RF-1015,TripHub,DEL-KUL,15200.0,2026-06-16 00:00:00,2026-06-29 00:00:00,Closed,Rakesh N.,Portal,customer notified
+RF-1094,Peak Journeys,DEL-KUL,30600.0,2026-03-27 00:00:00,2026-04-04 00:00:00,Closed,Sneha R.,Portal,refund given
+RF-1004,Sunrise Trips,MAA-CMB,15900.0,2026-06-09 00:00:00,2026-06-18 00:00:00,Closed,Aditi M.,Portal,refund given
+RF-1860,Sunrise Trips,DEL-DXB,20400.0,2026-05-09 00:00:00,2026-05-12 00:00:00,Closed,Rakesh N.,WhatsApp,refund given
+RF-1391,GoFly Holidays,BOM-BKK,25600.0,22-02-2026,2026-02-26 00:00:00,Closed,Priya S.,Portal,done
+RF-1693,TripHub,BOM-DXB,19000.0,2026-02-10 00:00:00,2026-02-21 00:00:00,Closed,Faizan K.,WhatsApp,customer notified
+RF-1686,TripHub,HYD-BKK,26900.0,2026-03-23 00:00:00,2026-03-31 00:00:00,Closed,Priya S.,Portal,refund given
+RF-1390,Metro Yatra,DEL-DXB,22300.0,27-05-2026,2026-06-14 00:00:00,Closed,Rakesh N.,Portal,amount credited as per process
+RF-1560,TripHub,DEL-DXB,15000.0,2026-06-22 00:00:00,2026-06-24 00:00:00,Closed,Aditi M.,Portal,"refund processed, informed agent"
+RF-1389,Orbit Travels,BLR-DXB,19000.0,10-02-2026,2026-02-16 00:00:00,Closed,Priya S.,Portal,closed - agent informed
+RF-1833,GoFly Holidays,DEL-KUL,13800.0,2026-02-11 00:00:00,2026-02-21 00:00:00,Closed,Priya S.,Email,amount credited as per process
+RF-1813,GoFly Holidays,CCU-BOM,9100.0,2026-03-24 00:00:00,2026-04-01 00:00:00,Closed,Faizan K.,Portal,done
+RF-1406,Sunrise Trips,DEL-BOM,7600.0,2026-04-24 00:00:00,2026-05-06 00:00:00,Closed,Faizan K.,Phone,refund given
+RF-1394,BlueJet Tours,DEL-KTM,11300.0,2026-04-20 00:00:00,2026-04-26 00:00:00,Closed,Faizan K.,Email,customer notified
+RF-1638,Wander Agency,MAA-CMB,7400.0,22-05-2026,2026-05-23 00:00:00,Closed,Rakesh N.,Portal,refund given
+RF-1235,TripHub,HYD-DEL,8600.0,24-06-2026,2026-06-30 00:00:00,Closed,,Portal,refund given
+RF-1139,Nomad Travel,DEL-DXB,15900.0,2026-05-06 00:00:00,2026-05-16 00:00:00,Closed,Rakesh N.,Portal,refund given
+RF-1626,Peak Journeys,BOM-BKK,28100.0,2026-05-18 00:00:00,2026-06-07 00:00:00,Closed,Faizan K.,Portal,refund given
+RF 1672,TripHub,DEL-SIN,26400.0,2026-05-14 00:00:00,03/06/26,Closed,Vikram T.,Phone,done
+RF-1684,Peak Journeys,BOM-BKK,13500.0,2026-02-04 00:00:00,2026-02-12 00:00:00,Closed,Faizan K.,Portal,closed - agent informed
+RF-1359,ZipTrip,COK-DXB,15600.0,2026-02-08 00:00:00,13-02-2026,Closed,Vikram T.,Portal,done
+RF-1592,BlueJet Tours,BLR-MAA,6400.0,2026-03-12 00:00:00,17-03-2026,Closed,Sneha R.,Phone,closed - agent informed
+RF-1377,Voyage Desk,DEL-KUL,14100.0,2026-05-30 00:00:00,2026-06-02 00:00:00,Not Eligible,Priya S.,Portal,past cancellation window
+RF-1578,Peak Journeys,HYD-DEL,6800.0,2026-03-15 00:00:00,2026-03-24 00:00:00,Closed,Rakesh N.,Portal,customer notified
+RF-1447,Wander Agency,BOM-DXB,16900.0,2026-05-19 00:00:00,2026-05-29 00:00:00,Closed,Faizan K.,Email,done
+RF-1217,Peak Journeys,CCU-BOM,9100.0,2026-02-20 00:00:00,28-02-2026,Closed,Aditi M.,Portal,refund given
+RF-1691,BlueJet Tours,CCU-BOM,14500.0,2026-04-07 00:00:00,2026-04-14 00:00:00,Closed,Rakesh N.,Portal,done
+RF-1485,Coral Voyages,GOI-BOM,5500.0,2026-02-21 00:00:00,2026-02-25 00:00:00,Closed,Sneha R.,Portal,closed - agent informed
+RF-1799,Nomad Travel,DEL-CCU,5800.0,03-06-2026,2026-06-12 00:00:00,Closed,Faizan K.,Phone,amount credited as per process
+RF-1037,BlueJet Tours,DEL-SIN,38500.0,2026-03-28 00:00:00,2026-04-02 00:00:00,Closed,Faizan K.,Portal,customer notified
+RF-1517,Nomad Travel,PNQ-DEL,12100.0,2026-02-13 00:00:00,13-02-2026,Closed,Rakesh N.,Phone,customer notified
+rf-1089,Sunrise Trips,DEL-SIN,31100.0,2026-04-15 00:00:00,2026-04-25 00:00:00,Closed,Aditi M.,Portal,refund given
+RF-1189,BlueJet Tours,AMD-BOM,9300.0,2026-04-03 00:00:00,2026-04-11 00:00:00,Closed,Faizan K.,WhatsApp,customer notified
+RF-1568, Wander Agency,BOM-BKK,29300.0,2026-06-29 00:00:00,30/06/26,Not Eligible,Sneha R.,WhatsApp,past cancellation window
+RF-1748,Himalaya Holidays,BLR-MAA,3500.0,2026-06-16 00:00:00,2026-06-25 00:00:00,Closed,Aditi M.,Portal,closed - agent informed
+RF-1370,GoFly Holidays,DEL-BOM,5700.0,2026-03-31 00:00:00,2026-04-06 00:00:00,Closed,Rakesh N.,Portal,refund given
+RF-1367,BlueJet Tours,BLR-DXB,23200.0,05/02/26,2026-02-16 00:00:00,Closed,Rakesh N.,Email,customer notified
+RF-1501,Peak Journeys,CCU-BOM,11500.0,2026-04-29 00:00:00,2026-05-06 00:00:00,Closed,Aditi M.,Portal,customer notified
+RF-1457,GoFly Holidays,BLR-MAA,11000.0,2026-06-04 00:00:00,2026-06-13 00:00:00,Closed,Faizan K.,Email,"refund processed, informed agent"
+RF-1678,Kaveri Tours,HYD-BKK,27700.0,2026-02-06 00:00:00,2026-02-11 00:00:00,Closed,Priya S.,WhatsApp,customer notified
+RF-1719,BlueJet Tours,PNQ-DEL,7600.0,2026-02-13 00:00:00,2026-02-18 00:00:00,Closed,Faizan K.,Portal,closed - agent informed
+RF-1264,Global Wings,BOM-BKK,24200.0,10/04/26,2026-04-18 00:00:00,Closed,Rakesh N.,Email,"refund processed, informed agent"
+RF-1241,GoFly Holidays,CCU-BOM,14400.0,2026-02-13 00:00:00,2026-02-14 00:00:00,Closed,Sneha R.,Phone,"refund processed, informed agent"
+RF-1395,Wander Agency,COK-DXB,24100.0,23/04/26,2026-04-30 00:00:00,Closed,Priya S.,Portal,customer notified
+RF-1854,DeccanFly,COK-DXB,20600.0,2026-06-23 00:00:00,2026-06-24 00:00:00,Closed,Priya S.,Portal,refund given
+RF-1361,Orbit Travels,DEL-BOM,8600.0,2026-06-13 00:00:00,2026-06-18 00:00:00,Closed,Sneha R.,Email,amount credited as per process
+RF-1682,Voyage Desk,COK-DXB,15700.0,2026-03-25 00:00:00,2026-03-28 00:00:00,Closed,Priya S.,Phone,customer notified
+RF-1834,Wander Agency,HYD-BKK,13300.0,2026-04-09 00:00:00,2026-04-16 00:00:00,Closed,Rakesh N.,Portal,done
+rf-1213,Wander Agency,DEL-BOM,12100.0,05-05-2026,2026-05-14 00:00:00,Closed,Faizan K.,WhatsApp,done
+RF-1644,Wander Agency,BOM-DXB,16600.0,2026-05-11 00:00:00,2026-05-16 00:00:00,Closed,Rakesh N.,Email,refund given
+RF-1322,BlueJet Tours,PNQ-DEL,11800.0,2026-04-03 00:00:00,2026-04-13 00:00:00,Closed  ,Faizan K.,Portal,customer notified
+RF-1118,Lotus Travel Co,BOM-DXB,14600.0,2026-05-04 00:00:00,2026-05-05 00:00:00,Closed,Rakesh N.,Phone,customer notified
+RF-1590,Wander Agency,BLR-MAA,9300.0,2026-02-21 00:00:00,2026-02-25 00:00:00,Closed,Sneha R.,Portal,customer notified
+RF-1634,Sunrise Trips,DEL-KTM,12400.0,2026-04-30 00:00:00,2026-05-07 00:00:00,Closed,Rakesh N.,Portal,done
+RF-1450,Voyage Desk,BLR-MAA,7000.0,2026-02-24 00:00:00,2026-03-01 00:00:00,Closed,Aditi M.,,amount credited as per process
+RF-1654,Wander Agency,BOM-BKK,17200.0,2026-05-29 00:00:00,2026-05-31 00:00:00,Closed,Rakesh N.,Portal,customer notified
+RF-1806,TripHub,BLR-MAA,6700.0,17/04/26,2026-04-23 00:00:00,Closed,Aditi M.,Portal,refund given
+RF-1300,Kaveri Tours,COK-DXB,12500.0,2026-02-08 00:00:00,2026-02-14 00:00:00,Closed,Rakesh N.,Email,done
+RF-1623,BlueJet Tours,DEL-SIN,32000.0,2026-04-11 00:00:00,2026-04-15 00:00:00,Closed,Faizan K.,Email,closed - agent informed
+RF-1491,Nomad Travel,GOI-BOM,5200.0,2026-04-16 00:00:00,2026-04-23 00:00:00,Closed,Faizan K.,Portal,done
+RF-1087,Nomad Travel,BOM-DXB,27500.0,2026-04-12 00:00:00,2026-04-19 00:00:00,Closed,Priya S.,Email,"refund processed, informed agent"
+RF-1671,Peak Journeys,BLR-DXB,23600.0,2026-02-26 00:00:00,07-03-2026,Not Eligible,Faizan K.,Portal,past cancellation window
+RF-1245,Sunrise Trips,HYD-BKK,15700.0,2026-02-25 00:00:00,2026-03-04 00:00:00,Closed,Faizan K.,Portal,closed - agent informed
+RF-1372,BlueJet Tours,DEL-CCU,10100.0,2026-02-20 00:00:00,2026-02-27 00:00:00,Closed,Priya S.,Email,refund given
+RF-1102,BlueJet Tours,BOM-BKK,25400.0,2026-03-13 00:00:00,2026-03-18 00:00:00,Closed,Faizan K.,Portal,closed - agent informed
+RF-1157,Skyline Travels,GOI-BOM,9100.0,07/05/26,2026-05-13 00:00:00,Closed,Vikram T.,Email,amount credited as per process
+RF-1575,Voyage Desk,DEL-KTM,12600.0,28/02/26,2026-03-07 00:00:00,Closed,Rakesh N.,Portal,done
+RF-1329,SafarNama Travel,BOM-DXB,10600.0,2026-04-22 00:00:00,2026-04-27 00:00:00,Closed,Vikram T.,WhatsApp,amount credited as per process
+RF-1220 ,Yatri Junction,DEL-DXB,16200.0,2026-03-17 00:00:00,2026-03-21 00:00:00,Closed,Faizan K.,Phone,amount credited as per process
+RF-1607,GOFLY HOLIDAYS,DEL-BOM,11700.0,03/03/26,2026-03-11 00:00:00,Closed,Vikram T.,Email,closed - agent informed
+RF-1828,Voyage Desk,DEL-BOM,12500.0,2026-02-15 00:00:00,2026-02-24 00:00:00,Closed,Aditi M.,Portal,closed - agent informed
+RF-1051,Sunrise Trips,BLR-DXB,24800.0,2026-05-25 00:00:00,2026-06-17 00:00:00,Closed,Priya S.,Phone,amount credited as per process
+RF-1041,GoFly Holidays,PNQ-DEL,6500.0,2026-06-08 00:00:00,2026-06-20 00:00:00,Closed,Aditi M.,Portal,"refund processed, informed agent"
+RF-1612,global wings,DEL-CCU,6800.0,2026-06-23 00:00:00,2026-06-27 00:00:00,Working,Aditi M.,Phone,under review
+RF-1503,BlueJet Tours,HYD-DEL,9200.0,2026-02-16 00:00:00,2026-02-25 00:00:00,Closed,Vikram T.,Portal,amount credited as per process
+RF-1150,Orbit Travels,MAA-CMB,7900.0,2026-06-26 00:00:00,2026-06-30 00:00:00,Closed,Sneha R.,Portal,"refund processed, informed agent"
+RF-1010,BlueJet Tours,DEL-BOM,10000.0,2026-06-26 00:00:00,2026-06-30 00:00:00,Closed,Aditi M.,WhatsApp,refund given
+RF-1564,TripHub,COK-DXB,19700.0,2026-06-06 00:00:00,2026-06-06 00:00:00,Closed,Aditi M.,WhatsApp,done
+RF-1172,Sunrise Trips,DEL-DXB,25500.0,2026-04-25 00:00:00,2026-05-01 00:00:00,Closed,,Phone,closed - agent informed
+RF-1794,Sunrise Trips,DEL-KTM,8700.0,2026-06-15 00:00:00,2026-06-18 00:00:00,Closed,Vikram T.,Portal,customer notified
+RF-1565,Peak Journeys,MAA-CMB,12900.0,2026-02-27 00:00:00,2026-03-08 00:00:00,Closed,Vikram T.,Portal,closed - agent informed
+RF-1287,Metro Yatra,CCU-BOM,11100.0,2026-04-27 00:00:00,2026-05-06 00:00:00,Closed,Vikram T.,Portal,refund given
+RF-1289,DeccanFly,MAA-CMB,15400.0,2026-02-17 00:00:00,2026-02-27 00:00:00,Closed,Priya S.,Portal,amount credited as per process
+RF-1636,TripHub,MAA-CMB,15100.0,2026-04-23 00:00:00,2026-04-30 00:00:00,Closed,Vikram T.,Portal,"refund processed, informed agent"
+RF-1293,Nomad Travel,PNQ-DEL,8000.0,2026-02-19 00:00:00,2026-02-24 00:00:00,Closed,Faizan K.,Email,closed - agent informed
+RF-1420,TripHub,DEL-BOM,13000.0,2026-04-22 00:00:00,2026-04-29 00:00:00,Closed,Vikram T.,Portal,checking with finance
+RF-1783,Metro Yatra,DEL-CCU,5200.0,24-06-2026,2026-06-30 00:00:00,Not Eligible,Aditi M.,Email,non-refundable fare
+RF-1453 ,GoFly Holidays,DEL-KUL,20500.0,26/04/26,2026-05-04 00:00:00,Closed,Priya S.,Portal,closed - agent informed
+RF-1599,Skyline Travels,PNQ-DEL,11400.0,2026-06-03 00:00:00,2026-06-09 00:00:00,Closed,Rakesh N.,Portal,refund given
+RF-1428,Kaveri Tours,BLR-DXB,17800.0,02-02-2026,2026-02-14 00:00:00,Closed,Faizan K.,Phone,done
+RF-1859,Himalaya Holidays,BLR-DXB,28600.0,2026-04-06 00:00:00,2026-04-17 00:00:00,Closed,Aditi M.,Email,amount credited as per process
+RF-1380,TripHub,CCU-BOM,11700.0,2026-04-23 00:00:00,01-05-2026,Closed,Rakesh N.,Phone,"refund processed, informed agent"
+RF-1852,Metro Yatra,CCU-BOM,13000.0,2026-03-23 00:00:00,2026-03-28 00:00:00,Closed,Faizan K.,Portal,closed - agent informed
